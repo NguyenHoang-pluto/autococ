@@ -1,33 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T11:38:09Z",
-  "tag": "v2026.11.28-183653",
+  "updated_at": "2026-11-29T17:52:19Z",
+  "tag": "v2026.11.30-005106",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
-    "version": "0.1.47",
-    "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.28-183653/NHClash-Windows.zip",
-    "sha256": "c328a0d37b288b79d1994d48b3fb1ac9515e766a82bcd2305fd3f51349223b30",
-    "size": 90248636,
+    "version": "0.1.48",
+    "min_version": "0.1.48",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-005106/NHClash-Windows.zip",
+    "sha256": "c3e65609f0179113f35762d721ed88cf38efa34b26b63bba5807049b78867474",
+    "size": 89958000,
     "notes": [
-      "Sửa lỗi bấm hụt hộp xác nhận nâng tường và hoàn thiện toàn bộ chức năng trên tỉ lệ màn hình 19:9 (1900x900, Samsung camera đục lỗ + thanh điều hướng 3 nút)",
-      "Nâng cấp nhận diện & thu hoạch Xe Tiên dược (xe dầu) Làng đêm trên mọi tỉ lệ (1:1..2,6:1, 720p, màn rộng), nhận chuẩn cả phông cỏ xanh & hang đá"
+      "Nâng công trình Làng chính: thêm 3 ô chọn tài nguyên Vàng / Dầu / Dầu đen (bật riêng từng ô hoặc nhiều ô cùng lúc) và ô Giữ lại dầu đen.",
+      "Nâng bằng Dầu đen trên mọi tỉ lệ màn hình: nâng được mô-đun Trạm chế tạo, tuyệt đối không nâng Tướng.",
+      "Nâng công trình không bao giờ tự nâng Nhà chính (bạn tự nâng sau cùng).",
+      "Thêm tùy chọn Chỉ nâng công trình khi kho gần đầy (~90%) cho chế độ Đắt nhất trước.",
+      "Tự bấm Tải lại trò chơi khi mất kết nối chuẩn hơn trên mọi tỉ lệ màn hình."
     ]
   },
   "android": {
-    "version": "1.0.52",
-    "version_code": 53,
-    "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.28-183653/NHClash.apk",
-    "sha256": "e7ab09a548c20631d255fc69c867388b6dda7d68655045d9608f5c5e59884e92",
-    "size": 65060968,
+    "version": "1.0.53",
+    "version_code": 54,
+    "min_version_code": 54,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-005106/NHClash.apk",
+    "sha256": "cb44363290814e3f9ab345080053c249732a4198e67088da35935e31a6a0ad49",
+    "size": 65077940,
     "notes": [
-      "Sửa lỗi bấm hụt hộp xác nhận nâng tường và hoàn thiện toàn bộ chức năng trên tỉ lệ màn hình 19:9 (1900x900, Samsung camera đục lỗ + thanh điều hướng 3 nút)",
-      "Nâng cấp nhận diện & thu hoạch Xe Tiên dược (xe dầu) Làng đêm trên mọi tỉ lệ (1:1..2,6:1, 720p, màn rộng), nhận chuẩn cả phông cỏ xanh & hang đá"
+      "Nâng công trình Làng chính: thêm 3 ô chọn tài nguyên Vàng / Dầu / Dầu đen (bật riêng từng ô hoặc nhiều ô cùng lúc) và ô Giữ lại dầu đen.",
+      "Nâng bằng Dầu đen trên mọi tỉ lệ màn hình: nâng được mô-đun Trạm chế tạo, tuyệt đối không nâng Tướng.",
+      "Nâng công trình không bao giờ tự nâng Nhà chính (bạn tự nâng sau cùng).",
+      "Thêm tùy chọn Chỉ nâng công trình khi kho gần đầy (~90%) cho chế độ Đắt nhất trước.",
+      "Tự bấm Tải lại trò chơi khi mất kết nối chuẩn hơn trên mọi tỉ lệ màn hình."
     ]
   },
-  "policy_issued_day": 20785,
-  "policy_sig": "28b12c679ae69b1f6aac6c205f6542b270df25bbe5b2f1d9be2ee562a266f723cc6b51ed38a88556b0f95d553caadcfba53a7a567f20e5c64471cc5c85715979"
+  "policy_issued_day": 20787,
+  "policy_sig": "2247243708848efc0fc001faa9ff7604db8a54ac3c696adb6423c968ee39bb4d51c71451267c91acd3412e4d7d892ed0f0190d5a6b9b1b6d1d833b4e0c742353"
 }
