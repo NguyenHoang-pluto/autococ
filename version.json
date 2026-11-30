@@ -1,39 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T17:52:19Z",
-  "tag": "v2026.11.30-005106",
+  "updated_at": "2026-11-30T07:54:48Z",
+  "tag": "v2026.11.30-145316",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
-    "version": "0.1.48",
-    "min_version": "0.1.48",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-005106/NHClash-Windows.zip",
-    "sha256": "c3e65609f0179113f35762d721ed88cf38efa34b26b63bba5807049b78867474",
-    "size": 89958000,
+    "version": "0.1.49",
+    "min_version": "0.1.49",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-145316/NHClash-Windows.zip",
+    "sha256": "b722a3845bfd27df71c10711224981c6a1f33d61a49c6183b5a8146a2c8c07f8",
+    "size": 90310271,
     "notes": [
-      "Nâng công trình Làng chính: thêm 3 ô chọn tài nguyên Vàng / Dầu / Dầu đen (bật riêng từng ô hoặc nhiều ô cùng lúc) và ô Giữ lại dầu đen.",
-      "Nâng bằng Dầu đen trên mọi tỉ lệ màn hình: nâng được mô-đun Trạm chế tạo, tuyệt đối không nâng Tướng.",
-      "Nâng công trình không bao giờ tự nâng Nhà chính (bạn tự nâng sau cùng).",
-      "Thêm tùy chọn Chỉ nâng công trình khi kho gần đầy (~90%) cho chế độ Đắt nhất trước.",
-      "Tự bấm Tải lại trò chơi khi mất kết nối chuẩn hơn trên mọi tỉ lệ màn hình."
+      "Sửa lỗi tự kết nối lại khi game mất mạng giữa lúc nâng tường, nâng công trình, Làng đêm, Kinh đô Hội, Trò chơi Hội và xin quân.",
+      "Sửa lỗi nhận diện Đột kích Kinh đô Hội trên màn hình vuông 1:1 và cải thiện độ ổn định trên mọi tỉ lệ màn hình.",
+      "Cải thiện độ ổn định thả Cỗ máy công thành và giữ màn hình luôn sáng khi bot chạy."
     ]
   },
   "android": {
-    "version": "1.0.53",
-    "version_code": 54,
-    "min_version_code": 54,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-005106/NHClash.apk",
-    "sha256": "cb44363290814e3f9ab345080053c249732a4198e67088da35935e31a6a0ad49",
+    "version": "1.0.54",
+    "version_code": 55,
+    "min_version_code": 55,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-145316/NHClash.apk",
+    "sha256": "f519569fd78d9f8fc07bbf460888ff8073a1ce50f80f518f2045cd03a10e0f9a",
     "size": 65077940,
     "notes": [
-      "Nâng công trình Làng chính: thêm 3 ô chọn tài nguyên Vàng / Dầu / Dầu đen (bật riêng từng ô hoặc nhiều ô cùng lúc) và ô Giữ lại dầu đen.",
-      "Nâng bằng Dầu đen trên mọi tỉ lệ màn hình: nâng được mô-đun Trạm chế tạo, tuyệt đối không nâng Tướng.",
-      "Nâng công trình không bao giờ tự nâng Nhà chính (bạn tự nâng sau cùng).",
-      "Thêm tùy chọn Chỉ nâng công trình khi kho gần đầy (~90%) cho chế độ Đắt nhất trước.",
-      "Tự bấm Tải lại trò chơi khi mất kết nối chuẩn hơn trên mọi tỉ lệ màn hình."
+      "Sửa lỗi tự kết nối lại khi game mất mạng giữa lúc nâng tường, nâng công trình, Làng đêm, Kinh đô Hội, Trò chơi Hội và xin quân.",
+      "Sửa lỗi nhận diện Đột kích Kinh đô Hội trên màn hình vuông 1:1 và cải thiện độ ổn định trên mọi tỉ lệ màn hình.",
+      "Cải thiện độ ổn định thả Cỗ máy công thành và giữ màn hình luôn sáng khi bot chạy."
     ]
   },
   "policy_issued_day": 20787,
-  "policy_sig": "2247243708848efc0fc001faa9ff7604db8a54ac3c696adb6423c968ee39bb4d51c71451267c91acd3412e4d7d892ed0f0190d5a6b9b1b6d1d833b4e0c742353"
+  "policy_sig": "9d4a3abfea727a3ded9098de0f844c9f22b7e168a32edd158503ed43f800763de78b6dfb0072184984a8ebd5bad713dbf8f9b13c655fd13f05c418e3d83a6d73"
 }
