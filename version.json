@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T11:25:27Z",
-  "tag": "v2026.12.01-182405",
+  "updated_at": "2026-12-01T13:21:38Z",
+  "tag": "v2026.12.01-202022",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
-    "version": "0.1.50",
+    "version": "0.1.51",
     "min_version": "0.1.49",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-182405/NHClash-Windows.zip",
-    "sha256": "43a3cc221712d901e3a7e586bf4b7b3fa1567d2dda570e87c7d27f397869da45",
-    "size": 90395276,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-202022/NHClash-Windows.zip",
+    "sha256": "2f6a4043ff9c30642f795e741c13843780c7f7c5ac4be048c5be1a4eb4b1ca28",
+    "size": 90430921,
     "notes": [
-      "Sửa lỗi tự động cập nhật trên Windows: hỗ trợ tải nối tiếp khi mạng yếu, giải nén mượt không đơ giao diện, xử lý khóa file Windows Defender và mở đúng NHClash.exe bản mới.",
-      "Kết hợp Nâng công trình và Nâng tường Làng chính: luôn ưu tiên nâng công trình trước, khi còn đúng số thợ để dành mới dùng thợ dư nâng tường sau trên mọi tỉ lệ màn hình.",
-      "Sửa đọc và đổi Đa tài khoản (đọc đủ toàn bộ tài khoản Supercell ID) và thu Xe Tiên dược Làng đêm khi hiện biểu tượng hai chiếc rìu trên mọi tỉ lệ."
+      "Android: khắc phục lỗi văng khi mở app và lỗi kết nối máy chủ trên máy Android 7 & 8 (kể cả Android 7.0, 7.1.1, VMOS 7.1.1 và cloudphone cũ); tối ưu đồ họa, bộ nhớ và nhạc nền mượt mà.",
+      "Android: sửa lỗi tự dừng và phải bấm Bắt đầu nhiều lần trên cloudphone / VMOS (tự đồng bộ xoay dọc sang ngang, thử lại chạm tạm hủy và tự khởi chạy ngay sau khi cấp quyền quay màn hình).",
+      "Windows & Android: tối ưu độ ổn định vận hành và tốc độ khởi chạy ứng dụng."
     ]
   },
   "android": {
-    "version": "1.0.55",
-    "version_code": 56,
+    "version": "1.0.56",
+    "version_code": 57,
     "min_version_code": 55,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-182405/NHClash.apk",
-    "sha256": "8596e57d0c70aa8b22d5120ac5cdba390d8d316403c702c33d85b9e0288fc593",
-    "size": 65094324,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-202022/NHClash.apk",
+    "sha256": "9cf67eddfa44dc0387e2df4d6c356b62aa80d32c63292b77e385eea78b9b6214",
+    "size": 41025693,
     "notes": [
-      "Sửa lỗi tự động cập nhật trên Windows: hỗ trợ tải nối tiếp khi mạng yếu, giải nén mượt không đơ giao diện, xử lý khóa file Windows Defender và mở đúng NHClash.exe bản mới.",
-      "Kết hợp Nâng công trình và Nâng tường Làng chính: luôn ưu tiên nâng công trình trước, khi còn đúng số thợ để dành mới dùng thợ dư nâng tường sau trên mọi tỉ lệ màn hình.",
-      "Sửa đọc và đổi Đa tài khoản (đọc đủ toàn bộ tài khoản Supercell ID) và thu Xe Tiên dược Làng đêm khi hiện biểu tượng hai chiếc rìu trên mọi tỉ lệ."
+      "Android: khắc phục lỗi văng khi mở app và lỗi kết nối máy chủ trên máy Android 7 & 8 (kể cả Android 7.0, 7.1.1, VMOS 7.1.1 và cloudphone cũ); tối ưu đồ họa, bộ nhớ và nhạc nền mượt mà.",
+      "Android: sửa lỗi tự dừng và phải bấm Bắt đầu nhiều lần trên cloudphone / VMOS (tự đồng bộ xoay dọc sang ngang, thử lại chạm tạm hủy và tự khởi chạy ngay sau khi cấp quyền quay màn hình).",
+      "Windows & Android: tối ưu độ ổn định vận hành và tốc độ khởi chạy ứng dụng."
     ]
   },
   "policy_issued_day": 20788,
-  "policy_sig": "23475f0f162c85f7561178775872e1f71ed0570ddbd27de22dbf1ce739174b75538f1a3dc6de53eee49d21742b124828686c3eaa837e96fea8a2dc8b14f3ef00"
+  "policy_sig": "3d769a1ad1409e59c66718f7f54accb56d61877c1df0638be45a426316cc180d75502d654e44e19dc953881d567b5288d8cce01a339b859470ab865133e7d80c"
 }
