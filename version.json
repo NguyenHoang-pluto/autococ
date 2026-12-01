@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T07:54:48Z",
-  "tag": "v2026.11.30-145316",
+  "updated_at": "2026-12-01T11:25:27Z",
+  "tag": "v2026.12.01-182405",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
-    "version": "0.1.49",
+    "version": "0.1.50",
     "min_version": "0.1.49",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-145316/NHClash-Windows.zip",
-    "sha256": "b722a3845bfd27df71c10711224981c6a1f33d61a49c6183b5a8146a2c8c07f8",
-    "size": 90310271,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-182405/NHClash-Windows.zip",
+    "sha256": "43a3cc221712d901e3a7e586bf4b7b3fa1567d2dda570e87c7d27f397869da45",
+    "size": 90395276,
     "notes": [
-      "Sửa lỗi tự kết nối lại khi game mất mạng giữa lúc nâng tường, nâng công trình, Làng đêm, Kinh đô Hội, Trò chơi Hội và xin quân.",
-      "Sửa lỗi nhận diện Đột kích Kinh đô Hội trên màn hình vuông 1:1 và cải thiện độ ổn định trên mọi tỉ lệ màn hình.",
-      "Cải thiện độ ổn định thả Cỗ máy công thành và giữ màn hình luôn sáng khi bot chạy."
+      "Sửa lỗi tự động cập nhật trên Windows: hỗ trợ tải nối tiếp khi mạng yếu, giải nén mượt không đơ giao diện, xử lý khóa file Windows Defender và mở đúng NHClash.exe bản mới.",
+      "Kết hợp Nâng công trình và Nâng tường Làng chính: luôn ưu tiên nâng công trình trước, khi còn đúng số thợ để dành mới dùng thợ dư nâng tường sau trên mọi tỉ lệ màn hình.",
+      "Sửa đọc và đổi Đa tài khoản (đọc đủ toàn bộ tài khoản Supercell ID) và thu Xe Tiên dược Làng đêm khi hiện biểu tượng hai chiếc rìu trên mọi tỉ lệ."
     ]
   },
   "android": {
-    "version": "1.0.54",
-    "version_code": 55,
+    "version": "1.0.55",
+    "version_code": 56,
     "min_version_code": 55,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.11.30-145316/NHClash.apk",
-    "sha256": "f519569fd78d9f8fc07bbf460888ff8073a1ce50f80f518f2045cd03a10e0f9a",
-    "size": 65077940,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-182405/NHClash.apk",
+    "sha256": "8596e57d0c70aa8b22d5120ac5cdba390d8d316403c702c33d85b9e0288fc593",
+    "size": 65094324,
     "notes": [
-      "Sửa lỗi tự kết nối lại khi game mất mạng giữa lúc nâng tường, nâng công trình, Làng đêm, Kinh đô Hội, Trò chơi Hội và xin quân.",
-      "Sửa lỗi nhận diện Đột kích Kinh đô Hội trên màn hình vuông 1:1 và cải thiện độ ổn định trên mọi tỉ lệ màn hình.",
-      "Cải thiện độ ổn định thả Cỗ máy công thành và giữ màn hình luôn sáng khi bot chạy."
+      "Sửa lỗi tự động cập nhật trên Windows: hỗ trợ tải nối tiếp khi mạng yếu, giải nén mượt không đơ giao diện, xử lý khóa file Windows Defender và mở đúng NHClash.exe bản mới.",
+      "Kết hợp Nâng công trình và Nâng tường Làng chính: luôn ưu tiên nâng công trình trước, khi còn đúng số thợ để dành mới dùng thợ dư nâng tường sau trên mọi tỉ lệ màn hình.",
+      "Sửa đọc và đổi Đa tài khoản (đọc đủ toàn bộ tài khoản Supercell ID) và thu Xe Tiên dược Làng đêm khi hiện biểu tượng hai chiếc rìu trên mọi tỉ lệ."
     ]
   },
-  "policy_issued_day": 20787,
-  "policy_sig": "9d4a3abfea727a3ded9098de0f844c9f22b7e168a32edd158503ed43f800763de78b6dfb0072184984a8ebd5bad713dbf8f9b13c655fd13f05c418e3d83a6d73"
+  "policy_issued_day": 20788,
+  "policy_sig": "23475f0f162c85f7561178775872e1f71ed0570ddbd27de22dbf1ce739174b75538f1a3dc6de53eee49d21742b124828686c3eaa837e96fea8a2dc8b14f3ef00"
 }
