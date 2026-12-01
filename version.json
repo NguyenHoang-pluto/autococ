@@ -1,35 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T13:21:38Z",
-  "tag": "v2026.12.01-202022",
+  "updated_at": "2026-12-01T14:55:18Z",
+  "tag": "v2026.12.01-215414",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
     "version": "0.1.51",
     "min_version": "0.1.49",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-202022/NHClash-Windows.zip",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-215414/NHClash-Windows.zip",
     "sha256": "2f6a4043ff9c30642f795e741c13843780c7f7c5ac4be048c5be1a4eb4b1ca28",
     "size": 90430921,
     "notes": [
-      "Android: khắc phục lỗi văng khi mở app và lỗi kết nối máy chủ trên máy Android 7 & 8 (kể cả Android 7.0, 7.1.1, VMOS 7.1.1 và cloudphone cũ); tối ưu đồ họa, bộ nhớ và nhạc nền mượt mà.",
-      "Android: sửa lỗi tự dừng và phải bấm Bắt đầu nhiều lần trên cloudphone / VMOS (tự đồng bộ xoay dọc sang ngang, thử lại chạm tạm hủy và tự khởi chạy ngay sau khi cấp quyền quay màn hình).",
-      "Windows & Android: tối ưu độ ổn định vận hành và tốc độ khởi chạy ứng dụng."
+      "Sửa triệt để lỗi bật một lát bị đơ/khựng trên máy Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17).",
+      "Tối ưu quay màn hình, chống xung đột bộ đệm ảnh và tách luồng phản hồi Trợ năng giúp chạm mượt hơn.",
+      "Giữ nguyên khả năng tương thích mượt trên Android 7–8, cloudphone / VMOS và Windows LDPlayer 9.",
+      "Nâng cấp giao diện trang chủ NHClash với màu sắc hiện đại và bố cục phân khu rõ ràng hơn."
     ]
   },
   "android": {
-    "version": "1.0.56",
-    "version_code": 57,
+    "version": "1.0.57",
+    "version_code": 58,
     "min_version_code": 55,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-202022/NHClash.apk",
-    "sha256": "9cf67eddfa44dc0387e2df4d6c356b62aa80d32c63292b77e385eea78b9b6214",
-    "size": 41025693,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-215414/NHClash.apk",
+    "sha256": "3720eb165adbe4d68c9a08a4f7fc5e6cad1ee0f72b098da5a516f75bf8f3aa46",
+    "size": 41030136,
     "notes": [
-      "Android: khắc phục lỗi văng khi mở app và lỗi kết nối máy chủ trên máy Android 7 & 8 (kể cả Android 7.0, 7.1.1, VMOS 7.1.1 và cloudphone cũ); tối ưu đồ họa, bộ nhớ và nhạc nền mượt mà.",
-      "Android: sửa lỗi tự dừng và phải bấm Bắt đầu nhiều lần trên cloudphone / VMOS (tự đồng bộ xoay dọc sang ngang, thử lại chạm tạm hủy và tự khởi chạy ngay sau khi cấp quyền quay màn hình).",
-      "Windows & Android: tối ưu độ ổn định vận hành và tốc độ khởi chạy ứng dụng."
+      "Sửa triệt để lỗi bật một lát bị đơ/khựng trên máy Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17).",
+      "Tối ưu quay màn hình, chống xung đột bộ đệm ảnh và tách luồng phản hồi Trợ năng giúp chạm mượt hơn.",
+      "Giữ nguyên khả năng tương thích mượt trên Android 7–8, cloudphone / VMOS và Windows LDPlayer 9.",
+      "Nâng cấp giao diện trang chủ NHClash với màu sắc hiện đại và bố cục phân khu rõ ràng hơn."
     ]
   },
   "policy_issued_day": 20788,
-  "policy_sig": "3d769a1ad1409e59c66718f7f54accb56d61877c1df0638be45a426316cc180d75502d654e44e19dc953881d567b5288d8cce01a339b859470ab865133e7d80c"
+  "policy_sig": "26592a326d6f48edb0995188d8a7de8a98601c2f7c30ccc62a3a4faee2ff4f46c456bb769604b85d9c6bff8ec948e33532c3d1c4b6fdfaa9b00ba5fde1602936"
 }
