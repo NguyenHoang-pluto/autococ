@@ -1,37 +1,33 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T14:55:18Z",
-  "tag": "v2026.12.01-215414",
+  "updated_at": "2026-12-02T02:28:49Z",
+  "tag": "v2026.12.02-092741",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
-    "version": "0.1.51",
+    "version": "0.1.52",
     "min_version": "0.1.49",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-215414/NHClash-Windows.zip",
-    "sha256": "2f6a4043ff9c30642f795e741c13843780c7f7c5ac4be048c5be1a4eb4b1ca28",
-    "size": 90430921,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-092741/NHClash-Windows.zip",
+    "sha256": "99bb1713e56892036cbbf1f823127ff7c36e328b7fb141ca23849caa254a3bb6",
+    "size": 90431693,
     "notes": [
-      "Sửa triệt để lỗi bật một lát bị đơ/khựng trên máy Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17).",
-      "Tối ưu quay màn hình, chống xung đột bộ đệm ảnh và tách luồng phản hồi Trợ năng giúp chạm mượt hơn.",
-      "Giữ nguyên khả năng tương thích mượt trên Android 7–8, cloudphone / VMOS và Windows LDPlayer 9.",
-      "Nâng cấp giao diện trang chủ NHClash với màu sắc hiện đại và bố cục phân khu rõ ràng hơn."
+      "Sửa lỗi dừng ngay khi bấm Bắt đầu (cả chạy đơn giả lập lẫn Đa giả lập) trên bản Windows 0.1.51.",
+      "Giữ nguyên bản vá tối ưu cho Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17), Android 7–8 và cloudphone / VMOS."
     ]
   },
   "android": {
     "version": "1.0.57",
     "version_code": 58,
     "min_version_code": 55,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.01-215414/NHClash.apk",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-092741/NHClash.apk",
     "sha256": "3720eb165adbe4d68c9a08a4f7fc5e6cad1ee0f72b098da5a516f75bf8f3aa46",
     "size": 41030136,
     "notes": [
-      "Sửa triệt để lỗi bật một lát bị đơ/khựng trên máy Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17).",
-      "Tối ưu quay màn hình, chống xung đột bộ đệm ảnh và tách luồng phản hồi Trợ năng giúp chạm mượt hơn.",
-      "Giữ nguyên khả năng tương thích mượt trên Android 7–8, cloudphone / VMOS và Windows LDPlayer 9.",
-      "Nâng cấp giao diện trang chủ NHClash với màu sắc hiện đại và bố cục phân khu rõ ràng hơn."
+      "Sửa lỗi dừng ngay khi bấm Bắt đầu (cả chạy đơn giả lập lẫn Đa giả lập) trên bản Windows 0.1.51.",
+      "Giữ nguyên bản vá tối ưu cho Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17), Android 7–8 và cloudphone / VMOS."
     ]
   },
-  "policy_issued_day": 20788,
-  "policy_sig": "26592a326d6f48edb0995188d8a7de8a98601c2f7c30ccc62a3a4faee2ff4f46c456bb769604b85d9c6bff8ec948e33532c3d1c4b6fdfaa9b00ba5fde1602936"
+  "policy_issued_day": 20789,
+  "policy_sig": "7e6ddb7a7d2fc9bc5461d12749609d1e3e78cc4cb6d93388fb2deeeed8793786df3fdf9f57ebfbda59ed8a5cdfe627d34f1ad795521d477dee381783d04452dd"
 }
