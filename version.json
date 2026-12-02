@@ -4,7 +4,9 @@
   "tag": "v2026.12.02-143903",
   "blocked": false,
   "block_message": "",
-  "revoked_ids": [],
+  "revoked_ids": [
+    1963595472
+  ],
   "windows": {
     "version": "0.1.54",
     "min_version": "",
@@ -31,5 +33,5 @@
     ]
   },
   "policy_issued_day": 20789,
-  "policy_sig": "3cb6ef7f317e360ae681ab83df93de07defb2eac6f0e674813be0991f0ed34cdbb4d36f8f59b730bbe314f9e33f327860de3ca98d9654ed1824dd3d842613cd1"
+  "policy_sig": "e9b1233cd8feb647e47ab11f8bce4376480af99fc0bd7f56ae1a069ee717ae63d40aae51f56120c0a530e46ddc7ea324ec0b4023c9809ac453d3bcca2892bb24"
 }
