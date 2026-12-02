@@ -1,37 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T07:40:06Z",
-  "tag": "v2026.12.02-143903",
+  "updated_at": "2026-12-02T18:02:20Z",
+  "tag": "v2026.12.03-010115",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.54",
+    "version": "0.1.55",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-143903/NHClash-Windows.zip",
-    "sha256": "0825b77d513a91b95b115e8e7fd6ce57b2df224b7907031dde2a2c242cf8d6f3",
-    "size": 90485805,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-010115/NHClash-Windows.zip",
+    "sha256": "85b9b705cfa99f3add7006b7b7c3306f80b6c686f635057935dcb75894545571",
+    "size": 90558491,
     "notes": [
-      "Làng đêm: cải thiện thả quân ổn định trên mọi tỉ lệ màn hình (1:1 đến 2.6:1, 720p/1080p, màn tai thỏ và giả lập PC không 16:9)",
-      "Làng đêm: thêm nút gạt Đánh lấy sao vĩnh viễn trong Tùy chọn nâng cao (không tự dừng khi hết thưởng sao hôm nay)",
-      "Windows: tăng độ ổn định khi chạy Đa giả lập dài giờ và cập nhật tự động nhanh hơn"
+      "Hỗ trợ CloudPhone / VMOS và mọi tỉ lệ màn hình (1:1 đến 2.6:1): tự động bỏ thanh điều hướng 3 nút Android (trắng/xám đậm) để không lệch tọa độ.",
+      "Sửa lỗi Làng đêm (nhận diện và bấm nút Đầu hàng chuẩn kể cả khi kéo thanh menu nổi hoặc màn hình nhạt màu) và nâng tường / nâng công trình đa tỉ lệ (3200x1440, 1280x720, 540p).",
+      "Sửa lỗi đập hộp (rương Thưởng Sao / Săn lùng kho báu) và nâng cấp tự kết nối lại khi mất mạng / mất đồng bộ trên mọi tỉ lệ kể cả khi thanh menu nổi đè lên hộp thoại."
     ]
   },
   "android": {
-    "version": "1.0.59",
-    "version_code": 60,
+    "version": "1.0.60",
+    "version_code": 61,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-143903/NHClash.apk",
-    "sha256": "1dbf0057ba55351dc9ab2373ca04b7ee6bfb77cfcf28405bc394747556383425",
-    "size": 41032280,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-010115/NHClash.apk",
+    "sha256": "872f8bdaf0e6675b86bbe94c8f8db9b59c3b8aee4bf0613992d69c06ec474b1f",
+    "size": 41236276,
     "notes": [
-      "Làng đêm: cải thiện thả quân ổn định trên mọi tỉ lệ màn hình (1:1 đến 2.6:1, 720p/1080p, màn tai thỏ và giả lập PC không 16:9)",
-      "Làng đêm: thêm nút gạt Đánh lấy sao vĩnh viễn trong Tùy chọn nâng cao (không tự dừng khi hết thưởng sao hôm nay)",
-      "Windows: tăng độ ổn định khi chạy Đa giả lập dài giờ và cập nhật tự động nhanh hơn"
+      "Hỗ trợ CloudPhone / VMOS và mọi tỉ lệ màn hình (1:1 đến 2.6:1): tự động bỏ thanh điều hướng 3 nút Android (trắng/xám đậm) để không lệch tọa độ.",
+      "Sửa lỗi Làng đêm (nhận diện và bấm nút Đầu hàng chuẩn kể cả khi kéo thanh menu nổi hoặc màn hình nhạt màu) và nâng tường / nâng công trình đa tỉ lệ (3200x1440, 1280x720, 540p).",
+      "Sửa lỗi đập hộp (rương Thưởng Sao / Săn lùng kho báu) và nâng cấp tự kết nối lại khi mất mạng / mất đồng bộ trên mọi tỉ lệ kể cả khi thanh menu nổi đè lên hộp thoại."
     ]
   },
-  "policy_issued_day": 20789,
-  "policy_sig": "a9e11d52cd59c218c71eafdc7bc168421ac68e5ae6f38be0c255f9051b8b2da817cdf1a9546e5d053dae46e1781efa0f5a1440210fae5900568b7dbd67261f42"
+  "policy_issued_day": 20790,
+  "policy_sig": "0090ea3dee922095717cf621cb1de8fd101d6f8ada504330d1bfc3e99120fb1de523545fd22b1e05dc36ad05debadfae5432f9c19254cef4a4bab52ca0415872"
 }
