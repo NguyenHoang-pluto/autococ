@@ -1,33 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T02:28:49Z",
-  "tag": "v2026.12.02-092741",
+  "updated_at": "2026-12-02T05:43:00Z",
+  "tag": "v2026.12.02-124151",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
-    "version": "0.1.52",
-    "min_version": "0.1.49",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-092741/NHClash-Windows.zip",
-    "sha256": "99bb1713e56892036cbbf1f823127ff7c36e328b7fb141ca23849caa254a3bb6",
-    "size": 90431693,
+    "version": "0.1.53",
+    "min_version": "",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-124151/NHClash-Windows.zip",
+    "sha256": "ff3965eecaef276ad2ac9b8d63849380fcbe9232fa6550bf9915fe4f385d114b",
+    "size": 90461745,
     "notes": [
-      "Sửa lỗi dừng ngay khi bấm Bắt đầu (cả chạy đơn giả lập lẫn Đa giả lập) trên bản Windows 0.1.51.",
-      "Giữ nguyên bản vá tối ưu cho Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17), Android 7–8 và cloudphone / VMOS."
+      "Đa tài khoản: thêm nút gạt Chạy vòng lặp liên tục dễ bật/tắt ngay trong trang Đa tài khoản, hỗ trợ đầy đủ mọi tỉ lệ màn hình (1:1 đến 2.6:1, QHD+, thanh điều hướng 3 nút)",
+      "Làng đêm: sửa lỗi tự dừng sau 1 lượt ghé khi treo liên tục (Chỉ chạy Làng đêm / Farm dầu tím / Đánh liên tục) và tự khôi phục khi đi thuyền gặp bảng che tạm",
+      "Cải thiện độ ổn định treo máy dài giờ trên Windows và Android, khắc phục tình trạng bot tự dừng bất ngờ sau 5–10 phút"
     ]
   },
   "android": {
-    "version": "1.0.57",
-    "version_code": 58,
-    "min_version_code": 55,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-092741/NHClash.apk",
-    "sha256": "3720eb165adbe4d68c9a08a4f7fc5e6cad1ee0f72b098da5a516f75bf8f3aa46",
-    "size": 41030136,
+    "version": "1.0.58",
+    "version_code": 59,
+    "min_version_code": 0,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-124151/NHClash.apk",
+    "sha256": "dd66542f38e46491724e5aae3734157445b327c18b3731be2f3f54da6b749731",
+    "size": 41031575,
     "notes": [
-      "Sửa lỗi dừng ngay khi bấm Bắt đầu (cả chạy đơn giả lập lẫn Đa giả lập) trên bản Windows 0.1.51.",
-      "Giữ nguyên bản vá tối ưu cho Android đời cao màn hình 120Hz (Galaxy S24 và Android 14–17), Android 7–8 và cloudphone / VMOS."
+      "Đa tài khoản: thêm nút gạt Chạy vòng lặp liên tục dễ bật/tắt ngay trong trang Đa tài khoản, hỗ trợ đầy đủ mọi tỉ lệ màn hình (1:1 đến 2.6:1, QHD+, thanh điều hướng 3 nút)",
+      "Làng đêm: sửa lỗi tự dừng sau 1 lượt ghé khi treo liên tục (Chỉ chạy Làng đêm / Farm dầu tím / Đánh liên tục) và tự khôi phục khi đi thuyền gặp bảng che tạm",
+      "Cải thiện độ ổn định treo máy dài giờ trên Windows và Android, khắc phục tình trạng bot tự dừng bất ngờ sau 5–10 phút"
     ]
   },
   "policy_issued_day": 20789,
-  "policy_sig": "7e6ddb7a7d2fc9bc5461d12749609d1e3e78cc4cb6d93388fb2deeeed8793786df3fdf9f57ebfbda59ed8a5cdfe627d34f1ad795521d477dee381783d04452dd"
+  "policy_sig": "f09d7de0cfc48dfea06fb0de03dfd34f8cbe188df03bc410a0ecd7b4863d4b7c38c92d35442e2ed2b11dbfc4f71b6ab9ec1983ed51b0d510189e756b92cf520b"
 }
