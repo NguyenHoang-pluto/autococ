@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T05:43:00Z",
-  "tag": "v2026.12.02-124151",
+  "updated_at": "2026-12-02T07:40:06Z",
+  "tag": "v2026.12.02-143903",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [],
   "windows": {
-    "version": "0.1.53",
+    "version": "0.1.54",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-124151/NHClash-Windows.zip",
-    "sha256": "ff3965eecaef276ad2ac9b8d63849380fcbe9232fa6550bf9915fe4f385d114b",
-    "size": 90461745,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-143903/NHClash-Windows.zip",
+    "sha256": "0825b77d513a91b95b115e8e7fd6ce57b2df224b7907031dde2a2c242cf8d6f3",
+    "size": 90485805,
     "notes": [
-      "Đa tài khoản: thêm nút gạt Chạy vòng lặp liên tục dễ bật/tắt ngay trong trang Đa tài khoản, hỗ trợ đầy đủ mọi tỉ lệ màn hình (1:1 đến 2.6:1, QHD+, thanh điều hướng 3 nút)",
-      "Làng đêm: sửa lỗi tự dừng sau 1 lượt ghé khi treo liên tục (Chỉ chạy Làng đêm / Farm dầu tím / Đánh liên tục) và tự khôi phục khi đi thuyền gặp bảng che tạm",
-      "Cải thiện độ ổn định treo máy dài giờ trên Windows và Android, khắc phục tình trạng bot tự dừng bất ngờ sau 5–10 phút"
+      "Làng đêm: cải thiện thả quân ổn định trên mọi tỉ lệ màn hình (1:1 đến 2.6:1, 720p/1080p, màn tai thỏ và giả lập PC không 16:9)",
+      "Làng đêm: thêm nút gạt Đánh lấy sao vĩnh viễn trong Tùy chọn nâng cao (không tự dừng khi hết thưởng sao hôm nay)",
+      "Windows: tăng độ ổn định khi chạy Đa giả lập dài giờ và cập nhật tự động nhanh hơn"
     ]
   },
   "android": {
-    "version": "1.0.58",
-    "version_code": 59,
+    "version": "1.0.59",
+    "version_code": 60,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-124151/NHClash.apk",
-    "sha256": "dd66542f38e46491724e5aae3734157445b327c18b3731be2f3f54da6b749731",
-    "size": 41031575,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.02-143903/NHClash.apk",
+    "sha256": "1dbf0057ba55351dc9ab2373ca04b7ee6bfb77cfcf28405bc394747556383425",
+    "size": 41032280,
     "notes": [
-      "Đa tài khoản: thêm nút gạt Chạy vòng lặp liên tục dễ bật/tắt ngay trong trang Đa tài khoản, hỗ trợ đầy đủ mọi tỉ lệ màn hình (1:1 đến 2.6:1, QHD+, thanh điều hướng 3 nút)",
-      "Làng đêm: sửa lỗi tự dừng sau 1 lượt ghé khi treo liên tục (Chỉ chạy Làng đêm / Farm dầu tím / Đánh liên tục) và tự khôi phục khi đi thuyền gặp bảng che tạm",
-      "Cải thiện độ ổn định treo máy dài giờ trên Windows và Android, khắc phục tình trạng bot tự dừng bất ngờ sau 5–10 phút"
+      "Làng đêm: cải thiện thả quân ổn định trên mọi tỉ lệ màn hình (1:1 đến 2.6:1, 720p/1080p, màn tai thỏ và giả lập PC không 16:9)",
+      "Làng đêm: thêm nút gạt Đánh lấy sao vĩnh viễn trong Tùy chọn nâng cao (không tự dừng khi hết thưởng sao hôm nay)",
+      "Windows: tăng độ ổn định khi chạy Đa giả lập dài giờ và cập nhật tự động nhanh hơn"
     ]
   },
   "policy_issued_day": 20789,
-  "policy_sig": "f09d7de0cfc48dfea06fb0de03dfd34f8cbe188df03bc410a0ecd7b4863d4b7c38c92d35442e2ed2b11dbfc4f71b6ab9ec1983ed51b0d510189e756b92cf520b"
+  "policy_sig": "3cb6ef7f317e360ae681ab83df93de07defb2eac6f0e674813be0991f0ed34cdbb4d36f8f59b730bbe314f9e33f327860de3ca98d9654ed1824dd3d842613cd1"
 }
