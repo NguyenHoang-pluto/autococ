@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T03:49:01Z",
-  "tag": "v2026.12.03-104800",
+  "updated_at": "2026-12-03T11:43:14Z",
+  "tag": "v2026.12.03-184210",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -10,30 +10,30 @@
   "windows": {
     "version": "0.1.55",
     "min_version": "0.1.55",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-104800/NHClash-Windows.zip",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-184210/NHClash-Windows.zip",
     "sha256": "85b9b705cfa99f3add7006b7b7c3306f80b6c686f635057935dcb75894545571",
     "size": 90558491,
     "notes": [
-      "Sửa thanh menu nổi bị lệch giữa màn hình trên CloudPhone và VMOS: thu gọn hợp lý, cố định gọn mép trên vùng trống (không che rương, đồng hồ, kho, tài nguyên) và tự đặt lại vị trí cũ bị lệch",
-      "Sửa thả bình phép Làng chính rơi sát dưới chân quân (khi đặt 0 giây) kể cả trên máy CloudPhone gửi chạm chậm, đồng thời tự né thanh menu nổi",
-      "Sửa thả quân, đầu hàng, đọc tài nguyên và đập rương Làng chính ổn định trên CloudPhone và VMOS (hỗ trợ màu nhạt, nén video, thanh điều hướng trắng, thẻ phóng to/thu nhỏ)",
-      "Sửa Làng đêm trên CloudPhone: đánh liền mạch ngay sau khi thu mỏ và Xe Tiên dược, không bị bỏ qua trận quay về Làng chính"
+      "Android 1.0.62: Sửa nâng tường 1-2 viên cuối cùng (tự nâng từng đoạn khi còn 1 viên hoặc tường đứng lẻ) trên mọi tỉ lệ & CloudPhone / VMOS.",
+      "Sửa nâng công trình Làng chính (nhận diện bảng thợ xây, Thợ yêu tinh, bộ lọc, hộp thoại xác nhận, Dầu đen & Trạm chế tạo) trên mọi tỉ lệ & CloudPhone / VMOS.",
+      "Sửa đổi tài khoản Supercell ID trên CloudPhone / VMOS (tự chạm lại khi lag, thoát bảng khi lỗi, giữ đúng thời gian chờ 10 phút).",
+      "Sửa Làng đêm bấm Kết thúc trận chiến, Đầu hàng và Về làng ổn định trên mọi tỉ lệ 1:1..2.6:1 & CloudPhone / VMOS (tự né thanh nổi khi bị che)."
     ]
   },
   "android": {
-    "version": "1.0.61",
-    "version_code": 62,
+    "version": "1.0.62",
+    "version_code": 63,
     "min_version_code": 62,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-104800/NHClash.apk",
-    "sha256": "1b271947026e53cfa44c37cdf012c92d3598238b1d68e13c74967787eb7e2ddb",
-    "size": 41241073,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-184210/NHClash.apk",
+    "sha256": "844b35dac4bb0d9986e1b2e8ac7f514689a394aa5c2522770837e4c6962e9e6a",
+    "size": 41246503,
     "notes": [
-      "Sửa thanh menu nổi bị lệch giữa màn hình trên CloudPhone và VMOS: thu gọn hợp lý, cố định gọn mép trên vùng trống (không che rương, đồng hồ, kho, tài nguyên) và tự đặt lại vị trí cũ bị lệch",
-      "Sửa thả bình phép Làng chính rơi sát dưới chân quân (khi đặt 0 giây) kể cả trên máy CloudPhone gửi chạm chậm, đồng thời tự né thanh menu nổi",
-      "Sửa thả quân, đầu hàng, đọc tài nguyên và đập rương Làng chính ổn định trên CloudPhone và VMOS (hỗ trợ màu nhạt, nén video, thanh điều hướng trắng, thẻ phóng to/thu nhỏ)",
-      "Sửa Làng đêm trên CloudPhone: đánh liền mạch ngay sau khi thu mỏ và Xe Tiên dược, không bị bỏ qua trận quay về Làng chính"
+      "Android 1.0.62: Sửa nâng tường 1-2 viên cuối cùng (tự nâng từng đoạn khi còn 1 viên hoặc tường đứng lẻ) trên mọi tỉ lệ & CloudPhone / VMOS.",
+      "Sửa nâng công trình Làng chính (nhận diện bảng thợ xây, Thợ yêu tinh, bộ lọc, hộp thoại xác nhận, Dầu đen & Trạm chế tạo) trên mọi tỉ lệ & CloudPhone / VMOS.",
+      "Sửa đổi tài khoản Supercell ID trên CloudPhone / VMOS (tự chạm lại khi lag, thoát bảng khi lỗi, giữ đúng thời gian chờ 10 phút).",
+      "Sửa Làng đêm bấm Kết thúc trận chiến, Đầu hàng và Về làng ổn định trên mọi tỉ lệ 1:1..2.6:1 & CloudPhone / VMOS (tự né thanh nổi khi bị che)."
     ]
   },
   "policy_issued_day": 20790,
-  "policy_sig": "41fbb525f9cb4d61961f719ac31dfd03377a3b33bc7d564402858d8023616bf76d0863c4f67d3d936461dffd38db4ad982d74fa090cef4a259f363301003d550"
+  "policy_sig": "dc4907e348df4a360ccad287f1215da1a9de42f897adad96b22491850c8773871533ff96a9a577193e7921085a55fc7a5d5e2517a4907cb5d9f626d89f17e1df"
 }
