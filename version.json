@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T11:43:14Z",
-  "tag": "v2026.12.03-184210",
+  "updated_at": "2026-12-04T11:01:55Z",
+  "tag": "v2026.12.04-180057",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.55",
-    "min_version": "0.1.55",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-184210/NHClash-Windows.zip",
-    "sha256": "85b9b705cfa99f3add7006b7b7c3306f80b6c686f635057935dcb75894545571",
-    "size": 90558491,
+    "version": "0.1.56",
+    "min_version": "0.1.56",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-180057/NHClash-Windows.zip",
+    "sha256": "12c5fbe674758cc1ebb81a8abc640b254bf7d8227bfc101547ff966fd00bf027",
+    "size": 90588970,
     "notes": [
-      "Android 1.0.62: Sửa nâng tường 1-2 viên cuối cùng (tự nâng từng đoạn khi còn 1 viên hoặc tường đứng lẻ) trên mọi tỉ lệ & CloudPhone / VMOS.",
-      "Sửa nâng công trình Làng chính (nhận diện bảng thợ xây, Thợ yêu tinh, bộ lọc, hộp thoại xác nhận, Dầu đen & Trạm chế tạo) trên mọi tỉ lệ & CloudPhone / VMOS.",
-      "Sửa đổi tài khoản Supercell ID trên CloudPhone / VMOS (tự chạm lại khi lag, thoát bảng khi lỗi, giữ đúng thời gian chờ 10 phút).",
-      "Sửa Làng đêm bấm Kết thúc trận chiến, Đầu hàng và Về làng ổn định trên mọi tỉ lệ 1:1..2.6:1 & CloudPhone / VMOS (tự né thanh nổi khi bị che)."
+      "Windows 0.1.56 & Android 1.0.63: Sửa nhận diện và thả lính sự kiện Giáng sinh (màu trắng) cùng các thẻ viền sáng (Balloon, Lightning, Phép Hội) trên mọi tỉ lệ 1:1..2,6:1, tai thỏ và CloudPhone / VMOS.",
+      "Hoàn thiện chức năng Đóng góp quân cho Hội thông minh trên mọi tỉ lệ 1:1..2,6:1 & CloudPhone / VMOS (hỗ trợ đủ 17 Siêu quân, nhớ tên người xin, không bấm Ngọc).",
+      "Tăng tốc độ đóng góp liên tục nhanh mượt và giữ nguyên khung trò chuyện khi chọn chế độ Chỉ đóng góp.",
+      "Bổ sung chủ đề giao diện Giáng sinh mới."
     ]
   },
   "android": {
-    "version": "1.0.62",
-    "version_code": 63,
-    "min_version_code": 62,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.03-184210/NHClash.apk",
-    "sha256": "844b35dac4bb0d9986e1b2e8ac7f514689a394aa5c2522770837e4c6962e9e6a",
-    "size": 41246503,
+    "version": "1.0.63",
+    "version_code": 64,
+    "min_version_code": 64,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-180057/NHClash.apk",
+    "sha256": "66aec71fa835117f79ea2cc5e11c54fed47fc0df59cb7d16f8a461614fcbdabf",
+    "size": 41256198,
     "notes": [
-      "Android 1.0.62: Sửa nâng tường 1-2 viên cuối cùng (tự nâng từng đoạn khi còn 1 viên hoặc tường đứng lẻ) trên mọi tỉ lệ & CloudPhone / VMOS.",
-      "Sửa nâng công trình Làng chính (nhận diện bảng thợ xây, Thợ yêu tinh, bộ lọc, hộp thoại xác nhận, Dầu đen & Trạm chế tạo) trên mọi tỉ lệ & CloudPhone / VMOS.",
-      "Sửa đổi tài khoản Supercell ID trên CloudPhone / VMOS (tự chạm lại khi lag, thoát bảng khi lỗi, giữ đúng thời gian chờ 10 phút).",
-      "Sửa Làng đêm bấm Kết thúc trận chiến, Đầu hàng và Về làng ổn định trên mọi tỉ lệ 1:1..2.6:1 & CloudPhone / VMOS (tự né thanh nổi khi bị che)."
+      "Windows 0.1.56 & Android 1.0.63: Sửa nhận diện và thả lính sự kiện Giáng sinh (màu trắng) cùng các thẻ viền sáng (Balloon, Lightning, Phép Hội) trên mọi tỉ lệ 1:1..2,6:1, tai thỏ và CloudPhone / VMOS.",
+      "Hoàn thiện chức năng Đóng góp quân cho Hội thông minh trên mọi tỉ lệ 1:1..2,6:1 & CloudPhone / VMOS (hỗ trợ đủ 17 Siêu quân, nhớ tên người xin, không bấm Ngọc).",
+      "Tăng tốc độ đóng góp liên tục nhanh mượt và giữ nguyên khung trò chuyện khi chọn chế độ Chỉ đóng góp.",
+      "Bổ sung chủ đề giao diện Giáng sinh mới."
     ]
   },
-  "policy_issued_day": 20790,
-  "policy_sig": "dc4907e348df4a360ccad287f1215da1a9de42f897adad96b22491850c8773871533ff96a9a577193e7921085a55fc7a5d5e2517a4907cb5d9f626d89f17e1df"
+  "policy_issued_day": 20791,
+  "policy_sig": "e1ab345d09459b7d408eb5b0e8bf48a81e7344d085135a042e9f8dee875d40a649674f0c5ee41a72604119f926e7f9ccd3b9418bc88e7b6a50c3841537da8e8d"
 }
