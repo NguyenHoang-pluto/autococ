@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T11:01:55Z",
-  "tag": "v2026.12.04-180057",
+  "updated_at": "2026-12-04T13:25:51Z",
+  "tag": "v2026.12.04-202440",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.56",
-    "min_version": "0.1.56",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-180057/NHClash-Windows.zip",
-    "sha256": "12c5fbe674758cc1ebb81a8abc640b254bf7d8227bfc101547ff966fd00bf027",
-    "size": 90588970,
+    "version": "0.1.57",
+    "min_version": "0.1.57",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-202440/NHClash-Windows.zip",
+    "sha256": "383db0b530577738868d2d6c79cbb018487f622ba3ef5989f0c38b8c1d18f848",
+    "size": 90662544,
     "notes": [
-      "Windows 0.1.56 & Android 1.0.63: Sửa nhận diện và thả lính sự kiện Giáng sinh (màu trắng) cùng các thẻ viền sáng (Balloon, Lightning, Phép Hội) trên mọi tỉ lệ 1:1..2,6:1, tai thỏ và CloudPhone / VMOS.",
-      "Hoàn thiện chức năng Đóng góp quân cho Hội thông minh trên mọi tỉ lệ 1:1..2,6:1 & CloudPhone / VMOS (hỗ trợ đủ 17 Siêu quân, nhớ tên người xin, không bấm Ngọc).",
-      "Tăng tốc độ đóng góp liên tục nhanh mượt và giữ nguyên khung trò chuyện khi chọn chế độ Chỉ đóng góp.",
-      "Bổ sung chủ đề giao diện Giáng sinh mới."
+      "Làng chính — Vị trí thả phép mới: thêm chế độ Thả trước 1 đoạn (thả xung quanh ngay trước mặt quân 1 đoạn nhỏ, tự tính thời gian thả và tốc độ di chuyển từng loại quân, hiệu chỉnh đều 360° trên mọi tỉ lệ 1:1..2,6:1).",
+      "Đóng góp quân Hội: tách thành tab Đóng góp quân riêng trong Làng chính và thêm chế độ Đóng góp ↔ Farm 90% (tự đóng góp liên tục tới khi cạn tài nguyên -> tự đi farm tới khi kho đạt ~90% -> quay lại đóng góp theo vòng lặp).",
+      "Kinh đô Hội: tự xác nhận hộp thoại Kho chứa vàng kinh đô sắp đầy, ném phép trúng trực tiếp công trình, tự đổi tài khoản sau khi đánh xong hết lượt Đột kích, và thêm tùy chọn Thoát game vào lại sau khi thả sạch quân & phép (mặc định tắt).",
+      "Làng đêm: sửa lỗi kẹt màn hình Đang tìm kiếm đối thủ... trên mọi tỉ lệ màn hình & CloudPhone / VMOS (tự bấm Hủy và tìm trận lại)."
     ]
   },
   "android": {
-    "version": "1.0.63",
-    "version_code": 64,
-    "min_version_code": 64,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-180057/NHClash.apk",
-    "sha256": "66aec71fa835117f79ea2cc5e11c54fed47fc0df59cb7d16f8a461614fcbdabf",
-    "size": 41256198,
+    "version": "1.0.64",
+    "version_code": 65,
+    "min_version_code": 65,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-202440/NHClash.apk",
+    "sha256": "9b963ec895662710a9dbec0b5776feb0a3d5c795bd893b43c2e636f3b3fc6698",
+    "size": 41269543,
     "notes": [
-      "Windows 0.1.56 & Android 1.0.63: Sửa nhận diện và thả lính sự kiện Giáng sinh (màu trắng) cùng các thẻ viền sáng (Balloon, Lightning, Phép Hội) trên mọi tỉ lệ 1:1..2,6:1, tai thỏ và CloudPhone / VMOS.",
-      "Hoàn thiện chức năng Đóng góp quân cho Hội thông minh trên mọi tỉ lệ 1:1..2,6:1 & CloudPhone / VMOS (hỗ trợ đủ 17 Siêu quân, nhớ tên người xin, không bấm Ngọc).",
-      "Tăng tốc độ đóng góp liên tục nhanh mượt và giữ nguyên khung trò chuyện khi chọn chế độ Chỉ đóng góp.",
-      "Bổ sung chủ đề giao diện Giáng sinh mới."
+      "Làng chính — Vị trí thả phép mới: thêm chế độ Thả trước 1 đoạn (thả xung quanh ngay trước mặt quân 1 đoạn nhỏ, tự tính thời gian thả và tốc độ di chuyển từng loại quân, hiệu chỉnh đều 360° trên mọi tỉ lệ 1:1..2,6:1).",
+      "Đóng góp quân Hội: tách thành tab Đóng góp quân riêng trong Làng chính và thêm chế độ Đóng góp ↔ Farm 90% (tự đóng góp liên tục tới khi cạn tài nguyên -> tự đi farm tới khi kho đạt ~90% -> quay lại đóng góp theo vòng lặp).",
+      "Kinh đô Hội: tự xác nhận hộp thoại Kho chứa vàng kinh đô sắp đầy, ném phép trúng trực tiếp công trình, tự đổi tài khoản sau khi đánh xong hết lượt Đột kích, và thêm tùy chọn Thoát game vào lại sau khi thả sạch quân & phép (mặc định tắt).",
+      "Làng đêm: sửa lỗi kẹt màn hình Đang tìm kiếm đối thủ... trên mọi tỉ lệ màn hình & CloudPhone / VMOS (tự bấm Hủy và tìm trận lại)."
     ]
   },
   "policy_issued_day": 20791,
-  "policy_sig": "e1ab345d09459b7d408eb5b0e8bf48a81e7344d085135a042e9f8dee875d40a649674f0c5ee41a72604119f926e7f9ccd3b9418bc88e7b6a50c3841537da8e8d"
+  "policy_sig": "f6533c34a9b18eda968fcccc7a6503aac940045d3de3a5ae679b7822ce0159d208cadfefbab30f029af63828c3c0ba54c0a98705618ed5f1a4ac67ab7d5ce9b3"
 }
