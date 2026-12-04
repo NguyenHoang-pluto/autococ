@@ -1,39 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T13:25:51Z",
-  "tag": "v2026.12.04-202440",
+  "updated_at": "2026-12-04T14:35:54Z",
+  "tag": "v2026.12.04-213449",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.57",
-    "min_version": "0.1.57",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-202440/NHClash-Windows.zip",
-    "sha256": "383db0b530577738868d2d6c79cbb018487f622ba3ef5989f0c38b8c1d18f848",
-    "size": 90662544,
+    "version": "0.1.58",
+    "min_version": "0.1.58",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-213449/NHClash-Windows.zip",
+    "sha256": "804d2314c7f77269a6357b64e84d34aaacd239cbeef3cfd84f30f5976a38aec4",
+    "size": 90670255,
     "notes": [
-      "Làng chính — Vị trí thả phép mới: thêm chế độ Thả trước 1 đoạn (thả xung quanh ngay trước mặt quân 1 đoạn nhỏ, tự tính thời gian thả và tốc độ di chuyển từng loại quân, hiệu chỉnh đều 360° trên mọi tỉ lệ 1:1..2,6:1).",
-      "Đóng góp quân Hội: tách thành tab Đóng góp quân riêng trong Làng chính và thêm chế độ Đóng góp ↔ Farm 90% (tự đóng góp liên tục tới khi cạn tài nguyên -> tự đi farm tới khi kho đạt ~90% -> quay lại đóng góp theo vòng lặp).",
-      "Kinh đô Hội: tự xác nhận hộp thoại Kho chứa vàng kinh đô sắp đầy, ném phép trúng trực tiếp công trình, tự đổi tài khoản sau khi đánh xong hết lượt Đột kích, và thêm tùy chọn Thoát game vào lại sau khi thả sạch quân & phép (mặc định tắt).",
-      "Làng đêm: sửa lỗi kẹt màn hình Đang tìm kiếm đối thủ... trên mọi tỉ lệ màn hình & CloudPhone / VMOS (tự bấm Hủy và tìm trận lại)."
+      "Sửa lỗi nâng tường trên CloudPhone (472p/540p) và đọc giá giảm Vé Vàng chữ xanh lá.",
+      "Sửa lỗi không thấy đảo Lò luyện kim và Khinh khí cầu Kinh đô Hội trên mọi tỉ lệ màn hình (1:1..2.6:1) và máy tai thỏ."
     ]
   },
   "android": {
-    "version": "1.0.64",
-    "version_code": 65,
-    "min_version_code": 65,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-202440/NHClash.apk",
-    "sha256": "9b963ec895662710a9dbec0b5776feb0a3d5c795bd893b43c2e636f3b3fc6698",
-    "size": 41269543,
+    "version": "1.0.65",
+    "version_code": 66,
+    "min_version_code": 66,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-213449/NHClash.apk",
+    "sha256": "9c1b9f1f4446355880ecc4ef19864857799e6c793545a3115589ad4d7be49b4b",
+    "size": 41271355,
     "notes": [
-      "Làng chính — Vị trí thả phép mới: thêm chế độ Thả trước 1 đoạn (thả xung quanh ngay trước mặt quân 1 đoạn nhỏ, tự tính thời gian thả và tốc độ di chuyển từng loại quân, hiệu chỉnh đều 360° trên mọi tỉ lệ 1:1..2,6:1).",
-      "Đóng góp quân Hội: tách thành tab Đóng góp quân riêng trong Làng chính và thêm chế độ Đóng góp ↔ Farm 90% (tự đóng góp liên tục tới khi cạn tài nguyên -> tự đi farm tới khi kho đạt ~90% -> quay lại đóng góp theo vòng lặp).",
-      "Kinh đô Hội: tự xác nhận hộp thoại Kho chứa vàng kinh đô sắp đầy, ném phép trúng trực tiếp công trình, tự đổi tài khoản sau khi đánh xong hết lượt Đột kích, và thêm tùy chọn Thoát game vào lại sau khi thả sạch quân & phép (mặc định tắt).",
-      "Làng đêm: sửa lỗi kẹt màn hình Đang tìm kiếm đối thủ... trên mọi tỉ lệ màn hình & CloudPhone / VMOS (tự bấm Hủy và tìm trận lại)."
+      "Sửa lỗi nâng tường trên CloudPhone (472p/540p) và đọc giá giảm Vé Vàng chữ xanh lá.",
+      "Sửa lỗi không thấy đảo Lò luyện kim và Khinh khí cầu Kinh đô Hội trên mọi tỉ lệ màn hình (1:1..2.6:1) và máy tai thỏ."
     ]
   },
   "policy_issued_day": 20791,
-  "policy_sig": "f6533c34a9b18eda968fcccc7a6503aac940045d3de3a5ae679b7822ce0159d208cadfefbab30f029af63828c3c0ba54c0a98705618ed5f1a4ac67ab7d5ce9b3"
+  "policy_sig": "152879420d8c7c954ffd0f93f51cbbe1f7962aedc841005baa31c4cc0e607decb07329de860e47bfc63f10ade9adefe4c1f4f3f98937ac872c67172d726ef17b"
 }
