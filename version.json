@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T09:26:24Z",
-  "tag": "v2026.12.06-162514",
+  "updated_at": "2026-12-06T12:57:03Z",
+  "tag": "v2026.12.06-195551",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.59",
-    "min_version": "0.1.59",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-162514/NHClash-Windows.zip",
-    "sha256": "7d4a37938ad0df61dd4559f842a437325ba5daf9dd1e91425f5006353924bef9",
-    "size": 90692824,
+    "version": "0.1.60",
+    "min_version": "0.1.60",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-195551/NHClash-Windows.zip",
+    "sha256": "e0ef6843810e897d3579e898dd7447ab81fc2c18ca040bddc7175c9beba63866",
+    "size": 90732766,
     "notes": [
-      "Windows 0.1.59 & Android 1.0.66: Tăng số lần tự kết nối lại khi mất mạng lên 30 lần liên tiếp, giãn nhịp và tự khởi động lại Clash of Clans khi kẹt màn hình Tải lại trò chơi.",
-      "Đa tài khoản: tự xử lý mất kết nối giữa lúc đang chuyển tài khoản, giữ nút nổi gọn trên Android, tối ưu xác minh trên CloudPhone và thử lại nhanh hơn (3 -> 10 -> 30 phút).",
-      "Khắc phục lỗi dừng đột ngột khi bấm Tạm dừng rồi Chạy tiếp trong lúc đang khôi phục mất mạng.",
-      "Kinh đô Hội: khắc phục kẹt nút Đóng góp 0 khi hết Vàng Kinh đô trên cả điện thoại màn rộng và PC."
+      "Sửa lỗi đa tài khoản đọc lặp, nhân đôi và sai thứ tự khi nhiều tài khoản trên mọi tỉ lệ màn hình & CloudPhone/VMOS",
+      "Tăng tốc độ khởi động và đổi tài khoản (không đọc lại toàn bộ danh sách mỗi lần chạy, tự bỏ qua tài khoản đã đăng xuất)",
+      "Cải thiện tự chuyển tài khoản thông minh (đầy kho Làng chính, xong Kinh đô Hội, hết sao Làng đêm, xong Trò chơi Hội) trên máy tai thỏ & CloudPhone",
+      "Tăng tốc độ thả lính Làng đêm và sửa lỗi bấm đầu hàng/hủy lặp lại trên CloudPhone/VMOS"
     ]
   },
   "android": {
-    "version": "1.0.66",
-    "version_code": 67,
-    "min_version_code": 67,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-162514/NHClash.apk",
-    "sha256": "4541b3cb374c6ccb2d703680b92851a17fbd5d34866ba99a612c674026f53c78",
-    "size": 41275786,
+    "version": "1.0.67",
+    "version_code": 68,
+    "min_version_code": 68,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-195551/NHClash.apk",
+    "sha256": "bf00e68eaf46849204085de9dd39367502356e5e5564ac4eadcfd5f63cf729cd",
+    "size": 41289776,
     "notes": [
-      "Windows 0.1.59 & Android 1.0.66: Tăng số lần tự kết nối lại khi mất mạng lên 30 lần liên tiếp, giãn nhịp và tự khởi động lại Clash of Clans khi kẹt màn hình Tải lại trò chơi.",
-      "Đa tài khoản: tự xử lý mất kết nối giữa lúc đang chuyển tài khoản, giữ nút nổi gọn trên Android, tối ưu xác minh trên CloudPhone và thử lại nhanh hơn (3 -> 10 -> 30 phút).",
-      "Khắc phục lỗi dừng đột ngột khi bấm Tạm dừng rồi Chạy tiếp trong lúc đang khôi phục mất mạng.",
-      "Kinh đô Hội: khắc phục kẹt nút Đóng góp 0 khi hết Vàng Kinh đô trên cả điện thoại màn rộng và PC."
+      "Sửa lỗi đa tài khoản đọc lặp, nhân đôi và sai thứ tự khi nhiều tài khoản trên mọi tỉ lệ màn hình & CloudPhone/VMOS",
+      "Tăng tốc độ khởi động và đổi tài khoản (không đọc lại toàn bộ danh sách mỗi lần chạy, tự bỏ qua tài khoản đã đăng xuất)",
+      "Cải thiện tự chuyển tài khoản thông minh (đầy kho Làng chính, xong Kinh đô Hội, hết sao Làng đêm, xong Trò chơi Hội) trên máy tai thỏ & CloudPhone",
+      "Tăng tốc độ thả lính Làng đêm và sửa lỗi bấm đầu hàng/hủy lặp lại trên CloudPhone/VMOS"
     ]
   },
   "policy_issued_day": 20793,
-  "policy_sig": "ad1c2d358c9d5e8ceb4261484267e2446edb90fd141c1501942e1fa6659318a17b353bc915ddf58f28ca379f550a5c26131a6b241d5762c9a346609196bf23c0"
+  "policy_sig": "4c80d8f13354d56257ab5559ea020a3898f2d0d7014c49c5cb9adf40048d3222540203cdf3358525087df22bacb043f8a8d47847e24f1c8a5b734e2414d24082"
 }
