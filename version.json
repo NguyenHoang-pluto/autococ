@@ -1,35 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T14:35:54Z",
-  "tag": "v2026.12.04-213449",
+  "updated_at": "2026-12-06T09:26:24Z",
+  "tag": "v2026.12.06-162514",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.58",
-    "min_version": "0.1.58",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-213449/NHClash-Windows.zip",
-    "sha256": "804d2314c7f77269a6357b64e84d34aaacd239cbeef3cfd84f30f5976a38aec4",
-    "size": 90670255,
+    "version": "0.1.59",
+    "min_version": "0.1.59",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-162514/NHClash-Windows.zip",
+    "sha256": "7d4a37938ad0df61dd4559f842a437325ba5daf9dd1e91425f5006353924bef9",
+    "size": 90692824,
     "notes": [
-      "Sửa lỗi nâng tường trên CloudPhone (472p/540p) và đọc giá giảm Vé Vàng chữ xanh lá.",
-      "Sửa lỗi không thấy đảo Lò luyện kim và Khinh khí cầu Kinh đô Hội trên mọi tỉ lệ màn hình (1:1..2.6:1) và máy tai thỏ."
+      "Windows 0.1.59 & Android 1.0.66: Tăng số lần tự kết nối lại khi mất mạng lên 30 lần liên tiếp, giãn nhịp và tự khởi động lại Clash of Clans khi kẹt màn hình Tải lại trò chơi.",
+      "Đa tài khoản: tự xử lý mất kết nối giữa lúc đang chuyển tài khoản, giữ nút nổi gọn trên Android, tối ưu xác minh trên CloudPhone và thử lại nhanh hơn (3 -> 10 -> 30 phút).",
+      "Khắc phục lỗi dừng đột ngột khi bấm Tạm dừng rồi Chạy tiếp trong lúc đang khôi phục mất mạng.",
+      "Kinh đô Hội: khắc phục kẹt nút Đóng góp 0 khi hết Vàng Kinh đô trên cả điện thoại màn rộng và PC."
     ]
   },
   "android": {
-    "version": "1.0.65",
-    "version_code": 66,
-    "min_version_code": 66,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.04-213449/NHClash.apk",
-    "sha256": "9c1b9f1f4446355880ecc4ef19864857799e6c793545a3115589ad4d7be49b4b",
-    "size": 41271355,
+    "version": "1.0.66",
+    "version_code": 67,
+    "min_version_code": 67,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-162514/NHClash.apk",
+    "sha256": "4541b3cb374c6ccb2d703680b92851a17fbd5d34866ba99a612c674026f53c78",
+    "size": 41275786,
     "notes": [
-      "Sửa lỗi nâng tường trên CloudPhone (472p/540p) và đọc giá giảm Vé Vàng chữ xanh lá.",
-      "Sửa lỗi không thấy đảo Lò luyện kim và Khinh khí cầu Kinh đô Hội trên mọi tỉ lệ màn hình (1:1..2.6:1) và máy tai thỏ."
+      "Windows 0.1.59 & Android 1.0.66: Tăng số lần tự kết nối lại khi mất mạng lên 30 lần liên tiếp, giãn nhịp và tự khởi động lại Clash of Clans khi kẹt màn hình Tải lại trò chơi.",
+      "Đa tài khoản: tự xử lý mất kết nối giữa lúc đang chuyển tài khoản, giữ nút nổi gọn trên Android, tối ưu xác minh trên CloudPhone và thử lại nhanh hơn (3 -> 10 -> 30 phút).",
+      "Khắc phục lỗi dừng đột ngột khi bấm Tạm dừng rồi Chạy tiếp trong lúc đang khôi phục mất mạng.",
+      "Kinh đô Hội: khắc phục kẹt nút Đóng góp 0 khi hết Vàng Kinh đô trên cả điện thoại màn rộng và PC."
     ]
   },
-  "policy_issued_day": 20791,
-  "policy_sig": "152879420d8c7c954ffd0f93f51cbbe1f7962aedc841005baa31c4cc0e607decb07329de860e47bfc63f10ade9adefe4c1f4f3f98937ac872c67172d726ef17b"
+  "policy_issued_day": 20793,
+  "policy_sig": "ad1c2d358c9d5e8ceb4261484267e2446edb90fd141c1501942e1fa6659318a17b353bc915ddf58f28ca379f550a5c26131a6b241d5762c9a346609196bf23c0"
 }
