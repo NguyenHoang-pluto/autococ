@@ -1,37 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T11:41:11Z",
-  "tag": "v2026.12.07-184004",
+  "updated_at": "2026-12-07T12:58:33Z",
+  "tag": "v2026.12.07-195739",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.62",
+    "version": "0.1.63",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-184004/NHClash-Windows.zip",
-    "sha256": "719e30e3fdb69543ed91b02d3ce91554559eae5ce6a9074f3b28c7d964d57d98",
-    "size": 91152400,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-195739/NHClash-Windows.zip",
+    "sha256": "b380bb2769fc2f34da5b54ef89214788741d4300856aff26869ff0e8e541b717",
+    "size": 76774351,
     "notes": [
-      "Android v1.0.70: Thêm chức năng Sắp xếp nhà (chép sơ đồ từ link, trang web, ảnh có link OCR, tự sao lưu & khôi phục lịch sử 1 chạm)",
-      "Android v1.0.70: Sửa lỗi Kinh đô Hội không mở Lò luyện kim / chạm hụt Khinh khí cầu trên điện thoại màn rộng 20:9 tai thỏ (2408x1080), lọc nhầm rừng tối, chịu bộ lọc màu ấm & tự tránh nút nổi",
-      "Sửa gọn nhãn TH trên tab Gợi ý 21 Combo 3 Sao (TH7–TH17) Android"
+      "Thêm ô xác nhận Điều khoản Sử dụng & Quyền riêng tư trước khi kích hoạt và mục xem trực tiếp trong app (Windows & Android).",
+      "Giảm gọn dung lượng gói cài đặt (~15 MB, gỡ file âm thanh nền, giữ nguyên toàn bộ giao diện Giáng sinh).",
+      "Cập nhật trang web với Điều khoản Sử dụng, Chính sách hoàn tiền & Quyền riêng tư mới."
     ]
   },
   "android": {
-    "version": "1.0.70",
-    "version_code": 71,
+    "version": "1.0.71",
+    "version_code": 72,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-184004/NHClash.apk",
-    "sha256": "3c1a429a7b0e040f2e8898fa42ac89ed82289740ddff5e253268edc7ac04b6f6",
-    "size": 41608258,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-195739/NHClash.apk",
+    "sha256": "e2e8e89132b4956127855db97fb2cc08fae5c0b332d5bd114b988c341775d8c4",
+    "size": 26918788,
     "notes": [
-      "Android v1.0.70: Thêm chức năng Sắp xếp nhà (chép sơ đồ từ link, trang web, ảnh có link OCR, tự sao lưu & khôi phục lịch sử 1 chạm)",
-      "Android v1.0.70: Sửa lỗi Kinh đô Hội không mở Lò luyện kim / chạm hụt Khinh khí cầu trên điện thoại màn rộng 20:9 tai thỏ (2408x1080), lọc nhầm rừng tối, chịu bộ lọc màu ấm & tự tránh nút nổi",
-      "Sửa gọn nhãn TH trên tab Gợi ý 21 Combo 3 Sao (TH7–TH17) Android"
+      "Thêm ô xác nhận Điều khoản Sử dụng & Quyền riêng tư trước khi kích hoạt và mục xem trực tiếp trong app (Windows & Android).",
+      "Giảm gọn dung lượng gói cài đặt (~15 MB, gỡ file âm thanh nền, giữ nguyên toàn bộ giao diện Giáng sinh).",
+      "Cập nhật trang web với Điều khoản Sử dụng, Chính sách hoàn tiền & Quyền riêng tư mới."
     ]
   },
   "policy_issued_day": 20794,
-  "policy_sig": "dcc2104f0ae601ecfad8ccbd337a64a93acf4173da65f203edca9559f8fbc21ab06a1b9adfca9d4363a212d666234a4c617b6de7a502d6443edf35246267c8ed"
+  "policy_sig": "f973542a3883616ea4afb93c7f5ab79d49340796aee63aaf7117e5caedf6af0686762746cd6274ddccdf0e6b1d43e0b196cbf0ed795e8b9a63ec0ec738ef59af"
 }
