@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T12:57:03Z",
-  "tag": "v2026.12.06-195551",
+  "updated_at": "2026-12-07T08:33:08Z",
+  "tag": "v2026.12.07-153159",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.60",
+    "version": "0.1.61",
     "min_version": "0.1.60",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-195551/NHClash-Windows.zip",
-    "sha256": "e0ef6843810e897d3579e898dd7447ab81fc2c18ca040bddc7175c9beba63866",
-    "size": 90732766,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-153159/NHClash-Windows.zip",
+    "sha256": "c28f2391cd626050cb5c42c8566572cb1bcde5e0d4a57b3aa8bf97af06d9d191",
+    "size": 91137309,
     "notes": [
-      "Sửa lỗi đa tài khoản đọc lặp, nhân đôi và sai thứ tự khi nhiều tài khoản trên mọi tỉ lệ màn hình & CloudPhone/VMOS",
-      "Tăng tốc độ khởi động và đổi tài khoản (không đọc lại toàn bộ danh sách mỗi lần chạy, tự bỏ qua tài khoản đã đăng xuất)",
-      "Cải thiện tự chuyển tài khoản thông minh (đầy kho Làng chính, xong Kinh đô Hội, hết sao Làng đêm, xong Trò chơi Hội) trên máy tai thỏ & CloudPhone",
-      "Tăng tốc độ thả lính Làng đêm và sửa lỗi bấm đầu hàng/hủy lặp lại trên CloudPhone/VMOS"
+      "Đánh 3 Sao (Windows): bổ sung chế độ Đánh Thường / Rank / War / CWL, kho 21 combo chuẩn TH7–TH17 kèm bảng gợi ý chi tiết quân, bình phép, Cỗ máy, Tướng & trang bị Tướng, tự nhận diện cấp Nhà chính & tự lắp đội hình",
+      "Nâng cấp AI đánh 3 sao giống người thật (Windows): Hỏa cầu nhắm cụm phòng thủ trọng yếu, Tàng hình chặn mục tiêu gần đúng khoảng cách an toàn, 3 Động đất theo tâm nổ thực tế, phép Cuồng nộ / Đóng băng động theo quân & canh kỹ năng từng Tướng theo thanh máu",
+      "Sửa lỗi Kinh đô Hội (Windows) không khởi chạy do thiếu hàm kiểm tra Cuối tuần Đột kích và sửa cảnh báo giao diện nút bấm",
+      "Cập nhật logo chữ NHClash phiên bản Giáng sinh (mũ Santa) cho cả Windows và Android"
     ]
   },
   "android": {
-    "version": "1.0.67",
-    "version_code": 68,
+    "version": "1.0.68",
+    "version_code": 69,
     "min_version_code": 68,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.06-195551/NHClash.apk",
-    "sha256": "bf00e68eaf46849204085de9dd39367502356e5e5564ac4eadcfd5f63cf729cd",
-    "size": 41289776,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-153159/NHClash.apk",
+    "sha256": "376537058c272dcf135434f54e7addf40193e969b4429716e97f70f508daacf3",
+    "size": 41534477,
     "notes": [
-      "Sửa lỗi đa tài khoản đọc lặp, nhân đôi và sai thứ tự khi nhiều tài khoản trên mọi tỉ lệ màn hình & CloudPhone/VMOS",
-      "Tăng tốc độ khởi động và đổi tài khoản (không đọc lại toàn bộ danh sách mỗi lần chạy, tự bỏ qua tài khoản đã đăng xuất)",
-      "Cải thiện tự chuyển tài khoản thông minh (đầy kho Làng chính, xong Kinh đô Hội, hết sao Làng đêm, xong Trò chơi Hội) trên máy tai thỏ & CloudPhone",
-      "Tăng tốc độ thả lính Làng đêm và sửa lỗi bấm đầu hàng/hủy lặp lại trên CloudPhone/VMOS"
+      "Đánh 3 Sao (Windows): bổ sung chế độ Đánh Thường / Rank / War / CWL, kho 21 combo chuẩn TH7–TH17 kèm bảng gợi ý chi tiết quân, bình phép, Cỗ máy, Tướng & trang bị Tướng, tự nhận diện cấp Nhà chính & tự lắp đội hình",
+      "Nâng cấp AI đánh 3 sao giống người thật (Windows): Hỏa cầu nhắm cụm phòng thủ trọng yếu, Tàng hình chặn mục tiêu gần đúng khoảng cách an toàn, 3 Động đất theo tâm nổ thực tế, phép Cuồng nộ / Đóng băng động theo quân & canh kỹ năng từng Tướng theo thanh máu",
+      "Sửa lỗi Kinh đô Hội (Windows) không khởi chạy do thiếu hàm kiểm tra Cuối tuần Đột kích và sửa cảnh báo giao diện nút bấm",
+      "Cập nhật logo chữ NHClash phiên bản Giáng sinh (mũ Santa) cho cả Windows và Android"
     ]
   },
-  "policy_issued_day": 20793,
-  "policy_sig": "4c80d8f13354d56257ab5559ea020a3898f2d0d7014c49c5cb9adf40048d3222540203cdf3358525087df22bacb043f8a8d47847e24f1c8a5b734e2414d24082"
+  "policy_issued_day": 20794,
+  "policy_sig": "5d29bafb28d2cd516745d6648acc0fa74f278bdfd1facb3d19d02bc1a89d405cf41ae6890e11aca47a4483d49b8dd9b7e2bd35852088e9408717a5ea3d4bec31"
 }
