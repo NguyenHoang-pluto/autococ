@@ -1,37 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T12:58:33Z",
-  "tag": "v2026.12.07-195739",
+  "updated_at": "2026-12-07T17:36:29Z",
+  "tag": "v2026.12.08-003531",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.63",
+    "version": "0.1.64",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-195739/NHClash-Windows.zip",
-    "sha256": "b380bb2769fc2f34da5b54ef89214788741d4300856aff26869ff0e8e541b717",
-    "size": 76774351,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.08-003531/NHClash-Windows.zip",
+    "sha256": "63e0498acd4f0015bb98b368d00c8cb64d30dfe875cfc8e87b04891baea66ef5",
+    "size": 76832243,
     "notes": [
-      "Thêm ô xác nhận Điều khoản Sử dụng & Quyền riêng tư trước khi kích hoạt và mục xem trực tiếp trong app (Windows & Android).",
-      "Giảm gọn dung lượng gói cài đặt (~15 MB, gỡ file âm thanh nền, giữ nguyên toàn bộ giao diện Giáng sinh).",
-      "Cập nhật trang web với Điều khoản Sử dụng, Chính sách hoàn tiền & Quyền riêng tư mới."
+      "Thêm trang Thành tích & Biểu đồ (Giờ / Ngày / Tuần / Tháng) và bảng so sánh hiệu suất từng tài khoản trong Đa tài khoản (Windows & Android).",
+      "Thêm tính năng Chụp thẻ thành tích phong cách thẻ ngân hàng trên nền Giáng sinh với chữ NHClash Giáng sinh và tùy chỉnh tên @handle tối đa 20 ký tự.",
+      "Bổ sung đầy đủ chế độ Rush Hall 6 (TH1 tân thủ → TH6) cho Android: tự vượt tân thủ, ưu tiên nâng Nhà chính, tự nâng Kho Vàng/Dầu, farm tài nguyên và xoay vòng Đa tài khoản.",
+      "Sửa lỗi cảnh báo giao diện trên PC và tối ưu bố cục bộ lọc trên Android."
     ]
   },
   "android": {
-    "version": "1.0.71",
-    "version_code": 72,
+    "version": "1.0.72",
+    "version_code": 73,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-195739/NHClash.apk",
-    "sha256": "e2e8e89132b4956127855db97fb2cc08fae5c0b332d5bd114b988c341775d8c4",
-    "size": 26918788,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.08-003531/NHClash.apk",
+    "sha256": "9a845f9373eae6c0ea5190660f470b53076e10e72679ae4215d17f7b3ab160ac",
+    "size": 26962134,
     "notes": [
-      "Thêm ô xác nhận Điều khoản Sử dụng & Quyền riêng tư trước khi kích hoạt và mục xem trực tiếp trong app (Windows & Android).",
-      "Giảm gọn dung lượng gói cài đặt (~15 MB, gỡ file âm thanh nền, giữ nguyên toàn bộ giao diện Giáng sinh).",
-      "Cập nhật trang web với Điều khoản Sử dụng, Chính sách hoàn tiền & Quyền riêng tư mới."
+      "Thêm trang Thành tích & Biểu đồ (Giờ / Ngày / Tuần / Tháng) và bảng so sánh hiệu suất từng tài khoản trong Đa tài khoản (Windows & Android).",
+      "Thêm tính năng Chụp thẻ thành tích phong cách thẻ ngân hàng trên nền Giáng sinh với chữ NHClash Giáng sinh và tùy chỉnh tên @handle tối đa 20 ký tự.",
+      "Bổ sung đầy đủ chế độ Rush Hall 6 (TH1 tân thủ → TH6) cho Android: tự vượt tân thủ, ưu tiên nâng Nhà chính, tự nâng Kho Vàng/Dầu, farm tài nguyên và xoay vòng Đa tài khoản.",
+      "Sửa lỗi cảnh báo giao diện trên PC và tối ưu bố cục bộ lọc trên Android."
     ]
   },
-  "policy_issued_day": 20794,
-  "policy_sig": "f973542a3883616ea4afb93c7f5ab79d49340796aee63aaf7117e5caedf6af0686762746cd6274ddccdf0e6b1d43e0b196cbf0ed795e8b9a63ec0ec738ef59af"
+  "policy_issued_day": 20795,
+  "policy_sig": "5048884cede43041e28cea28e972b28c5ce47beb3b5ee4b6d7ac9975584908584b36e568749d607900b69deb55c45100e6d0eb2e1123748739b64138e07d0cb3"
 }
