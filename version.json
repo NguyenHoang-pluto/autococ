@@ -1,39 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T08:33:08Z",
-  "tag": "v2026.12.07-153159",
+  "updated_at": "2026-12-07T10:32:54Z",
+  "tag": "v2026.12.07-173142",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.61",
-    "min_version": "0.1.60",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-153159/NHClash-Windows.zip",
-    "sha256": "c28f2391cd626050cb5c42c8566572cb1bcde5e0d4a57b3aa8bf97af06d9d191",
-    "size": 91137309,
+    "version": "0.1.62",
+    "min_version": "",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-173142/NHClash-Windows.zip",
+    "sha256": "719e30e3fdb69543ed91b02d3ce91554559eae5ce6a9074f3b28c7d964d57d98",
+    "size": 91152400,
     "notes": [
-      "Đánh 3 Sao (Windows): bổ sung chế độ Đánh Thường / Rank / War / CWL, kho 21 combo chuẩn TH7–TH17 kèm bảng gợi ý chi tiết quân, bình phép, Cỗ máy, Tướng & trang bị Tướng, tự nhận diện cấp Nhà chính & tự lắp đội hình",
-      "Nâng cấp AI đánh 3 sao giống người thật (Windows): Hỏa cầu nhắm cụm phòng thủ trọng yếu, Tàng hình chặn mục tiêu gần đúng khoảng cách an toàn, 3 Động đất theo tâm nổ thực tế, phép Cuồng nộ / Đóng băng động theo quân & canh kỹ năng từng Tướng theo thanh máu",
-      "Sửa lỗi Kinh đô Hội (Windows) không khởi chạy do thiếu hàm kiểm tra Cuối tuần Đột kích và sửa cảnh báo giao diện nút bấm",
-      "Cập nhật logo chữ NHClash phiên bản Giáng sinh (mũ Santa) cho cả Windows và Android"
+      "Thêm chế độ Đánh 3 Sao (Thường/Rank/War/CWL) & Gợi ý 21 Combo chuẩn TH7–TH17 kèm Trang bị Tướng cho Android",
+      "Nâng cấp AI Hỏa cầu Quản Giáo (tính khoảng cách 360° Tàng hình, tỉa công trình yếu khi còn an toàn, chờ 1,05s mới ném Hỏa cầu, tránh đi vào quá sâu)",
+      "Nâng cấp Đóng băng trụ mạnh đang tấn công quân (khóa KÉP 2-trong-1), thả Cỗ máy & Tướng ngoài vùng đỏ và tự bấm tốc độ 4x ở chế độ Đánh 3 Sao"
     ]
   },
   "android": {
-    "version": "1.0.68",
-    "version_code": 69,
-    "min_version_code": 68,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-153159/NHClash.apk",
-    "sha256": "376537058c272dcf135434f54e7addf40193e969b4429716e97f70f508daacf3",
-    "size": 41534477,
+    "version": "1.0.69",
+    "version_code": 70,
+    "min_version_code": 0,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.07-173142/NHClash.apk",
+    "sha256": "a439519456fddfd78e02d044b100fd389aae2d0e56c9adf5eaa2c76d70dc08ea",
+    "size": 41586975,
     "notes": [
-      "Đánh 3 Sao (Windows): bổ sung chế độ Đánh Thường / Rank / War / CWL, kho 21 combo chuẩn TH7–TH17 kèm bảng gợi ý chi tiết quân, bình phép, Cỗ máy, Tướng & trang bị Tướng, tự nhận diện cấp Nhà chính & tự lắp đội hình",
-      "Nâng cấp AI đánh 3 sao giống người thật (Windows): Hỏa cầu nhắm cụm phòng thủ trọng yếu, Tàng hình chặn mục tiêu gần đúng khoảng cách an toàn, 3 Động đất theo tâm nổ thực tế, phép Cuồng nộ / Đóng băng động theo quân & canh kỹ năng từng Tướng theo thanh máu",
-      "Sửa lỗi Kinh đô Hội (Windows) không khởi chạy do thiếu hàm kiểm tra Cuối tuần Đột kích và sửa cảnh báo giao diện nút bấm",
-      "Cập nhật logo chữ NHClash phiên bản Giáng sinh (mũ Santa) cho cả Windows và Android"
+      "Thêm chế độ Đánh 3 Sao (Thường/Rank/War/CWL) & Gợi ý 21 Combo chuẩn TH7–TH17 kèm Trang bị Tướng cho Android",
+      "Nâng cấp AI Hỏa cầu Quản Giáo (tính khoảng cách 360° Tàng hình, tỉa công trình yếu khi còn an toàn, chờ 1,05s mới ném Hỏa cầu, tránh đi vào quá sâu)",
+      "Nâng cấp Đóng băng trụ mạnh đang tấn công quân (khóa KÉP 2-trong-1), thả Cỗ máy & Tướng ngoài vùng đỏ và tự bấm tốc độ 4x ở chế độ Đánh 3 Sao"
     ]
   },
   "policy_issued_day": 20794,
-  "policy_sig": "5d29bafb28d2cd516745d6648acc0fa74f278bdfd1facb3d19d02bc1a89d405cf41ae6890e11aca47a4483d49b8dd9b7e2bd35852088e9408717a5ea3d4bec31"
+  "policy_sig": "0338bfb20fc319d62900cdfc472cfa218874c6d6232eaca03e56593929ea71eabb0d600834e9308c12e9308190ecddfc3853bb7fa0715ac3a5a936b089b493de"
 }
