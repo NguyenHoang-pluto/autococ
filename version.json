@@ -1,39 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T11:42:57Z",
-  "tag": "v2026.12.08-184202",
+  "updated_at": "2026-12-08T13:27:41Z",
+  "tag": "v2026.12.08-202621",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.66",
+    "version": "0.1.67",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.08-184202/NHClash-Windows.zip",
-    "sha256": "f8feb3c618c5fe85e9dc08c41bb9534fea30079912ab2e078f73135fcd8a4814",
-    "size": 76904116,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.08-202621/NHClash-Windows.zip",
+    "sha256": "62f34d8b808b841ed392846ba6f6c90e5cd8c7fbfcf1d2f9368363b439844973",
+    "size": 76913680,
     "notes": [
-      "Đóng góp quân Hội: tự nhận diện và bấm nút gợi ý xanh (!) trên mọi tỉ lệ màn hình để nhảy thẳng tới yêu cầu xin quân bị trôi, tăng độ nhận diện nút Đóng góp và tối ưu tốc độ cuộn bảng trên CloudPhone.",
-      "Sửa triệt để lỗi bấm nhầm sang bảng Vật phẩm Thần kỳ / Kho tạm khi nâng tường & nâng công trình, tự đóng bảng Vật phẩm Thần kỳ an toàn trên mọi tỉ lệ (1:1..2,6:1 & CloudPhone).",
-      "Thiết kế lại thẻ thành tích phong cách thẻ ngân hàng Giáng sinh dùng biểu tượng hình ảnh thật trong game kèm hiệu ứng phát sáng và số liệu phối màu sắc nổi bật.",
-      "Rush Hall 6: thêm công cụ Tạo Gmail biến thể (dấu chấm + @googlemail.com / dấu +) chạy offline ngay trên PC và Android (lấy từng email, sao chép tất cả, lưu file .txt)."
+      "Làng đêm: sửa triệt để lỗi không kết thúc trận, không bấm Đầu hàng / Về làng trên mọi tỉ lệ màn hình (1:1..2,6:1), máy tai thỏ rộng, thanh điều hướng & CloudPhone/VMOS; sửa nhận nhầm kết quả giai đoạn 2 sang hộp Thưởng Sao và tránh kẹt khi nền dưới màn kết quả có scenery sáng.",
+      "Trợ lý AI: bổ sung câu hỏi & hướng dẫn xử lý nhanh khi thuê CloudPhone bị thiếu CH Play và Chrome."
     ]
   },
   "android": {
-    "version": "1.0.74",
-    "version_code": 75,
+    "version": "1.0.75",
+    "version_code": 76,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.08-184202/NHClash.apk",
-    "sha256": "f7b4e7c98af74a287c2ab8be3cbf7e55a8222d05a3caf7f8c675c385b0bdfb08",
-    "size": 26991180,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.08-202621/NHClash.apk",
+    "sha256": "690ff1810ac958f924b28492b10323187238b21308aa456707e35488bc9150cd",
+    "size": 26993953,
     "notes": [
-      "Đóng góp quân Hội: tự nhận diện và bấm nút gợi ý xanh (!) trên mọi tỉ lệ màn hình để nhảy thẳng tới yêu cầu xin quân bị trôi, tăng độ nhận diện nút Đóng góp và tối ưu tốc độ cuộn bảng trên CloudPhone.",
-      "Sửa triệt để lỗi bấm nhầm sang bảng Vật phẩm Thần kỳ / Kho tạm khi nâng tường & nâng công trình, tự đóng bảng Vật phẩm Thần kỳ an toàn trên mọi tỉ lệ (1:1..2,6:1 & CloudPhone).",
-      "Thiết kế lại thẻ thành tích phong cách thẻ ngân hàng Giáng sinh dùng biểu tượng hình ảnh thật trong game kèm hiệu ứng phát sáng và số liệu phối màu sắc nổi bật.",
-      "Rush Hall 6: thêm công cụ Tạo Gmail biến thể (dấu chấm + @googlemail.com / dấu +) chạy offline ngay trên PC và Android (lấy từng email, sao chép tất cả, lưu file .txt)."
+      "Làng đêm: sửa triệt để lỗi không kết thúc trận, không bấm Đầu hàng / Về làng trên mọi tỉ lệ màn hình (1:1..2,6:1), máy tai thỏ rộng, thanh điều hướng & CloudPhone/VMOS; sửa nhận nhầm kết quả giai đoạn 2 sang hộp Thưởng Sao và tránh kẹt khi nền dưới màn kết quả có scenery sáng.",
+      "Trợ lý AI: bổ sung câu hỏi & hướng dẫn xử lý nhanh khi thuê CloudPhone bị thiếu CH Play và Chrome."
     ]
   },
   "policy_issued_day": 20795,
-  "policy_sig": "41284e7100e9d80c323f108a757c3cef8504c4e88c8076d82503f4eb1e8deaadad59ed853bb0291932867c7c6f21bec75c51f9f312e8b1b1ff78b86c63e37468"
+  "policy_sig": "49ed22c7610175febb37423d1cba29c9b5040dfbb2e96928c22f209b53d2d73d6681135e4416ade6348ee92d48e19edcd67f28d1a561a15b5dbd7d7e74e27b63"
 }
