@@ -1,35 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T04:29:57Z",
-  "tag": "v2026.12.11-112856",
+  "updated_at": "2026-12-11T10:17:22Z",
+  "tag": "v2026.12.11-171555",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.79",
+    "version": "0.1.80",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-112856/NHClash-Windows.zip",
-    "sha256": "d065fee09d8d89804f7c79edb7fc1b7c74db5266aa7e35e6045880e5cc71183e",
-    "size": 77974536,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-171555/NHClash-Windows.zip",
+    "sha256": "dcffcd7886d068f4bd29c17016c04c9d193446e9c8e6d8802ff20ae761863275",
+    "size": 77993430,
     "notes": [
-      "Thêm Hiệu ứng chiến đấu trực tiếp (Live Battle VFX) trên LDPlayer Windows và Android với 5 phong cách (Cyber Neon, Hoàng Gia Clash, Băng Tuyết Giáng Sinh, Hỏa Ngục Rực Cháy, Tối giản Pro)",
-      "Hiển thị sóng chạm thả quân/phép/tướng, tia radar tìm làng, thẻ tài nguyên Đạt chuẩn/Bỏ qua, đường rải quân, khóa mục tiêu, pháo hoa chiến thắng và nút Chạy thử 5 giây"
+      "Kinh đô Hội: tự đóng bảng Chúc mừng / Thông tin Đột kích, tối ưu chuyển tài khoản sau khi xong Kinh đô",
+      "Làng chính: tự đóng bảng Chào mừng Chỉ huy quay lại (Ok) trên mọi tỉ lệ",
+      "Kinh đô Hội: bỏ giới hạn tối thiểu 15 phút, cho phép chọn thời gian ghé bất kỳ từ 0 phút"
     ]
   },
   "android": {
-    "version": "1.0.87",
-    "version_code": 88,
+    "version": "1.0.88",
+    "version_code": 89,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-112856/NHClash.apk",
-    "sha256": "046ad9ea7f6da817f0e60ae82febf0f09536919964be8bc617482b2792374d14",
-    "size": 27742347,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-171555/NHClash.apk",
+    "sha256": "ee5da8a427cd70d1ad6386cf195608db3c5ff18604143e7d31a9756769f6a860",
+    "size": 27746831,
     "notes": [
-      "Thêm Hiệu ứng chiến đấu trực tiếp (Live Battle VFX) trên LDPlayer Windows và Android với 5 phong cách (Cyber Neon, Hoàng Gia Clash, Băng Tuyết Giáng Sinh, Hỏa Ngục Rực Cháy, Tối giản Pro)",
-      "Hiển thị sóng chạm thả quân/phép/tướng, tia radar tìm làng, thẻ tài nguyên Đạt chuẩn/Bỏ qua, đường rải quân, khóa mục tiêu, pháo hoa chiến thắng và nút Chạy thử 5 giây"
+      "Kinh đô Hội: tự đóng bảng Chúc mừng / Thông tin Đột kích, tối ưu chuyển tài khoản sau khi xong Kinh đô",
+      "Làng chính: tự đóng bảng Chào mừng Chỉ huy quay lại (Ok) trên mọi tỉ lệ",
+      "Kinh đô Hội: bỏ giới hạn tối thiểu 15 phút, cho phép chọn thời gian ghé bất kỳ từ 0 phút"
     ]
   },
   "policy_issued_day": 20798,
-  "policy_sig": "b7c76e73567a51c23094cde29e390f2a41d203cab78ee7e932b4b49debbd7df80f87b5d8cc2158c994ae271bb9483be5547b8c06edcc5bb92eee333dd37191ab"
+  "policy_sig": "992365ebc5678f7cf79e90cd81863b672b7e529dd9165e22b4e565e3edb98430f7a88b770b91ad0f3036362f1deae1eabd7ae59ce1477991b929f881489a4be7"
 }
