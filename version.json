@@ -1,37 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T10:17:22Z",
-  "tag": "v2026.12.11-171555",
+  "updated_at": "2026-12-11T12:03:30Z",
+  "tag": "v2026.12.11-190216",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.80",
+    "version": "0.1.81",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-171555/NHClash-Windows.zip",
-    "sha256": "dcffcd7886d068f4bd29c17016c04c9d193446e9c8e6d8802ff20ae761863275",
-    "size": 77993430,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-190216/NHClash-Windows.zip",
+    "sha256": "ba3064754e57f34101ae6b8f8611a5966e88839013573f167de80a6d8b280d85",
+    "size": 78238971,
     "notes": [
-      "Kinh đô Hội: tự đóng bảng Chúc mừng / Thông tin Đột kích, tối ưu chuyển tài khoản sau khi xong Kinh đô",
-      "Làng chính: tự đóng bảng Chào mừng Chỉ huy quay lại (Ok) trên mọi tỉ lệ",
-      "Kinh đô Hội: bỏ giới hạn tối thiểu 15 phút, cho phép chọn thời gian ghé bất kỳ từ 0 phút"
+      "Kinh đô Hội: sửa triệt để lỗi kẹt bảng Chúc mừng nhiều dòng, không thả lính và tự bấm Đầu hàng trên mọi tỉ lệ 1:1..2,6:1 & CloudPhone 480P",
+      "Đột kích cuối tuần: nâng cấp nhận diện quận CH8..CH10 mái tối, bỏ qua nút [Xem] / Đỉnh núi bị khóa và tự dò vùng thả 3 tầng đảm bảo thả sạch quân",
+      "Hệ thống Cấp bậc Clash of Clans (8 mốc Rank: Tân Binh → Huyền Thoại Farm), chuỗi hoạt động theo ngày và mở khóa 4 hiệu ứng VFX độc quyền (Sấm Sét Vàng Kim, Vũ Trụ Tinh Vân…)"
     ]
   },
   "android": {
-    "version": "1.0.88",
-    "version_code": 89,
+    "version": "1.0.89",
+    "version_code": 90,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-171555/NHClash.apk",
-    "sha256": "ee5da8a427cd70d1ad6386cf195608db3c5ff18604143e7d31a9756769f6a860",
-    "size": 27746831,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-190216/NHClash.apk",
+    "sha256": "d3a308d57e2ff8e49cd04b610197b5dd983d12c76867f9448df8f553b09f64dc",
+    "size": 27945374,
     "notes": [
-      "Kinh đô Hội: tự đóng bảng Chúc mừng / Thông tin Đột kích, tối ưu chuyển tài khoản sau khi xong Kinh đô",
-      "Làng chính: tự đóng bảng Chào mừng Chỉ huy quay lại (Ok) trên mọi tỉ lệ",
-      "Kinh đô Hội: bỏ giới hạn tối thiểu 15 phút, cho phép chọn thời gian ghé bất kỳ từ 0 phút"
+      "Kinh đô Hội: sửa triệt để lỗi kẹt bảng Chúc mừng nhiều dòng, không thả lính và tự bấm Đầu hàng trên mọi tỉ lệ 1:1..2,6:1 & CloudPhone 480P",
+      "Đột kích cuối tuần: nâng cấp nhận diện quận CH8..CH10 mái tối, bỏ qua nút [Xem] / Đỉnh núi bị khóa và tự dò vùng thả 3 tầng đảm bảo thả sạch quân",
+      "Hệ thống Cấp bậc Clash of Clans (8 mốc Rank: Tân Binh → Huyền Thoại Farm), chuỗi hoạt động theo ngày và mở khóa 4 hiệu ứng VFX độc quyền (Sấm Sét Vàng Kim, Vũ Trụ Tinh Vân…)"
     ]
   },
   "policy_issued_day": 20798,
-  "policy_sig": "992365ebc5678f7cf79e90cd81863b672b7e529dd9165e22b4e565e3edb98430f7a88b770b91ad0f3036362f1deae1eabd7ae59ce1477991b929f881489a4be7"
+  "policy_sig": "6b10cda412765379e04820f5415ac7b7891e048b1dd0e64815fbf8dd6e092345ba5328d9c932855a36b9c35e0fa01b25f8742abe969b5b91a7a63dfb05a73e44"
 }
