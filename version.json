@@ -1,37 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T03:39:43Z",
-  "tag": "v2026.12.11-103856",
+  "updated_at": "2026-12-11T04:29:57Z",
+  "tag": "v2026.12.11-112856",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.78",
+    "version": "0.1.79",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-103856/NHClash-Windows.zip",
-    "sha256": "222bd2ff5c0ab1375d74dd88034f9a6ac5ce8247514464ad6b0bce8c134415d5",
-    "size": 77907395,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-112856/NHClash-Windows.zip",
+    "sha256": "d065fee09d8d89804f7c79edb7fc1b7c74db5266aa7e35e6045880e5cc71183e",
+    "size": 77974536,
     "notes": [
-      "Thêm Quan sát và Điều khiển từ xa qua Telegram (bảng nút bấm, chụp màn hình, thống kê, đổi chế độ nhanh, dán mã NHC1) cho cả Windows và Android",
-      "Sửa lỗi Đa giả lập tự động quét máy đang mở, bỏ qua máy đang tắt và chạy song song ổn định",
-      "Tối ưu Nâng công trình: Tự chọn TH19 nâng ngay công trình đầu tiên khớp danh sách, Rẻ nhất và Đắt nhất chọn ngay mục đầu không cuộn lên xuống"
+      "Thêm Hiệu ứng chiến đấu trực tiếp (Live Battle VFX) trên LDPlayer Windows và Android với 5 phong cách (Cyber Neon, Hoàng Gia Clash, Băng Tuyết Giáng Sinh, Hỏa Ngục Rực Cháy, Tối giản Pro)",
+      "Hiển thị sóng chạm thả quân/phép/tướng, tia radar tìm làng, thẻ tài nguyên Đạt chuẩn/Bỏ qua, đường rải quân, khóa mục tiêu, pháo hoa chiến thắng và nút Chạy thử 5 giây"
     ]
   },
   "android": {
-    "version": "1.0.86",
-    "version_code": 87,
+    "version": "1.0.87",
+    "version_code": 88,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-103856/NHClash.apk",
-    "sha256": "a1efb98ba2b375e8d298b98fa3ea99ac04c2d4b01927060e631192a5b3aea921",
-    "size": 27727520,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-112856/NHClash.apk",
+    "sha256": "046ad9ea7f6da817f0e60ae82febf0f09536919964be8bc617482b2792374d14",
+    "size": 27742347,
     "notes": [
-      "Thêm Quan sát và Điều khiển từ xa qua Telegram (bảng nút bấm, chụp màn hình, thống kê, đổi chế độ nhanh, dán mã NHC1) cho cả Windows và Android",
-      "Sửa lỗi Đa giả lập tự động quét máy đang mở, bỏ qua máy đang tắt và chạy song song ổn định",
-      "Tối ưu Nâng công trình: Tự chọn TH19 nâng ngay công trình đầu tiên khớp danh sách, Rẻ nhất và Đắt nhất chọn ngay mục đầu không cuộn lên xuống"
+      "Thêm Hiệu ứng chiến đấu trực tiếp (Live Battle VFX) trên LDPlayer Windows và Android với 5 phong cách (Cyber Neon, Hoàng Gia Clash, Băng Tuyết Giáng Sinh, Hỏa Ngục Rực Cháy, Tối giản Pro)",
+      "Hiển thị sóng chạm thả quân/phép/tướng, tia radar tìm làng, thẻ tài nguyên Đạt chuẩn/Bỏ qua, đường rải quân, khóa mục tiêu, pháo hoa chiến thắng và nút Chạy thử 5 giây"
     ]
   },
   "policy_issued_day": 20798,
-  "policy_sig": "263eba039fdfec323c91eb54ff890f099655df964d935d557127695c22a7ef9244a9b3fdb686c19b2bfa5d4cc89c11bd3972bd7409101a6f4c477134796269a5"
+  "policy_sig": "b7c76e73567a51c23094cde29e390f2a41d203cab78ee7e932b4b49debbd7df80f87b5d8cc2158c994ae271bb9483be5547b8c06edcc5bb92eee333dd37191ab"
 }
