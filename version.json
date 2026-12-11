@@ -1,39 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T17:16:04Z",
-  "tag": "v2026.12.11-001458",
+  "updated_at": "2026-12-11T03:39:43Z",
+  "tag": "v2026.12.11-103856",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.77",
+    "version": "0.1.78",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-001458/NHClash-Windows.zip",
-    "sha256": "6d4d2d54de4d11ff8a71a86fb55f53456711d89cb381e91348372f5e3980c42c",
-    "size": 77785578,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-103856/NHClash-Windows.zip",
+    "sha256": "222bd2ff5c0ab1375d74dd88034f9a6ac5ce8247514464ad6b0bce8c134415d5",
+    "size": 77907395,
     "notes": [
-      "Tách Nâng công trình thành tab riêng trong Làng chính, nhúng sẵn bảng chọn 51 ảnh công trình & bẫy gốc TH19 nhiều màu sắc (PC & Android)",
-      "Tối ưu cuộn chuột mượt 60 FPS toàn ứng dụng PC (quán tính mượt, chống cướp cuộn ô số/dropdown, tăng tốc vẽ nền & tuyết rơi) và thêm thanh thông số CPU / RAM / Mạng",
-      "Hoàn thiện sự kiện 30% / 70% / 100%: xử lý thẻ đầy (Đầy!), chọn ô 3 (quân rải đều xung quanh, bình phép thả dưới chân quân) và sửa thả quân thưởng có ô cấp màu xanh dương (buff Nhà chính) cùng mọi màu ô cấp trên mọi tỉ lệ",
-      "Sửa thả Cỗ máy công thành ổn định và không bấm nhầm khi bật kỹ năng Anh hùng"
+      "Thêm Quan sát và Điều khiển từ xa qua Telegram (bảng nút bấm, chụp màn hình, thống kê, đổi chế độ nhanh, dán mã NHC1) cho cả Windows và Android",
+      "Sửa lỗi Đa giả lập tự động quét máy đang mở, bỏ qua máy đang tắt và chạy song song ổn định",
+      "Tối ưu Nâng công trình: Tự chọn TH19 nâng ngay công trình đầu tiên khớp danh sách, Rẻ nhất và Đắt nhất chọn ngay mục đầu không cuộn lên xuống"
     ]
   },
   "android": {
-    "version": "1.0.85",
-    "version_code": 86,
+    "version": "1.0.86",
+    "version_code": 87,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-001458/NHClash.apk",
-    "sha256": "0089b9d14b57b2a8b55a8374aa488bd3f1206911dd7e3909ad96f248754becfc",
-    "size": 27710863,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-103856/NHClash.apk",
+    "sha256": "a1efb98ba2b375e8d298b98fa3ea99ac04c2d4b01927060e631192a5b3aea921",
+    "size": 27727520,
     "notes": [
-      "Tách Nâng công trình thành tab riêng trong Làng chính, nhúng sẵn bảng chọn 51 ảnh công trình & bẫy gốc TH19 nhiều màu sắc (PC & Android)",
-      "Tối ưu cuộn chuột mượt 60 FPS toàn ứng dụng PC (quán tính mượt, chống cướp cuộn ô số/dropdown, tăng tốc vẽ nền & tuyết rơi) và thêm thanh thông số CPU / RAM / Mạng",
-      "Hoàn thiện sự kiện 30% / 70% / 100%: xử lý thẻ đầy (Đầy!), chọn ô 3 (quân rải đều xung quanh, bình phép thả dưới chân quân) và sửa thả quân thưởng có ô cấp màu xanh dương (buff Nhà chính) cùng mọi màu ô cấp trên mọi tỉ lệ",
-      "Sửa thả Cỗ máy công thành ổn định và không bấm nhầm khi bật kỹ năng Anh hùng"
+      "Thêm Quan sát và Điều khiển từ xa qua Telegram (bảng nút bấm, chụp màn hình, thống kê, đổi chế độ nhanh, dán mã NHC1) cho cả Windows và Android",
+      "Sửa lỗi Đa giả lập tự động quét máy đang mở, bỏ qua máy đang tắt và chạy song song ổn định",
+      "Tối ưu Nâng công trình: Tự chọn TH19 nâng ngay công trình đầu tiên khớp danh sách, Rẻ nhất và Đắt nhất chọn ngay mục đầu không cuộn lên xuống"
     ]
   },
   "policy_issued_day": 20798,
-  "policy_sig": "07b213bab4c9c1b2365924818595239afb13f4a10ef144dd2be9929a4f8acf18f56ee77cdddb8d6621378e54cd77df5b49c4e3302f4520f700ef3bf8aaf8ccd5"
+  "policy_sig": "263eba039fdfec323c91eb54ff890f099655df964d935d557127695c22a7ef9244a9b3fdb686c19b2bfa5d4cc89c11bd3972bd7409101a6f4c477134796269a5"
 }
