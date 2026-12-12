@@ -1,37 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T02:30:46Z",
-  "tag": "v2026.12.12-092953",
+  "updated_at": "2026-12-12T03:07:50Z",
+  "tag": "v2026.12.12-100658",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.83",
+    "version": "0.1.84",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-092953/NHClash-Windows.zip",
-    "sha256": "11218c7ad7a69d2a4f94994e0c222eae39000bac50957471011056240755afbf",
-    "size": 78346220,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-100658/NHClash-Windows.zip",
+    "sha256": "f0713b668bca4d8c0f13dac5de54db6fe734613976acca9ac5185176d73bd7f1",
+    "size": 78354821,
     "notes": [
-      "Sửa lỗi tự tắt bot sau khoảng 10 trận do tràn số nhận diện chữ trên điện thoại, CloudPhone (480P/506P) và VMOS",
-      "Tối ưu nhận diện bảng sự kiện 30/70/100%: chống nhận nhầm nền sáng/tuyết/hiệu ứng VFX, đọc ổn định trên mọi tỉ lệ 1:1 đến 2.6:1 và máy tai thỏ",
-      "Bổ sung cơ chế tự giãn nhịp & tự khôi phục về làng khi gặp sự cố tạm thời giúp treo máy dài giờ ổn định hơn"
+      "Thêm phong cách hiệu ứng chiến đấu mới: Pháp Trận 5 Sao (Yu-Gi-Oh) trên cả PC và Android — vòng tròn pháp trận 5 cánh dạng tia phát sáng trong suốt giữa bản đồ kết hợp lưới tia đa sắc nối mọi quân",
+      "Vòng pháp trận tự hiện mượt đúng nhịp khi thả quân/tướng/phép rồi tự tan gọn, không che màn hình và không ảnh hưởng nhận diện hình ảnh"
     ]
   },
   "android": {
-    "version": "1.0.91",
-    "version_code": 92,
+    "version": "1.0.92",
+    "version_code": 93,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-092953/NHClash.apk",
-    "sha256": "a97b5150346a1fe050cc7504210be25a13ae376ae9072922c37e3d385e5c1106",
-    "size": 27972086,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-100658/NHClash.apk",
+    "sha256": "a9f8324f355cbe326631f108b416466340312f3d51df130c22592c9fc15e3b2e",
+    "size": 27975227,
     "notes": [
-      "Sửa lỗi tự tắt bot sau khoảng 10 trận do tràn số nhận diện chữ trên điện thoại, CloudPhone (480P/506P) và VMOS",
-      "Tối ưu nhận diện bảng sự kiện 30/70/100%: chống nhận nhầm nền sáng/tuyết/hiệu ứng VFX, đọc ổn định trên mọi tỉ lệ 1:1 đến 2.6:1 và máy tai thỏ",
-      "Bổ sung cơ chế tự giãn nhịp & tự khôi phục về làng khi gặp sự cố tạm thời giúp treo máy dài giờ ổn định hơn"
+      "Thêm phong cách hiệu ứng chiến đấu mới: Pháp Trận 5 Sao (Yu-Gi-Oh) trên cả PC và Android — vòng tròn pháp trận 5 cánh dạng tia phát sáng trong suốt giữa bản đồ kết hợp lưới tia đa sắc nối mọi quân",
+      "Vòng pháp trận tự hiện mượt đúng nhịp khi thả quân/tướng/phép rồi tự tan gọn, không che màn hình và không ảnh hưởng nhận diện hình ảnh"
     ]
   },
   "policy_issued_day": 20799,
-  "policy_sig": "0788157f377e2d767af471ff99930d49794879b3c92942cb47dfa35c31a3ac986bf8114359ab5643a405805ce921d4e73e15871d572bed3a62607f55d98d8f11"
+  "policy_sig": "4d3f78a46b5fc7a0ce8edd792ae4985d732f2703accde2f302b965b2c4704a9e4a1d94b3f37a5f1db7d98f3706c8aeb0a25d305a2e8bfcbf2fb85c6684f08f6e"
 }
