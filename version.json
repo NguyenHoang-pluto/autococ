@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:07:50Z",
-  "tag": "v2026.12.12-100658",
+  "updated_at": "2026-12-12T04:21:43Z",
+  "tag": "v2026.12.12-112052",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.84",
+    "version": "0.1.85",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-100658/NHClash-Windows.zip",
-    "sha256": "f0713b668bca4d8c0f13dac5de54db6fe734613976acca9ac5185176d73bd7f1",
-    "size": 78354821,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-112052/NHClash-Windows.zip",
+    "sha256": "e5724a6ff3ada84c11aeef2d531e5522f1e5bf9a9b634d1b25172007dfdc6bed",
+    "size": 78355762,
     "notes": [
-      "Thêm phong cách hiệu ứng chiến đấu mới: Pháp Trận 5 Sao (Yu-Gi-Oh) trên cả PC và Android — vòng tròn pháp trận 5 cánh dạng tia phát sáng trong suốt giữa bản đồ kết hợp lưới tia đa sắc nối mọi quân",
-      "Vòng pháp trận tự hiện mượt đúng nhịp khi thả quân/tướng/phép rồi tự tan gọn, không che màn hình và không ảnh hưởng nhận diện hình ảnh"
+      "Đặt hiệu ứng Pháp Trận 5 Sao (Yu-Gi-Oh) dạng tia trong suốt & lưới đa sắc làm mặc định cho cả Windows và Android",
+      "Hỗ trợ công tắc bật/tắt hiệu ứng trực tiếp tức thì (tự xóa lớp phủ ngay khi tắt, không ảnh hưởng nhận diện hình ảnh)"
     ]
   },
   "android": {
-    "version": "1.0.92",
-    "version_code": 93,
+    "version": "1.0.93",
+    "version_code": 94,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-100658/NHClash.apk",
-    "sha256": "a9f8324f355cbe326631f108b416466340312f3d51df130c22592c9fc15e3b2e",
-    "size": 27975227,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-112052/NHClash.apk",
+    "sha256": "57f62292acde89b37cb5e815d67ffb7c3b4c2ca11752128b35208d3e54ec93ab",
+    "size": 27975391,
     "notes": [
-      "Thêm phong cách hiệu ứng chiến đấu mới: Pháp Trận 5 Sao (Yu-Gi-Oh) trên cả PC và Android — vòng tròn pháp trận 5 cánh dạng tia phát sáng trong suốt giữa bản đồ kết hợp lưới tia đa sắc nối mọi quân",
-      "Vòng pháp trận tự hiện mượt đúng nhịp khi thả quân/tướng/phép rồi tự tan gọn, không che màn hình và không ảnh hưởng nhận diện hình ảnh"
+      "Đặt hiệu ứng Pháp Trận 5 Sao (Yu-Gi-Oh) dạng tia trong suốt & lưới đa sắc làm mặc định cho cả Windows và Android",
+      "Hỗ trợ công tắc bật/tắt hiệu ứng trực tiếp tức thì (tự xóa lớp phủ ngay khi tắt, không ảnh hưởng nhận diện hình ảnh)"
     ]
   },
   "policy_issued_day": 20799,
-  "policy_sig": "4d3f78a46b5fc7a0ce8edd792ae4985d732f2703accde2f302b965b2c4704a9e4a1d94b3f37a5f1db7d98f3706c8aeb0a25d305a2e8bfcbf2fb85c6684f08f6e"
+  "policy_sig": "74b9c39bdbd7979bf68bda64216a48f012b7931a4585e7c08da8052101e0480e16c902121ac31dee03f35c33652f06bc6e1d477480af795ef7d21f490a70976b"
 }
