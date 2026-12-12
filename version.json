@@ -1,39 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T16:20:39Z",
-  "tag": "v2026.12.11-231950",
+  "updated_at": "2026-12-12T02:30:46Z",
+  "tag": "v2026.12.12-092953",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.82",
+    "version": "0.1.83",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-231950/NHClash-Windows.zip",
-    "sha256": "2b83fdefaafbcba4355544bed73ae28e37a25fedcc6fb6b29f0460833d0ca28d",
-    "size": 78339130,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-092953/NHClash-Windows.zip",
+    "sha256": "11218c7ad7a69d2a4f94994e0c222eae39000bac50957471011056240755afbf",
+    "size": 78346220,
     "notes": [
-      "Sửa lỗi đọc thiếu / bỏ qua nhà giàu do không nhận diện được Vàng trên mọi tỉ lệ 1:1..2,6:1, máy tai thỏ, VMOS và CloudPhone 480P/506P",
-      "Sửa lỗi bot đứng yên ở màn hình đập rương / nhận vật phẩm (Kho chứa tạm thời) trên VMOS, CloudPhone và màn rộng/hẹp",
-      "Nâng cấp hiệu ứng trận đánh đa sắc dạng lưới tia nối (mở toàn bộ 10 kiểu), thả phép thông minh vào công trình sát thương cao ở Kinh đô Hội và đổi ảnh đại diện từ máy trong Cài đặt",
-      "Cải thiện Kinh đô Hội: Lò luyện kim, góp Vàng, ổn định Trợ năng và bổ sung công tắc bật nhanh Đột kích cuối tuần trên PC"
+      "Sửa lỗi tự tắt bot sau khoảng 10 trận do tràn số nhận diện chữ trên điện thoại, CloudPhone (480P/506P) và VMOS",
+      "Tối ưu nhận diện bảng sự kiện 30/70/100%: chống nhận nhầm nền sáng/tuyết/hiệu ứng VFX, đọc ổn định trên mọi tỉ lệ 1:1 đến 2.6:1 và máy tai thỏ",
+      "Bổ sung cơ chế tự giãn nhịp & tự khôi phục về làng khi gặp sự cố tạm thời giúp treo máy dài giờ ổn định hơn"
     ]
   },
   "android": {
-    "version": "1.0.90",
-    "version_code": 91,
+    "version": "1.0.91",
+    "version_code": 92,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.11-231950/NHClash.apk",
-    "sha256": "2645919407af225e2a673592b242115b1d647066f6882d750df62da19ce83ae9",
-    "size": 27968775,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-092953/NHClash.apk",
+    "sha256": "a97b5150346a1fe050cc7504210be25a13ae376ae9072922c37e3d385e5c1106",
+    "size": 27972086,
     "notes": [
-      "Sửa lỗi đọc thiếu / bỏ qua nhà giàu do không nhận diện được Vàng trên mọi tỉ lệ 1:1..2,6:1, máy tai thỏ, VMOS và CloudPhone 480P/506P",
-      "Sửa lỗi bot đứng yên ở màn hình đập rương / nhận vật phẩm (Kho chứa tạm thời) trên VMOS, CloudPhone và màn rộng/hẹp",
-      "Nâng cấp hiệu ứng trận đánh đa sắc dạng lưới tia nối (mở toàn bộ 10 kiểu), thả phép thông minh vào công trình sát thương cao ở Kinh đô Hội và đổi ảnh đại diện từ máy trong Cài đặt",
-      "Cải thiện Kinh đô Hội: Lò luyện kim, góp Vàng, ổn định Trợ năng và bổ sung công tắc bật nhanh Đột kích cuối tuần trên PC"
+      "Sửa lỗi tự tắt bot sau khoảng 10 trận do tràn số nhận diện chữ trên điện thoại, CloudPhone (480P/506P) và VMOS",
+      "Tối ưu nhận diện bảng sự kiện 30/70/100%: chống nhận nhầm nền sáng/tuyết/hiệu ứng VFX, đọc ổn định trên mọi tỉ lệ 1:1 đến 2.6:1 và máy tai thỏ",
+      "Bổ sung cơ chế tự giãn nhịp & tự khôi phục về làng khi gặp sự cố tạm thời giúp treo máy dài giờ ổn định hơn"
     ]
   },
-  "policy_issued_day": 20798,
-  "policy_sig": "04af3668bc5f3ac9d5a2257bdb46d1cc947a1a3ce8e1da1f2fb05e25b272fd7547ca5f24652a66cca590bb216df3e4bb3ad4597ff4520646a80293b6d6531f15"
+  "policy_issued_day": 20799,
+  "policy_sig": "0788157f377e2d767af471ff99930d49794879b3c92942cb47dfa35c31a3ac986bf8114359ab5643a405805ce921d4e73e15871d572bed3a62607f55d98d8f11"
 }
