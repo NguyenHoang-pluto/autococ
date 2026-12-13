@@ -1,35 +1,37 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T10:25:54Z",
-  "tag": "v2026.12.13-172502",
+  "updated_at": "2026-12-13T11:14:45Z",
+  "tag": "v2026.12.13-181356",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.88",
+    "version": "0.1.89",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-172502/NHClash-Windows.zip",
-    "sha256": "a8be32e0fc5f21cbdedb690bfb87ca6b158d67a4fec2f291084811e8164bf7b4",
-    "size": 78392805,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-181356/NHClash-Windows.zip",
+    "sha256": "03ad9a76a3bac3e0968be7d21ce3106105278e282731530163918036ab7310cc",
+    "size": 78415962,
     "notes": [
-      "Sửa lỗi đọc & đổi Đa tài khoản bị mất acc hoặc nhảy nhầm acc khi nhiều tài khoản cùng ảnh đại diện và tên gần giống nhau (như Acc25 / Acc26 / Acc28 / Acc29) trên cả Android & Windows",
-      "Nâng cấp khả năng nhận diện tên tài khoản kết hợp thứ tự danh sách, mở rộng hỗ trợ 150+ tài khoản và tự lùi nhẹ phục hồi khi vuốt quá tay trên điện thoại, CloudPhone & VMOS"
+      "Thêm hiệu ứng mới Hào Khí Việt Nam (Trống Đồng Đông Sơn 4 vành, đàn Chim Lạc Hồng, Quốc kì Sao Vàng kiểu Yu-Gi-Oh trong suốt) trên cả Windows & Android",
+      "Thêm bộ 5 biểu tượng quanh mục tiêu: Xe tăng 390, Người lính mũ cối, Nông dân nón lá gánh lúa, Cánh đồng lúa chín & Người nông dân đánh cá",
+      "Tách Hiệu ứng trận đánh (VFX) thành chức năng riêng ngay trên màn hình chính Android với 12 thẻ phong cách và nút xem thử trực tiếp 5 giây"
     ]
   },
   "android": {
-    "version": "1.0.96",
-    "version_code": 97,
+    "version": "1.0.97",
+    "version_code": 98,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-172502/NHClash.apk",
-    "sha256": "d0133de905ffe4bbda814a8c7db1dad7d609e50d6dbe174c1fe6f7d2a1434281",
-    "size": 27985909,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-181356/NHClash.apk",
+    "sha256": "5f3461dd834899ae4ee329b732da1e4493e43cba6f4a947df431354d22fb2de7",
+    "size": 27999758,
     "notes": [
-      "Sửa lỗi đọc & đổi Đa tài khoản bị mất acc hoặc nhảy nhầm acc khi nhiều tài khoản cùng ảnh đại diện và tên gần giống nhau (như Acc25 / Acc26 / Acc28 / Acc29) trên cả Android & Windows",
-      "Nâng cấp khả năng nhận diện tên tài khoản kết hợp thứ tự danh sách, mở rộng hỗ trợ 150+ tài khoản và tự lùi nhẹ phục hồi khi vuốt quá tay trên điện thoại, CloudPhone & VMOS"
+      "Thêm hiệu ứng mới Hào Khí Việt Nam (Trống Đồng Đông Sơn 4 vành, đàn Chim Lạc Hồng, Quốc kì Sao Vàng kiểu Yu-Gi-Oh trong suốt) trên cả Windows & Android",
+      "Thêm bộ 5 biểu tượng quanh mục tiêu: Xe tăng 390, Người lính mũ cối, Nông dân nón lá gánh lúa, Cánh đồng lúa chín & Người nông dân đánh cá",
+      "Tách Hiệu ứng trận đánh (VFX) thành chức năng riêng ngay trên màn hình chính Android với 12 thẻ phong cách và nút xem thử trực tiếp 5 giây"
     ]
   },
   "policy_issued_day": 20800,
-  "policy_sig": "484e1b1a29e89da0b789f66ce5c78d7a0f5889cbcb6b50edb9c291708496df98217d0ee63e223412ce44ab61e54bb76cf22f6ad6dd72681f3474ca17edb32d4d"
+  "policy_sig": "84a3aa08af37bc37d3d66c4b856d0982472ff6d4fa9e5851937e6e0a77d7ba0aed0ecadf43a94f815846382e92d5d8ac18a4413b6a075e114ef21afef0e3e42d"
 }
