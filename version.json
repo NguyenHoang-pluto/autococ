@@ -1,35 +1,41 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T04:21:43Z",
-  "tag": "v2026.12.12-112052",
+  "updated_at": "2026-12-13T05:10:57Z",
+  "tag": "v2026.12.13-121002",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.85",
+    "version": "0.1.86",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-112052/NHClash-Windows.zip",
-    "sha256": "e5724a6ff3ada84c11aeef2d531e5522f1e5bf9a9b634d1b25172007dfdc6bed",
-    "size": 78355762,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-121002/NHClash-Windows.zip",
+    "sha256": "395e46d8697c34dfca3e49c991e96c9c216cc21379e6cec7edf4f17cdc73c781",
+    "size": 78373643,
     "notes": [
-      "Đặt hiệu ứng Pháp Trận 5 Sao (Yu-Gi-Oh) dạng tia trong suốt & lưới đa sắc làm mặc định cho cả Windows và Android",
-      "Hỗ trợ công tắc bật/tắt hiệu ứng trực tiếp tức thì (tự xóa lớp phủ ngay khi tắt, không ảnh hưởng nhận diện hình ảnh)"
+      "Android: tối ưu RAM/GPU giữ Trợ năng ổn định lâu dài và tự phục hồi khi gặp trễ mạng/cử chỉ",
+      "Làng đêm (đánh lấy sao): sửa triệt để lỗi bấm nhầm Đầu hàng lặp Đầu hàng ↔ Hủy trên mọi tỉ lệ, Tablet, CloudPhone và VMOS",
+      "Kinh đô Hội: nâng cấp vuốt thoát game mở lại cho Tablet (Samsung Tab, Xiaomi Pad, Android 12L-16) và tối ưu kéo bờ biển Tablet",
+      "Vua Man Rợ (King): hỗ trợ dùng tối đa 3 lần kỹ năng cho trang bị mới ở Đánh thường và Đánh 3 Sao (tướng khác giữ 1 lần)",
+      "Đặt hiệu ứng chiến đấu (VFX) mặc định tắt để người dùng tự mở trong Cài đặt khi muốn dùng"
     ]
   },
   "android": {
-    "version": "1.0.93",
-    "version_code": 94,
+    "version": "1.0.94",
+    "version_code": 95,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.12-112052/NHClash.apk",
-    "sha256": "57f62292acde89b37cb5e815d67ffb7c3b4c2ca11752128b35208d3e54ec93ab",
-    "size": 27975391,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-121002/NHClash.apk",
+    "sha256": "6f5848d74fc0ccf3daa407dc7e5f34423fe60257ef4fa9b8e1a3317f093f459f",
+    "size": 27980596,
     "notes": [
-      "Đặt hiệu ứng Pháp Trận 5 Sao (Yu-Gi-Oh) dạng tia trong suốt & lưới đa sắc làm mặc định cho cả Windows và Android",
-      "Hỗ trợ công tắc bật/tắt hiệu ứng trực tiếp tức thì (tự xóa lớp phủ ngay khi tắt, không ảnh hưởng nhận diện hình ảnh)"
+      "Android: tối ưu RAM/GPU giữ Trợ năng ổn định lâu dài và tự phục hồi khi gặp trễ mạng/cử chỉ",
+      "Làng đêm (đánh lấy sao): sửa triệt để lỗi bấm nhầm Đầu hàng lặp Đầu hàng ↔ Hủy trên mọi tỉ lệ, Tablet, CloudPhone và VMOS",
+      "Kinh đô Hội: nâng cấp vuốt thoát game mở lại cho Tablet (Samsung Tab, Xiaomi Pad, Android 12L-16) và tối ưu kéo bờ biển Tablet",
+      "Vua Man Rợ (King): hỗ trợ dùng tối đa 3 lần kỹ năng cho trang bị mới ở Đánh thường và Đánh 3 Sao (tướng khác giữ 1 lần)",
+      "Đặt hiệu ứng chiến đấu (VFX) mặc định tắt để người dùng tự mở trong Cài đặt khi muốn dùng"
     ]
   },
-  "policy_issued_day": 20799,
-  "policy_sig": "74b9c39bdbd7979bf68bda64216a48f012b7931a4585e7c08da8052101e0480e16c902121ac31dee03f35c33652f06bc6e1d477480af795ef7d21f490a70976b"
+  "policy_issued_day": 20800,
+  "policy_sig": "31bacf159381f93d02f4c4ff32148ce9774ef498aac8aae6a00c10c5f49308e95c0e8a0353e9210c57ada4723a87d6b75b3bfaad9ee6f6783cde618b2982e3b9"
 }
