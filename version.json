@@ -1,41 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T05:10:57Z",
-  "tag": "v2026.12.13-121002",
+  "updated_at": "2026-12-13T06:25:44Z",
+  "tag": "v2026.12.13-132408",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.86",
+    "version": "0.1.87",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-121002/NHClash-Windows.zip",
-    "sha256": "395e46d8697c34dfca3e49c991e96c9c216cc21379e6cec7edf4f17cdc73c781",
-    "size": 78373643,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-132408/NHClash-Windows.zip",
+    "sha256": "f64a7d243c5e502423059c37cd4ebe73d1d2aabe4fd5cfec0de4d108b12b97bb",
+    "size": 78383194,
     "notes": [
-      "Android: tối ưu RAM/GPU giữ Trợ năng ổn định lâu dài và tự phục hồi khi gặp trễ mạng/cử chỉ",
-      "Làng đêm (đánh lấy sao): sửa triệt để lỗi bấm nhầm Đầu hàng lặp Đầu hàng ↔ Hủy trên mọi tỉ lệ, Tablet, CloudPhone và VMOS",
-      "Kinh đô Hội: nâng cấp vuốt thoát game mở lại cho Tablet (Samsung Tab, Xiaomi Pad, Android 12L-16) và tối ưu kéo bờ biển Tablet",
-      "Vua Man Rợ (King): hỗ trợ dùng tối đa 3 lần kỹ năng cho trang bị mới ở Đánh thường và Đánh 3 Sao (tướng khác giữ 1 lần)",
-      "Đặt hiệu ứng chiến đấu (VFX) mặc định tắt để người dùng tự mở trong Cài đặt khi muốn dùng"
+      "Vua Man Rợ (King) trang bị mới 3 lần kỹ năng: tự chờ hết thời gian hồi chiêu ngắn và chỉ bấm khi thẻ King sáng lại (cả Đánh thường & Đánh 3 Sao trên PC & Android)",
+      "Nhận diện chuẩn mọi trạng thái hồi chiêu (xám, phủ tối giữ màu, quét dở nửa thẻ) và vẫn kích hoạt lượt 2/3, 3/3 kể cả khi King còn ít máu trên mọi tỉ lệ màn hình, CloudPhone & VMOS"
     ]
   },
   "android": {
-    "version": "1.0.94",
-    "version_code": 95,
+    "version": "1.0.95",
+    "version_code": 96,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-121002/NHClash.apk",
-    "sha256": "6f5848d74fc0ccf3daa407dc7e5f34423fe60257ef4fa9b8e1a3317f093f459f",
-    "size": 27980596,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-132408/NHClash.apk",
+    "sha256": "476994c3a68da6df44f6a476983781b341b0d737c7ec70e98310b6d9f9b70d43",
+    "size": 27982520,
     "notes": [
-      "Android: tối ưu RAM/GPU giữ Trợ năng ổn định lâu dài và tự phục hồi khi gặp trễ mạng/cử chỉ",
-      "Làng đêm (đánh lấy sao): sửa triệt để lỗi bấm nhầm Đầu hàng lặp Đầu hàng ↔ Hủy trên mọi tỉ lệ, Tablet, CloudPhone và VMOS",
-      "Kinh đô Hội: nâng cấp vuốt thoát game mở lại cho Tablet (Samsung Tab, Xiaomi Pad, Android 12L-16) và tối ưu kéo bờ biển Tablet",
-      "Vua Man Rợ (King): hỗ trợ dùng tối đa 3 lần kỹ năng cho trang bị mới ở Đánh thường và Đánh 3 Sao (tướng khác giữ 1 lần)",
-      "Đặt hiệu ứng chiến đấu (VFX) mặc định tắt để người dùng tự mở trong Cài đặt khi muốn dùng"
+      "Vua Man Rợ (King) trang bị mới 3 lần kỹ năng: tự chờ hết thời gian hồi chiêu ngắn và chỉ bấm khi thẻ King sáng lại (cả Đánh thường & Đánh 3 Sao trên PC & Android)",
+      "Nhận diện chuẩn mọi trạng thái hồi chiêu (xám, phủ tối giữ màu, quét dở nửa thẻ) và vẫn kích hoạt lượt 2/3, 3/3 kể cả khi King còn ít máu trên mọi tỉ lệ màn hình, CloudPhone & VMOS"
     ]
   },
   "policy_issued_day": 20800,
-  "policy_sig": "31bacf159381f93d02f4c4ff32148ce9774ef498aac8aae6a00c10c5f49308e95c0e8a0353e9210c57ada4723a87d6b75b3bfaad9ee6f6783cde618b2982e3b9"
+  "policy_sig": "971c54486eaad7f368045f01d06576b43537126989930289910a84284c300af85cd8d418aac132215bf06d700848726f853de6f3e5fd9cf2bcc38521b5ca50e2"
 }
