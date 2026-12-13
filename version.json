@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T06:25:44Z",
-  "tag": "v2026.12.13-132408",
+  "updated_at": "2026-12-13T10:25:54Z",
+  "tag": "v2026.12.13-172502",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.87",
+    "version": "0.1.88",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-132408/NHClash-Windows.zip",
-    "sha256": "f64a7d243c5e502423059c37cd4ebe73d1d2aabe4fd5cfec0de4d108b12b97bb",
-    "size": 78383194,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-172502/NHClash-Windows.zip",
+    "sha256": "a8be32e0fc5f21cbdedb690bfb87ca6b158d67a4fec2f291084811e8164bf7b4",
+    "size": 78392805,
     "notes": [
-      "Vua Man Rợ (King) trang bị mới 3 lần kỹ năng: tự chờ hết thời gian hồi chiêu ngắn và chỉ bấm khi thẻ King sáng lại (cả Đánh thường & Đánh 3 Sao trên PC & Android)",
-      "Nhận diện chuẩn mọi trạng thái hồi chiêu (xám, phủ tối giữ màu, quét dở nửa thẻ) và vẫn kích hoạt lượt 2/3, 3/3 kể cả khi King còn ít máu trên mọi tỉ lệ màn hình, CloudPhone & VMOS"
+      "Sửa lỗi đọc & đổi Đa tài khoản bị mất acc hoặc nhảy nhầm acc khi nhiều tài khoản cùng ảnh đại diện và tên gần giống nhau (như Acc25 / Acc26 / Acc28 / Acc29) trên cả Android & Windows",
+      "Nâng cấp khả năng nhận diện tên tài khoản kết hợp thứ tự danh sách, mở rộng hỗ trợ 150+ tài khoản và tự lùi nhẹ phục hồi khi vuốt quá tay trên điện thoại, CloudPhone & VMOS"
     ]
   },
   "android": {
-    "version": "1.0.95",
-    "version_code": 96,
+    "version": "1.0.96",
+    "version_code": 97,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-132408/NHClash.apk",
-    "sha256": "476994c3a68da6df44f6a476983781b341b0d737c7ec70e98310b6d9f9b70d43",
-    "size": 27982520,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.13-172502/NHClash.apk",
+    "sha256": "d0133de905ffe4bbda814a8c7db1dad7d609e50d6dbe174c1fe6f7d2a1434281",
+    "size": 27985909,
     "notes": [
-      "Vua Man Rợ (King) trang bị mới 3 lần kỹ năng: tự chờ hết thời gian hồi chiêu ngắn và chỉ bấm khi thẻ King sáng lại (cả Đánh thường & Đánh 3 Sao trên PC & Android)",
-      "Nhận diện chuẩn mọi trạng thái hồi chiêu (xám, phủ tối giữ màu, quét dở nửa thẻ) và vẫn kích hoạt lượt 2/3, 3/3 kể cả khi King còn ít máu trên mọi tỉ lệ màn hình, CloudPhone & VMOS"
+      "Sửa lỗi đọc & đổi Đa tài khoản bị mất acc hoặc nhảy nhầm acc khi nhiều tài khoản cùng ảnh đại diện và tên gần giống nhau (như Acc25 / Acc26 / Acc28 / Acc29) trên cả Android & Windows",
+      "Nâng cấp khả năng nhận diện tên tài khoản kết hợp thứ tự danh sách, mở rộng hỗ trợ 150+ tài khoản và tự lùi nhẹ phục hồi khi vuốt quá tay trên điện thoại, CloudPhone & VMOS"
     ]
   },
   "policy_issued_day": 20800,
-  "policy_sig": "971c54486eaad7f368045f01d06576b43537126989930289910a84284c300af85cd8d418aac132215bf06d700848726f853de6f3e5fd9cf2bcc38521b5ca50e2"
+  "policy_sig": "484e1b1a29e89da0b789f66ce5c78d7a0f5889cbcb6b50edb9c291708496df98217d0ee63e223412ce44ab61e54bb76cf22f6ad6dd72681f3474ca17edb32d4d"
 }
