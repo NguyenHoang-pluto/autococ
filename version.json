@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T16:48:40Z",
-  "tag": "v2026.12.14-234743",
+  "updated_at": "2026-12-14T17:27:56Z",
+  "tag": "v2026.12.15-002654",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -10,24 +10,26 @@
   "windows": {
     "version": "0.1.93",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-234743/NHClash-Windows.zip",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-002654/NHClash-Windows.zip",
     "sha256": "1d3c28eeb274f6227a80ec598feeabf83ee66c77d89ec4aecf588a5073528c46",
     "size": 81030394,
     "notes": [
-      "Đổi mới và tối ưu giao diện gọn gàng, dễ thao tác hơn"
+      "Đồng bộ giao diện hộp chọn Công trình, Anh hùng, Quân · Lab và Linh thú trên Android",
+      "Sửa lỗi che nút thoát và nút Lưu trên màn hình ngang, làm gọn trang Nâng cấp Làng chính"
     ]
   },
   "android": {
-    "version": "1.0.101",
-    "version_code": 102,
+    "version": "1.0.102",
+    "version_code": 103,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-234743/NHClash.apk",
-    "sha256": "bcc10f75ce62401a96087ba4ba39712cf5250b7406d33208fdb3356a16529596",
-    "size": 28766732,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-002654/NHClash.apk",
+    "sha256": "a363eed636ec92e055a9f5304234a300e3d1147b9335d691e3a85a7e5e71db9d",
+    "size": 28764228,
     "notes": [
-      "Đổi mới và tối ưu giao diện gọn gàng, dễ thao tác hơn"
+      "Đồng bộ giao diện hộp chọn Công trình, Anh hùng, Quân · Lab và Linh thú trên Android",
+      "Sửa lỗi che nút thoát và nút Lưu trên màn hình ngang, làm gọn trang Nâng cấp Làng chính"
     ]
   },
-  "policy_issued_day": 20801,
-  "policy_sig": "e6957fe98fb2b1aea675035ca5ec0a3e05edd7002855c670aac285a8049221f8b4eda554a2629bbe45c497de872e6191d001b40853b27c34f0f2a26b837e879a"
+  "policy_issued_day": 20802,
+  "policy_sig": "c87f7ddeb13e780c5343d97e060ce387b9a4695fbb6fb49278759691de20848b0ee44bca2126a6efec3cb525e82030763cfbab76c70cfcae3e3a37a3b1824c04"
 }
