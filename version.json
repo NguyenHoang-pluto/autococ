@@ -1,35 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T09:05:51Z",
-  "tag": "v2026.12.14-160408",
+  "updated_at": "2026-12-14T15:24:52Z",
+  "tag": "v2026.12.14-222356",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.91",
+    "version": "0.1.92",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-160408/NHClash-Windows.zip",
-    "sha256": "1bfa704d8571b0779d0f1404d54fa6400be491fde248ea1043027223f076057c",
-    "size": 80235791,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-222356/NHClash-Windows.zip",
+    "sha256": "26f68b2ae7d37fbf4f8e732a338c402e1c3674105b9a67fd989212be920e9c8a",
+    "size": 80988274,
     "notes": [
-      "Mở rộng Hệ Thống Cấp Bậc lên 12 hạng chính thức Clash of Clans tới mốc 100B (P.E.K.K.A 2B, Electro Titan 10B, Dragon 20B, Electro Dragon 50B, đẩy Huyền Thoại Farm Legend I lên đỉnh 100B)",
-      "Đồng bộ đầy đủ 12 huy hiệu hạng Clash of Clans và định dạng điểm farm trên cả Windows PC và Android"
+      "Sửa triệt để lỗi Đa tài khoản đọc lặp trên mọi tỉ lệ (1:1..2,6:1, CloudPhone & VMOS) mà không bỏ sót hay gộp nhầm tài khoản cùng ảnh đại diện.",
+      "Thêm chức năng Nâng cấp Anh hùng tự chọn tùy ý 5 Tướng Làng chính (#1..#5) kèm để dành thợ xây và chọn thứ tự ưu tiên Thợ xây (Tướng trước hay Công trình trước → Tường; Lab & Pet chạy độc lập).",
+      "Thêm nút gạt luôn hiển thị & mặc định bật Chỉ nâng khi kho gần đầy (~90%) cho Công trình, Anh hùng, Nghiên cứu Quân (Lab) & Linh thú (Pet) ở mọi chế độ, đồng bộ Windows ↔ Android.",
+      "Tối ưu tốc độ nâng Công trình Làng chính, bổ sung Nghiên cứu Quân (69 mục TH3–TH19) & Linh thú (12 mục TH14–TH18+) có ảnh thật hoạt động mọi tỉ lệ."
     ]
   },
   "android": {
-    "version": "1.0.99",
-    "version_code": 100,
+    "version": "1.0.100",
+    "version_code": 101,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-160408/NHClash.apk",
-    "sha256": "7f736381f0bddd6d0ce54f185cf6c38c2b3d5faeaeb5de84c0571ead7216d02b",
-    "size": 28097208,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-222356/NHClash.apk",
+    "sha256": "45c72a8096e9dc64640995a5c87d924dd19f082fe1cf49f2354b8635e9441b82",
+    "size": 28738828,
     "notes": [
-      "Mở rộng Hệ Thống Cấp Bậc lên 12 hạng chính thức Clash of Clans tới mốc 100B (P.E.K.K.A 2B, Electro Titan 10B, Dragon 20B, Electro Dragon 50B, đẩy Huyền Thoại Farm Legend I lên đỉnh 100B)",
-      "Đồng bộ đầy đủ 12 huy hiệu hạng Clash of Clans và định dạng điểm farm trên cả Windows PC và Android"
+      "Sửa triệt để lỗi Đa tài khoản đọc lặp trên mọi tỉ lệ (1:1..2,6:1, CloudPhone & VMOS) mà không bỏ sót hay gộp nhầm tài khoản cùng ảnh đại diện.",
+      "Thêm chức năng Nâng cấp Anh hùng tự chọn tùy ý 5 Tướng Làng chính (#1..#5) kèm để dành thợ xây và chọn thứ tự ưu tiên Thợ xây (Tướng trước hay Công trình trước → Tường; Lab & Pet chạy độc lập).",
+      "Thêm nút gạt luôn hiển thị & mặc định bật Chỉ nâng khi kho gần đầy (~90%) cho Công trình, Anh hùng, Nghiên cứu Quân (Lab) & Linh thú (Pet) ở mọi chế độ, đồng bộ Windows ↔ Android.",
+      "Tối ưu tốc độ nâng Công trình Làng chính, bổ sung Nghiên cứu Quân (69 mục TH3–TH19) & Linh thú (12 mục TH14–TH18+) có ảnh thật hoạt động mọi tỉ lệ."
     ]
   },
   "policy_issued_day": 20801,
-  "policy_sig": "7701a04ec833c594e7506b17cd21fbeef179b02cf564eb85dd7d0b2c2f99864b1aca711a66d1302e2fd5c3c347a680e51ecf6e34a83b9acdba1ce7a65baeb619"
+  "policy_sig": "0751e114cdd396f320b3ac2e0419dd4c0f8b2c7056de14e91e35f5bc27ef1b2c55f21e6a72cce564c3c0410287fc5fcb86ad99e0ce8b6bd7ed5334b4a89568dc"
 }
