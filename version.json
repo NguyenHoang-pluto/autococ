@@ -1,37 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T06:49:18Z",
-  "tag": "v2026.12.14-134737",
+  "updated_at": "2026-12-14T09:05:51Z",
+  "tag": "v2026.12.14-160408",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
     1963595472
   ],
   "windows": {
-    "version": "0.1.90",
+    "version": "0.1.91",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-134737/NHClash-Windows.zip",
-    "sha256": "22438c41caedcfe45fe2161875404dc11b5d36a25812d87cc97e94554097a09a",
-    "size": 80153311,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-160408/NHClash-Windows.zip",
+    "sha256": "1bfa704d8571b0779d0f1404d54fa6400be491fde248ea1043027223f076057c",
+    "size": 80235791,
     "notes": [
-      "Thêm hiệu ứng Nam Quốc Sơn Hà (Cuốn Trục Thư, 4 Chiến Thuyền Đại Việt & Mưa Mũi Tên Lửa) trên cả Windows và Android",
-      "Sửa lỗi adb.exe (0xc000012d) khi treo nhiều tab LDPlayer (chụp trực tiếp khung thu nhỏ cùng tỉ lệ, chống rò RAM ảo)",
-      "Thêm chế độ Làng đêm và Kinh đô Hội cho Đa giả lập (chọn từng máy, nút chạy nhanh tất cả & Telegram Remote)"
+      "Mở rộng Hệ Thống Cấp Bậc lên 12 hạng chính thức Clash of Clans tới mốc 100B (P.E.K.K.A 2B, Electro Titan 10B, Dragon 20B, Electro Dragon 50B, đẩy Huyền Thoại Farm Legend I lên đỉnh 100B)",
+      "Đồng bộ đầy đủ 12 huy hiệu hạng Clash of Clans và định dạng điểm farm trên cả Windows PC và Android"
     ]
   },
   "android": {
-    "version": "1.0.98",
-    "version_code": 99,
+    "version": "1.0.99",
+    "version_code": 100,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-134737/NHClash.apk",
-    "sha256": "05d192a1fed19db4b167159dd5c28abc8cec8f0a7fb8c3bf5f5f1858bc72e09a",
-    "size": 28015282,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.14-160408/NHClash.apk",
+    "sha256": "7f736381f0bddd6d0ce54f185cf6c38c2b3d5faeaeb5de84c0571ead7216d02b",
+    "size": 28097208,
     "notes": [
-      "Thêm hiệu ứng Nam Quốc Sơn Hà (Cuốn Trục Thư, 4 Chiến Thuyền Đại Việt & Mưa Mũi Tên Lửa) trên cả Windows và Android",
-      "Sửa lỗi adb.exe (0xc000012d) khi treo nhiều tab LDPlayer (chụp trực tiếp khung thu nhỏ cùng tỉ lệ, chống rò RAM ảo)",
-      "Thêm chế độ Làng đêm và Kinh đô Hội cho Đa giả lập (chọn từng máy, nút chạy nhanh tất cả & Telegram Remote)"
+      "Mở rộng Hệ Thống Cấp Bậc lên 12 hạng chính thức Clash of Clans tới mốc 100B (P.E.K.K.A 2B, Electro Titan 10B, Dragon 20B, Electro Dragon 50B, đẩy Huyền Thoại Farm Legend I lên đỉnh 100B)",
+      "Đồng bộ đầy đủ 12 huy hiệu hạng Clash of Clans và định dạng điểm farm trên cả Windows PC và Android"
     ]
   },
   "policy_issued_day": 20801,
-  "policy_sig": "4cddbae0fcf7f50470229a6adcb9e6e173c3435397f450aed3e279198d238c788fa3cf152f7647261c777c6ab36f7babed884a0f58baa3441ade431a139ff812"
+  "policy_sig": "7701a04ec833c594e7506b17cd21fbeef179b02cf564eb85dd7d0b2c2f99864b1aca711a66d1302e2fd5c3c347a680e51ecf6e34a83b9acdba1ce7a65baeb619"
 }
