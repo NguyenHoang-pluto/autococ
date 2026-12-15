@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T17:27:56Z",
-  "tag": "v2026.12.15-002654",
+  "updated_at": "2026-12-15T05:50:27Z",
+  "tag": "v2026.12.15-124941",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -9,28 +9,30 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.93",
-    "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-002654/NHClash-Windows.zip",
-    "sha256": "1d3c28eeb274f6227a80ec598feeabf83ee66c77d89ec4aecf588a5073528c46",
-    "size": 81030394,
+    "version": "0.1.94",
+    "min_version": "0.1.94",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-124941/NHClash-Windows.zip",
+    "sha256": "44461f38bc1fa33c60fe95dab234c8066f819bcbd5b46ceeb416d79ed735549a",
+    "size": 81043644,
     "notes": [
-      "Đồng bộ giao diện hộp chọn Công trình, Anh hùng, Quân · Lab và Linh thú trên Android",
-      "Sửa lỗi che nút thoát và nút Lưu trên màn hình ngang, làm gọn trang Nâng cấp Làng chính"
+      "Sửa lỗi đọc giá & báo không khớp khi nâng tường (giá 8 chữ số, Vé Vàng, CloudPhone/VMOS & đa tỉ lệ)",
+      "Sửa lỗi nhận diện đủ tiền khi nâng Anh hùng trên Android và chuẩn hóa đọc giá hộp xác nhận Anh hùng (kể cả Đại Quản giáo)",
+      "Cải thiện đọc giá nâng công trình Dầu đen, Trạm chế tạo, Lab/Linh thú máy tai thỏ, Làng đêm (Vé Vàng/giá đỏ) & Rush Hall"
     ]
   },
   "android": {
-    "version": "1.0.102",
-    "version_code": 103,
-    "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-002654/NHClash.apk",
-    "sha256": "a363eed636ec92e055a9f5304234a300e3d1147b9335d691e3a85a7e5e71db9d",
-    "size": 28764228,
+    "version": "1.0.103",
+    "version_code": 104,
+    "min_version_code": 104,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-124941/NHClash.apk",
+    "sha256": "3440a3d02b4017eb7fea144e38e813e15c6efe363f4bf44e387f7d65e5f9fe83",
+    "size": 28766409,
     "notes": [
-      "Đồng bộ giao diện hộp chọn Công trình, Anh hùng, Quân · Lab và Linh thú trên Android",
-      "Sửa lỗi che nút thoát và nút Lưu trên màn hình ngang, làm gọn trang Nâng cấp Làng chính"
+      "Sửa lỗi đọc giá & báo không khớp khi nâng tường (giá 8 chữ số, Vé Vàng, CloudPhone/VMOS & đa tỉ lệ)",
+      "Sửa lỗi nhận diện đủ tiền khi nâng Anh hùng trên Android và chuẩn hóa đọc giá hộp xác nhận Anh hùng (kể cả Đại Quản giáo)",
+      "Cải thiện đọc giá nâng công trình Dầu đen, Trạm chế tạo, Lab/Linh thú máy tai thỏ, Làng đêm (Vé Vàng/giá đỏ) & Rush Hall"
     ]
   },
   "policy_issued_day": 20802,
-  "policy_sig": "3a255c780ef6532f23795d67fc133956ca58d274735e3e45ec056cd604340f65d2be4d4262e9420163ba4cd9b4db8c38c577f019b5d9f86328cf2d9deab390c1"
+  "policy_sig": "60f17bd2965d426c5414314a794a92e0c34b52d7ea40bbad67c7830408469240e1c7d86c5805c8a87d198fee2839416ad9fd05aacf0dcf948ad869e9992dd7a2"
 }
