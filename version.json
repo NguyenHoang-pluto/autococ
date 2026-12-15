@@ -5,7 +5,8 @@
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
-    1963595472
+    1963595472,
+    2482318750
   ],
   "windows": {
     "version": "0.1.93",
@@ -31,5 +32,5 @@
     ]
   },
   "policy_issued_day": 20802,
-  "policy_sig": "c87f7ddeb13e780c5343d97e060ce387b9a4695fbb6fb49278759691de20848b0ee44bca2126a6efec3cb525e82030763cfbab76c70cfcae3e3a37a3b1824c04"
+  "policy_sig": "e17c52858be87bd7b48eb0c82440e9fb681267c978a2776ef419ed123724e2ae2a10a141b0a21957594a4789c90cf940946351dceab7cc2c1881acf185a7d20e"
 }
