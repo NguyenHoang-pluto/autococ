@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T10:39:13Z",
-  "tag": "v2026.12.15-173812",
+  "updated_at": "2026-12-15T12:28:27Z",
+  "tag": "v2026.12.15-192732",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -9,30 +9,30 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.95",
+    "version": "0.1.96",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-173812/NHClash-Windows.zip",
-    "sha256": "118c7d106f5fa6fb266d932917ac9e8e00684dac597e67a411f0b58438d880be",
-    "size": 80785576,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-192732/NHClash-Windows.zip",
+    "sha256": "c73c1abf05c64a25fc03555395ca62ce82753c24d08cfbe8fb7d0f6837428c6c",
+    "size": 81462685,
     "notes": [
-      "Logo NHClash mới sắc nét hơn trên Windows, Android và trang tải",
-      "Sửa lỗi bật riêng Nâng tường không mở bảng thợ xây và cân chỉnh lại ngưỡng kho ~90%",
-      "Tối ưu nâng cấp 1 lượt (lướt 1 lần thấy nâng luôn, không bấm lặp) cho Công trình, Anh hùng, Phòng thí nghiệm và Linh thú"
+      "Làng đêm: thêm chọn công trình nâng cấp tự chọn (gốc BH10 · 33 công trình, tướng & bẫy) và chọn quân nghiên cứu Phòng thí nghiệm Sao (12 quân) kèm thứ tự ưu tiên #1..#N trên cả Windows & Android (đồng bộ mã chia sẻ NHC1-BB).",
+      "Làng đêm: tối ưu nâng cấp siêu tốc 1 lượt duy nhất — bật sẵn sắp xếp Chi phí tối đa / Chi phí tối thiểu trong game, thấy là bấm nâng ngay không cuộn đi cuộn lại.",
+      "Làng đêm: sửa nâng tường (tốc độ nhanh gấp 3 lần, tự bỏ qua tường cấp thấp chỉ nhận Vàng để nâng tường cấp 8+ bằng Dầu tím, hoạt động ổn định trên mọi tỉ lệ 1:1..2.6:1, 720p & CloudPhone 472p)."
     ]
   },
   "android": {
-    "version": "1.0.104",
-    "version_code": 105,
+    "version": "1.0.105",
+    "version_code": 106,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-173812/NHClash.apk",
-    "sha256": "83efc547b7b348a24874e0998b34f14af78eaa3e364c17eb006a852a18b7325d",
-    "size": 28591449,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-192732/NHClash.apk",
+    "sha256": "d8901f5abf528997220d2e16ae9262d8fde95e88affd22af67bb4da8e49535e0",
+    "size": 29230925,
     "notes": [
-      "Logo NHClash mới sắc nét hơn trên Windows, Android và trang tải",
-      "Sửa lỗi bật riêng Nâng tường không mở bảng thợ xây và cân chỉnh lại ngưỡng kho ~90%",
-      "Tối ưu nâng cấp 1 lượt (lướt 1 lần thấy nâng luôn, không bấm lặp) cho Công trình, Anh hùng, Phòng thí nghiệm và Linh thú"
+      "Làng đêm: thêm chọn công trình nâng cấp tự chọn (gốc BH10 · 33 công trình, tướng & bẫy) và chọn quân nghiên cứu Phòng thí nghiệm Sao (12 quân) kèm thứ tự ưu tiên #1..#N trên cả Windows & Android (đồng bộ mã chia sẻ NHC1-BB).",
+      "Làng đêm: tối ưu nâng cấp siêu tốc 1 lượt duy nhất — bật sẵn sắp xếp Chi phí tối đa / Chi phí tối thiểu trong game, thấy là bấm nâng ngay không cuộn đi cuộn lại.",
+      "Làng đêm: sửa nâng tường (tốc độ nhanh gấp 3 lần, tự bỏ qua tường cấp thấp chỉ nhận Vàng để nâng tường cấp 8+ bằng Dầu tím, hoạt động ổn định trên mọi tỉ lệ 1:1..2.6:1, 720p & CloudPhone 472p)."
     ]
   },
   "policy_issued_day": 20802,
-  "policy_sig": "b8fbbc3a94383c07ad5a42db9a3527c9130e457b5ac6f35872aa56f1624be98fe6ad8a8b828c1baea0728e6eec9eea2a36067f8891ad0f5f77b49e01d20ffd45"
+  "policy_sig": "10655b538da31df0257fe14f681763dcabc973a717f7294aab63dc40b7830d76c9959f6797327ab4b96e98c1205585c4765dd2e52c8bf830142a606430a751ea"
 }
