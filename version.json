@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T05:50:27Z",
-  "tag": "v2026.12.15-124941",
+  "updated_at": "2026-12-15T10:39:13Z",
+  "tag": "v2026.12.15-173812",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -9,30 +9,30 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.94",
+    "version": "0.1.95",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-124941/NHClash-Windows.zip",
-    "sha256": "44461f38bc1fa33c60fe95dab234c8066f819bcbd5b46ceeb416d79ed735549a",
-    "size": 81043644,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-173812/NHClash-Windows.zip",
+    "sha256": "118c7d106f5fa6fb266d932917ac9e8e00684dac597e67a411f0b58438d880be",
+    "size": 80785576,
     "notes": [
-      "Sửa lỗi đọc giá & báo không khớp khi nâng tường (giá 8 chữ số, Vé Vàng, CloudPhone/VMOS & đa tỉ lệ)",
-      "Sửa lỗi nhận diện đủ tiền khi nâng Anh hùng trên Android và chuẩn hóa đọc giá hộp xác nhận Anh hùng (kể cả Đại Quản giáo)",
-      "Cải thiện đọc giá nâng công trình Dầu đen, Trạm chế tạo, Lab/Linh thú máy tai thỏ, Làng đêm (Vé Vàng/giá đỏ) & Rush Hall"
+      "Logo NHClash mới sắc nét hơn trên Windows, Android và trang tải",
+      "Sửa lỗi bật riêng Nâng tường không mở bảng thợ xây và cân chỉnh lại ngưỡng kho ~90%",
+      "Tối ưu nâng cấp 1 lượt (lướt 1 lần thấy nâng luôn, không bấm lặp) cho Công trình, Anh hùng, Phòng thí nghiệm và Linh thú"
     ]
   },
   "android": {
-    "version": "1.0.103",
-    "version_code": 104,
+    "version": "1.0.104",
+    "version_code": 105,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-124941/NHClash.apk",
-    "sha256": "3440a3d02b4017eb7fea144e38e813e15c6efe363f4bf44e387f7d65e5f9fe83",
-    "size": 28766409,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-173812/NHClash.apk",
+    "sha256": "83efc547b7b348a24874e0998b34f14af78eaa3e364c17eb006a852a18b7325d",
+    "size": 28591449,
     "notes": [
-      "Sửa lỗi đọc giá & báo không khớp khi nâng tường (giá 8 chữ số, Vé Vàng, CloudPhone/VMOS & đa tỉ lệ)",
-      "Sửa lỗi nhận diện đủ tiền khi nâng Anh hùng trên Android và chuẩn hóa đọc giá hộp xác nhận Anh hùng (kể cả Đại Quản giáo)",
-      "Cải thiện đọc giá nâng công trình Dầu đen, Trạm chế tạo, Lab/Linh thú máy tai thỏ, Làng đêm (Vé Vàng/giá đỏ) & Rush Hall"
+      "Logo NHClash mới sắc nét hơn trên Windows, Android và trang tải",
+      "Sửa lỗi bật riêng Nâng tường không mở bảng thợ xây và cân chỉnh lại ngưỡng kho ~90%",
+      "Tối ưu nâng cấp 1 lượt (lướt 1 lần thấy nâng luôn, không bấm lặp) cho Công trình, Anh hùng, Phòng thí nghiệm và Linh thú"
     ]
   },
   "policy_issued_day": 20802,
-  "policy_sig": "60f17bd2965d426c5414314a794a92e0c34b52d7ea40bbad67c7830408469240e1c7d86c5805c8a87d198fee2839416ad9fd05aacf0dcf948ad869e9992dd7a2"
+  "policy_sig": "b8fbbc3a94383c07ad5a42db9a3527c9130e457b5ac6f35872aa56f1624be98fe6ad8a8b828c1baea0728e6eec9eea2a36067f8891ad0f5f77b49e01d20ffd45"
 }
