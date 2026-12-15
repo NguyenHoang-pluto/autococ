@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T12:28:27Z",
-  "tag": "v2026.12.15-192732",
+  "updated_at": "2026-12-15T16:40:43Z",
+  "tag": "v2026.12.15-233947",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -9,30 +9,28 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.96",
+    "version": "0.1.97",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-192732/NHClash-Windows.zip",
-    "sha256": "c73c1abf05c64a25fc03555395ca62ce82753c24d08cfbe8fb7d0f6837428c6c",
-    "size": 81462685,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-233947/NHClash-Windows.zip",
+    "sha256": "19b500271549c4b6124c31111a8a390ed3cb1a773fe6c58a2e2e930842257a8d",
+    "size": 81533378,
     "notes": [
-      "Làng đêm: thêm chọn công trình nâng cấp tự chọn (gốc BH10 · 33 công trình, tướng & bẫy) và chọn quân nghiên cứu Phòng thí nghiệm Sao (12 quân) kèm thứ tự ưu tiên #1..#N trên cả Windows & Android (đồng bộ mã chia sẻ NHC1-BB).",
-      "Làng đêm: tối ưu nâng cấp siêu tốc 1 lượt duy nhất — bật sẵn sắp xếp Chi phí tối đa / Chi phí tối thiểu trong game, thấy là bấm nâng ngay không cuộn đi cuộn lại.",
-      "Làng đêm: sửa nâng tường (tốc độ nhanh gấp 3 lần, tự bỏ qua tường cấp thấp chỉ nhận Vàng để nâng tường cấp 8+ bằng Dầu tím, hoạt động ổn định trên mọi tỉ lệ 1:1..2.6:1, 720p & CloudPhone 472p)."
+      "Thêm chức năng Xin quân Hội ngay trong mục Đóng góp quân (PC & Android): Xin quân nhanh hoặc Tự chọn loại quân/phép/cỗ máy/Siêu quân, đếm số lần xin quân và đếm ngược thời gian hồi trực tiếp từ game, công tắc Xóa quân Hội trước khi xin mặc định tắt, chặn tuyệt đối bấm Ngọc và Huy chương Đột kích, đồng bộ mã chia sẻ DONATE.",
+      "Sửa triệt để lỗi nâng tường Làng chính bằng Vàng (Dầu nâng được nhưng Vàng lỗi/bỏ qua) trên cả PC và Android cho mọi tỉ lệ màn hình (1:1..2.6:1, 720p, CloudPhone, VMOS, màn sáng/tối, nền công trình vàng và thanh điều hướng)."
     ]
   },
   "android": {
-    "version": "1.0.105",
-    "version_code": 106,
+    "version": "1.0.106",
+    "version_code": 107,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-192732/NHClash.apk",
-    "sha256": "d8901f5abf528997220d2e16ae9262d8fde95e88affd22af67bb4da8e49535e0",
-    "size": 29230925,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-233947/NHClash.apk",
+    "sha256": "cf0fd8e50cda7c1fdb23b5b1c33a2f54c8a75063ffa489d4b6eaa33380cd054e",
+    "size": 29251806,
     "notes": [
-      "Làng đêm: thêm chọn công trình nâng cấp tự chọn (gốc BH10 · 33 công trình, tướng & bẫy) và chọn quân nghiên cứu Phòng thí nghiệm Sao (12 quân) kèm thứ tự ưu tiên #1..#N trên cả Windows & Android (đồng bộ mã chia sẻ NHC1-BB).",
-      "Làng đêm: tối ưu nâng cấp siêu tốc 1 lượt duy nhất — bật sẵn sắp xếp Chi phí tối đa / Chi phí tối thiểu trong game, thấy là bấm nâng ngay không cuộn đi cuộn lại.",
-      "Làng đêm: sửa nâng tường (tốc độ nhanh gấp 3 lần, tự bỏ qua tường cấp thấp chỉ nhận Vàng để nâng tường cấp 8+ bằng Dầu tím, hoạt động ổn định trên mọi tỉ lệ 1:1..2.6:1, 720p & CloudPhone 472p)."
+      "Thêm chức năng Xin quân Hội ngay trong mục Đóng góp quân (PC & Android): Xin quân nhanh hoặc Tự chọn loại quân/phép/cỗ máy/Siêu quân, đếm số lần xin quân và đếm ngược thời gian hồi trực tiếp từ game, công tắc Xóa quân Hội trước khi xin mặc định tắt, chặn tuyệt đối bấm Ngọc và Huy chương Đột kích, đồng bộ mã chia sẻ DONATE.",
+      "Sửa triệt để lỗi nâng tường Làng chính bằng Vàng (Dầu nâng được nhưng Vàng lỗi/bỏ qua) trên cả PC và Android cho mọi tỉ lệ màn hình (1:1..2.6:1, 720p, CloudPhone, VMOS, màn sáng/tối, nền công trình vàng và thanh điều hướng)."
     ]
   },
   "policy_issued_day": 20802,
-  "policy_sig": "10655b538da31df0257fe14f681763dcabc973a717f7294aab63dc40b7830d76c9959f6797327ab4b96e98c1205585c4765dd2e52c8bf830142a606430a751ea"
+  "policy_sig": "23018815fcf5e36bd5f0dfcee57441a0fe8cd2071d14610a7cb1cc07d08832823d496238cf12da1da37d540becb9d461105e5bb443f9a71445c1070e8f602980"
 }
