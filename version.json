@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T14:05:04Z",
-  "tag": "v2026.12.16-210251",
+  "updated_at": "2026-12-16T18:28:04Z",
+  "tag": "v2026.12.17-012619",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -10,30 +10,28 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.100",
+    "version": "0.1.101",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-210251/NHClash-Windows-update.zip",
-    "sha256": "b872b603be4b644313eba38cbe4963b132d8c36e5fbf7ff6520037bf5a60d384",
-    "size": 81628705,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-012619/NHClash-Windows-update.zip",
+    "sha256": "f429405dac269bcfd9978b93ada83b17f3fabe110bf0dcfb27f004b3e1a15122",
+    "size": 81642535,
     "notes": [
-      "Giao diện nhập key kính mờ cực quang đa sắc gọn đẹp hơn trên Android & Windows",
-      "Sửa lỗi nâng Linh thú (Pet) bị bỏ qua khi chạy nối tiếp sau Phòng thí nghiệm (Lab)",
-      "Cải thiện độ ổn định đóng bảng & đọc tài nguyên Dầu đen trên mọi tỉ lệ"
+      "Luồng chạy (PC & Android): sửa lỗi đặt Đánh Làng chính ở bước đầu không chuyển tiếp sang các bước phía sau (đặc biệt chế độ Đánh tới đầy kho ~90% có nâng công trình/tường)",
+      "Luồng chạy: giữ nguyên vị trí bước đang chạy khi game tải lại hoặc tạm dừng tiếp tục, không để Đa tài khoản cắt ngang giữa vòng"
     ]
   },
   "android": {
-    "version": "1.0.109",
-    "version_code": 110,
+    "version": "1.0.110",
+    "version_code": 111,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-210251/NHClash-update.apk",
-    "sha256": "6a6851ab6af57d8db458bbef1c1d82cd7ff3d05ffef5f0112ed0b39ea9101ad4",
-    "size": 29276105,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-012619/NHClash-update.apk",
+    "sha256": "9aede6ba0cce461d94d71c6761d9b7faba1a366269ccc44b2ebd76a81a4916d3",
+    "size": 29276474,
     "notes": [
-      "Giao diện nhập key kính mờ cực quang đa sắc gọn đẹp hơn trên Android & Windows",
-      "Sửa lỗi nâng Linh thú (Pet) bị bỏ qua khi chạy nối tiếp sau Phòng thí nghiệm (Lab)",
-      "Cải thiện độ ổn định đóng bảng & đọc tài nguyên Dầu đen trên mọi tỉ lệ"
+      "Luồng chạy (PC & Android): sửa lỗi đặt Đánh Làng chính ở bước đầu không chuyển tiếp sang các bước phía sau (đặc biệt chế độ Đánh tới đầy kho ~90% có nâng công trình/tường)",
+      "Luồng chạy: giữ nguyên vị trí bước đang chạy khi game tải lại hoặc tạm dừng tiếp tục, không để Đa tài khoản cắt ngang giữa vòng"
     ]
   },
-  "policy_issued_day": 20803,
-  "policy_sig": "a57737f5e1f2f6977486ca56cde13645cedd07e55073d9dc7fb403dc556217c2c363259409b889fc1489b859bb71f2d59beb3b607150801ac18d7c6093adab86"
+  "policy_issued_day": 20804,
+  "policy_sig": "f4ccda7fab46549f37f97c85c79d38c79825dff9e6e5baa4647aee818b411ea0befba836c8417494a6921eba6f9c42c9f1bdbd657ccc3b9afcd54168a23e8024"
 }
