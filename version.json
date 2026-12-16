@@ -5,6 +5,7 @@
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
+    337279775,
     1963595472,
     2482318750
   ],
@@ -32,5 +33,5 @@
     ]
   },
   "policy_issued_day": 20803,
-  "policy_sig": "5b59e79875bbb87e97d06d3ce3cd7e35fcd91c67b4a9eab66ebcb33b1d53ca59cb3683d4b9c8d4e3ef1e905006a47301542806d3f981360d460b3af7511a1e83"
+  "policy_sig": "5bba7343399a99044bdf9d4de8175bf1d1fa4e62b22776877c1f6f320afacac84ee4873c468058ca0a0ad37c81e77ec74e544e17b7fe87aa835c8271145bacc6"
 }
