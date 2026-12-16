@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T04:21:25Z",
-  "tag": "v2026.12.16-112029",
+  "updated_at": "2026-12-16T10:56:18Z",
+  "tag": "v2026.12.16-175523",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -10,28 +10,28 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.98",
+    "version": "0.1.99",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-112029/NHClash-Windows.zip",
-    "sha256": "fb22ec99232412dbaf593c2662b1a5ef316e75fc49309fe267c1ac6c9e85074a",
-    "size": 81597949,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash-Windows.zip",
+    "sha256": "1470b15686bfbed58482f2cc5ed303d46c8ab97086a7a8cf90124aca39ec5852",
+    "size": 81610114,
     "notes": [
-      "Thêm chức năng Luồng chạy tùy chỉnh (PC & Android): tự thiết kế lộ trình bot đi qua Làng chính, Nâng cấp, Đóng góp & Xin quân, Làng đêm, Kinh đô Hội, Trò chơi Hội và Đánh 3 Sao; chọn số lần / điều kiện dừng ở từng điểm, kéo thả sắp xếp trực tiếp, có sẵn 4 bộ mẫu 1 chạm, chia sẻ mã cài đặt FLOW giữa PC ↔ Android và hỗ trợ lặp vòng hoặc tự đổi tài khoản.",
-      "Làm rõ giao diện thẻ Luồng chạy (PC & Android) với ô số − / + sắc nét và nút chữ tiếng Việt trực quan (Bật/Tắt, ↑ Lên, ↓ Xuống, Nhân bản, Xóa); đồng thời sắp xếp gọn trang chính Android thành hàng đôi (Luồng chạy cạnh Điều khiển Telegram, Hiệu ứng VFX cạnh Nhật ký)."
+      "Nghiên cứu Quân & Linh thú (PC & Android): kiểm tra chặt lượt rảnh 1/1 dưới biểu tượng bình xanh (Phòng thí nghiệm) và đồng xu vàng (Nhà Thú cưng) trước khi bấm; chặn ngay khi đang bận (0/1, 1/2 Yêu tinh) hoặc chưa đọc chắc số trên mọi tỉ lệ, CloudPhone/VMOS & thanh điều hướng, kèm chốt đóng nhanh hộp thoại báo bận tiêu Ngọc.",
+      "Nâng công trình / Tướng / Tường (PC & Android): sửa triệt để lỗi kéo công trình chạy ra giữa bản đồ — tự động bỏ chọn hoàn toàn công trình ngay sau khi nâng và trước mọi thao tác véo thu nhỏ / kéo camera trên mọi tỉ lệ và bố cục nhà."
     ]
   },
   "android": {
-    "version": "1.0.107",
-    "version_code": 108,
+    "version": "1.0.108",
+    "version_code": 109,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-112029/NHClash.apk",
-    "sha256": "e4d29ea0fad864b0d53ac03587f30ffeb96d97c81df993f12e2dd96f0cf1c758",
-    "size": 29267908,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash.apk",
+    "sha256": "ba3c1ee013db3578ef7d041fcfec6487860229b538fa41ebe074b18bd86b6064",
+    "size": 29270558,
     "notes": [
-      "Thêm chức năng Luồng chạy tùy chỉnh (PC & Android): tự thiết kế lộ trình bot đi qua Làng chính, Nâng cấp, Đóng góp & Xin quân, Làng đêm, Kinh đô Hội, Trò chơi Hội và Đánh 3 Sao; chọn số lần / điều kiện dừng ở từng điểm, kéo thả sắp xếp trực tiếp, có sẵn 4 bộ mẫu 1 chạm, chia sẻ mã cài đặt FLOW giữa PC ↔ Android và hỗ trợ lặp vòng hoặc tự đổi tài khoản.",
-      "Làm rõ giao diện thẻ Luồng chạy (PC & Android) với ô số − / + sắc nét và nút chữ tiếng Việt trực quan (Bật/Tắt, ↑ Lên, ↓ Xuống, Nhân bản, Xóa); đồng thời sắp xếp gọn trang chính Android thành hàng đôi (Luồng chạy cạnh Điều khiển Telegram, Hiệu ứng VFX cạnh Nhật ký)."
+      "Nghiên cứu Quân & Linh thú (PC & Android): kiểm tra chặt lượt rảnh 1/1 dưới biểu tượng bình xanh (Phòng thí nghiệm) và đồng xu vàng (Nhà Thú cưng) trước khi bấm; chặn ngay khi đang bận (0/1, 1/2 Yêu tinh) hoặc chưa đọc chắc số trên mọi tỉ lệ, CloudPhone/VMOS & thanh điều hướng, kèm chốt đóng nhanh hộp thoại báo bận tiêu Ngọc.",
+      "Nâng công trình / Tướng / Tường (PC & Android): sửa triệt để lỗi kéo công trình chạy ra giữa bản đồ — tự động bỏ chọn hoàn toàn công trình ngay sau khi nâng và trước mọi thao tác véo thu nhỏ / kéo camera trên mọi tỉ lệ và bố cục nhà."
     ]
   },
   "policy_issued_day": 20803,
-  "policy_sig": "5bba7343399a99044bdf9d4de8175bf1d1fa4e62b22776877c1f6f320afacac84ee4873c468058ca0a0ad37c81e77ec74e544e17b7fe87aa835c8271145bacc6"
+  "policy_sig": "fe9cb802bf53e9783a7f39e09118f70687b5db3ef77c07634e89afeab0e8694b8300e6676332014c6efd877b6fd62eeadf3892bb1bdff457184e50133d5abfed"
 }
