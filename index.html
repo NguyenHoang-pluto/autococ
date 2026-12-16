@@ -883,12 +883,15 @@ const FILES = { win: "NHClash-Windows.zip", apk: "NHClash.apk" };
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then((list) => {
       const rels = list.filter((r) => !r.draft && !r.prerelease);
+      const isUpdateAsset = (name) => /-update\.(zip|apk)$/i.test(String(name || ""));
       let downloads = 0;
-      rels.forEach((r) => (r.assets || []).forEach((a) => { downloads += a.download_count || 0; }));
+      rels.forEach((r) => (r.assets || []).forEach((a) => {
+        if (!isUpdateAsset(a.name)) downloads += a.download_count || 0;
+      }));
       document.getElementById("kpi-downloads").textContent = fmtInt(downloads);
       if (downloads > 0) {
         const s = document.createElement("span");
-        s.innerHTML = "<b></b> lượt tải thực tế";
+        s.innerHTML = "<b></b> lượt tải từ web";
         s.querySelector("b").textContent = fmtInt(downloads);
         document.getElementById("hero-meta").appendChild(s);
       }
