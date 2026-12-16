@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T11:15:10Z",
-  "tag": "v2026.12.16-175523",
+  "updated_at": "2026-12-16T14:05:04Z",
+  "tag": "v2026.12.16-210251",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -10,28 +10,30 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.99",
+    "version": "0.1.100",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash-Windows-update.zip",
-    "sha256": "1470b15686bfbed58482f2cc5ed303d46c8ab97086a7a8cf90124aca39ec5852",
-    "size": 81610114,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-210251/NHClash-Windows-update.zip",
+    "sha256": "b872b603be4b644313eba38cbe4963b132d8c36e5fbf7ff6520037bf5a60d384",
+    "size": 81628705,
     "notes": [
-      "Nghiên cứu Quân & Linh thú (PC & Android): kiểm tra chặt lượt rảnh 1/1 dưới biểu tượng bình xanh (Phòng thí nghiệm) và đồng xu vàng (Nhà Thú cưng) trước khi bấm; chặn ngay khi đang bận (0/1, 1/2 Yêu tinh) hoặc chưa đọc chắc số trên mọi tỉ lệ, CloudPhone/VMOS & thanh điều hướng, kèm chốt đóng nhanh hộp thoại báo bận tiêu Ngọc.",
-      "Nâng công trình / Tướng / Tường (PC & Android): sửa triệt để lỗi kéo công trình chạy ra giữa bản đồ — tự động bỏ chọn hoàn toàn công trình ngay sau khi nâng và trước mọi thao tác véo thu nhỏ / kéo camera trên mọi tỉ lệ và bố cục nhà."
+      "Giao diện nhập key kính mờ cực quang đa sắc gọn đẹp hơn trên Android & Windows",
+      "Sửa lỗi nâng Linh thú (Pet) bị bỏ qua khi chạy nối tiếp sau Phòng thí nghiệm (Lab)",
+      "Cải thiện độ ổn định đóng bảng & đọc tài nguyên Dầu đen trên mọi tỉ lệ"
     ]
   },
   "android": {
-    "version": "1.0.108",
-    "version_code": 109,
+    "version": "1.0.109",
+    "version_code": 110,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash-update.apk",
-    "sha256": "ba3c1ee013db3578ef7d041fcfec6487860229b538fa41ebe074b18bd86b6064",
-    "size": 29270558,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-210251/NHClash-update.apk",
+    "sha256": "6a6851ab6af57d8db458bbef1c1d82cd7ff3d05ffef5f0112ed0b39ea9101ad4",
+    "size": 29276105,
     "notes": [
-      "Nghiên cứu Quân & Linh thú (PC & Android): kiểm tra chặt lượt rảnh 1/1 dưới biểu tượng bình xanh (Phòng thí nghiệm) và đồng xu vàng (Nhà Thú cưng) trước khi bấm; chặn ngay khi đang bận (0/1, 1/2 Yêu tinh) hoặc chưa đọc chắc số trên mọi tỉ lệ, CloudPhone/VMOS & thanh điều hướng, kèm chốt đóng nhanh hộp thoại báo bận tiêu Ngọc.",
-      "Nâng công trình / Tướng / Tường (PC & Android): sửa triệt để lỗi kéo công trình chạy ra giữa bản đồ — tự động bỏ chọn hoàn toàn công trình ngay sau khi nâng và trước mọi thao tác véo thu nhỏ / kéo camera trên mọi tỉ lệ và bố cục nhà."
+      "Giao diện nhập key kính mờ cực quang đa sắc gọn đẹp hơn trên Android & Windows",
+      "Sửa lỗi nâng Linh thú (Pet) bị bỏ qua khi chạy nối tiếp sau Phòng thí nghiệm (Lab)",
+      "Cải thiện độ ổn định đóng bảng & đọc tài nguyên Dầu đen trên mọi tỉ lệ"
     ]
   },
   "policy_issued_day": 20803,
-  "policy_sig": "b06526cd5cae43c115ac75e2f17d93c35f54e03e1f0e52526ba2d8eab2a39c09a569ab3b5dee85991f9bef683cbe4b19cce7803650e59092a481aefd3224df21"
+  "policy_sig": "a57737f5e1f2f6977486ca56cde13645cedd07e55073d9dc7fb403dc556217c2c363259409b889fc1489b859bb71f2d59beb3b607150801ac18d7c6093adab86"
 }
