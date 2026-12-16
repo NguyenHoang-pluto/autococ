@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T16:40:43Z",
-  "tag": "v2026.12.15-233947",
+  "updated_at": "2026-12-16T04:21:25Z",
+  "tag": "v2026.12.16-112029",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -9,28 +9,28 @@
     2482318750
   ],
   "windows": {
-    "version": "0.1.97",
+    "version": "0.1.98",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-233947/NHClash-Windows.zip",
-    "sha256": "19b500271549c4b6124c31111a8a390ed3cb1a773fe6c58a2e2e930842257a8d",
-    "size": 81533378,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-112029/NHClash-Windows.zip",
+    "sha256": "fb22ec99232412dbaf593c2662b1a5ef316e75fc49309fe267c1ac6c9e85074a",
+    "size": 81597949,
     "notes": [
-      "Thêm chức năng Xin quân Hội ngay trong mục Đóng góp quân (PC & Android): Xin quân nhanh hoặc Tự chọn loại quân/phép/cỗ máy/Siêu quân, đếm số lần xin quân và đếm ngược thời gian hồi trực tiếp từ game, công tắc Xóa quân Hội trước khi xin mặc định tắt, chặn tuyệt đối bấm Ngọc và Huy chương Đột kích, đồng bộ mã chia sẻ DONATE.",
-      "Sửa triệt để lỗi nâng tường Làng chính bằng Vàng (Dầu nâng được nhưng Vàng lỗi/bỏ qua) trên cả PC và Android cho mọi tỉ lệ màn hình (1:1..2.6:1, 720p, CloudPhone, VMOS, màn sáng/tối, nền công trình vàng và thanh điều hướng)."
+      "Thêm chức năng Luồng chạy tùy chỉnh (PC & Android): tự thiết kế lộ trình bot đi qua Làng chính, Nâng cấp, Đóng góp & Xin quân, Làng đêm, Kinh đô Hội, Trò chơi Hội và Đánh 3 Sao; chọn số lần / điều kiện dừng ở từng điểm, kéo thả sắp xếp trực tiếp, có sẵn 4 bộ mẫu 1 chạm, chia sẻ mã cài đặt FLOW giữa PC ↔ Android và hỗ trợ lặp vòng hoặc tự đổi tài khoản.",
+      "Làm rõ giao diện thẻ Luồng chạy (PC & Android) với ô số − / + sắc nét và nút chữ tiếng Việt trực quan (Bật/Tắt, ↑ Lên, ↓ Xuống, Nhân bản, Xóa); đồng thời sắp xếp gọn trang chính Android thành hàng đôi (Luồng chạy cạnh Điều khiển Telegram, Hiệu ứng VFX cạnh Nhật ký)."
     ]
   },
   "android": {
-    "version": "1.0.106",
-    "version_code": 107,
+    "version": "1.0.107",
+    "version_code": 108,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.15-233947/NHClash.apk",
-    "sha256": "cf0fd8e50cda7c1fdb23b5b1c33a2f54c8a75063ffa489d4b6eaa33380cd054e",
-    "size": 29251806,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-112029/NHClash.apk",
+    "sha256": "e4d29ea0fad864b0d53ac03587f30ffeb96d97c81df993f12e2dd96f0cf1c758",
+    "size": 29267908,
     "notes": [
-      "Thêm chức năng Xin quân Hội ngay trong mục Đóng góp quân (PC & Android): Xin quân nhanh hoặc Tự chọn loại quân/phép/cỗ máy/Siêu quân, đếm số lần xin quân và đếm ngược thời gian hồi trực tiếp từ game, công tắc Xóa quân Hội trước khi xin mặc định tắt, chặn tuyệt đối bấm Ngọc và Huy chương Đột kích, đồng bộ mã chia sẻ DONATE.",
-      "Sửa triệt để lỗi nâng tường Làng chính bằng Vàng (Dầu nâng được nhưng Vàng lỗi/bỏ qua) trên cả PC và Android cho mọi tỉ lệ màn hình (1:1..2.6:1, 720p, CloudPhone, VMOS, màn sáng/tối, nền công trình vàng và thanh điều hướng)."
+      "Thêm chức năng Luồng chạy tùy chỉnh (PC & Android): tự thiết kế lộ trình bot đi qua Làng chính, Nâng cấp, Đóng góp & Xin quân, Làng đêm, Kinh đô Hội, Trò chơi Hội và Đánh 3 Sao; chọn số lần / điều kiện dừng ở từng điểm, kéo thả sắp xếp trực tiếp, có sẵn 4 bộ mẫu 1 chạm, chia sẻ mã cài đặt FLOW giữa PC ↔ Android và hỗ trợ lặp vòng hoặc tự đổi tài khoản.",
+      "Làm rõ giao diện thẻ Luồng chạy (PC & Android) với ô số − / + sắc nét và nút chữ tiếng Việt trực quan (Bật/Tắt, ↑ Lên, ↓ Xuống, Nhân bản, Xóa); đồng thời sắp xếp gọn trang chính Android thành hàng đôi (Luồng chạy cạnh Điều khiển Telegram, Hiệu ứng VFX cạnh Nhật ký)."
     ]
   },
-  "policy_issued_day": 20802,
-  "policy_sig": "23018815fcf5e36bd5f0dfcee57441a0fe8cd2071d14610a7cb1cc07d08832823d496238cf12da1da37d540becb9d461105e5bb443f9a71445c1070e8f602980"
+  "policy_issued_day": 20803,
+  "policy_sig": "5b59e79875bbb87e97d06d3ce3cd7e35fcd91c67b4a9eab66ebcb33b1d53ca59cb3683d4b9c8d4e3ef1e905006a47301542806d3f981360d460b3af7511a1e83"
 }
