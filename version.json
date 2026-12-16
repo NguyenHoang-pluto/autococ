@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T10:56:18Z",
+  "updated_at": "2026-12-16T11:15:10Z",
   "tag": "v2026.12.16-175523",
   "blocked": false,
   "block_message": "",
@@ -12,7 +12,7 @@
   "windows": {
     "version": "0.1.99",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash-Windows.zip",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash-Windows-update.zip",
     "sha256": "1470b15686bfbed58482f2cc5ed303d46c8ab97086a7a8cf90124aca39ec5852",
     "size": 81610114,
     "notes": [
@@ -24,7 +24,7 @@
     "version": "1.0.108",
     "version_code": 109,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash.apk",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.16-175523/NHClash-update.apk",
     "sha256": "ba3c1ee013db3578ef7d041fcfec6487860229b538fa41ebe074b18bd86b6064",
     "size": 29270558,
     "notes": [
@@ -33,5 +33,5 @@
     ]
   },
   "policy_issued_day": 20803,
-  "policy_sig": "fe9cb802bf53e9783a7f39e09118f70687b5db3ef77c07634e89afeab0e8694b8300e6676332014c6efd877b6fd62eeadf3892bb1bdff457184e50133d5abfed"
+  "policy_sig": "b06526cd5cae43c115ac75e2f17d93c35f54e03e1f0e52526ba2d8eab2a39c09a569ab3b5dee85991f9bef683cbe4b19cce7803650e59092a481aefd3224df21"
 }
