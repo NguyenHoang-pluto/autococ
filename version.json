@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T11:34:40Z",
-  "tag": "v2026.12.17-183244",
+  "updated_at": "2026-12-17T15:27:21Z",
+  "tag": "v2026.12.17-222518",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -12,30 +12,28 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.102",
+    "version": "0.1.103",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-183244/NHClash-Windows-update.zip",
-    "sha256": "5367f5cfa2fc5cc88c6e468edbc3567a597d806bc6e04472d4f9f46263cee556",
-    "size": 81663983,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-222518/NHClash-Windows-update.zip",
+    "sha256": "964633214885bc6246f9ad8a8247e94a64011a019228db88cb97d8818ed505f0",
+    "size": 81675834,
     "notes": [
-      "Nâng tường (PC & Android): sửa lỗi đọc giá hộp xác nhận trên tablet có thanh taskbar/trạng thái và CloudPhone 480P/VMOS ở mọi tỉ lệ, nhận chuẩn cả giá giảm Vé Vàng",
-      "Nâng cấp Công trình, Tướng, Phòng thí nghiệm & Linh thú: tối ưu tốc độ nhận diện, sửa kẹt lâu ở hộp xác nhận và tự chạm lại an toàn khi rớt chạm",
-      "Đa tài khoản & Khôi phục: tăng tốc độ quét và chuyển tài khoản nhanh hơn (vẫn đảm bảo không bỏ sót/nhảy acc), sửa kẹt vòng lặp khôi phục khi mất kết nối"
+      "Nâng tường (PC & Android): sửa lỗi đọc giá hộp xác nhận trên tablet 16:10 (2560x1600 / 1440x900) có thanh điều hướng, hỗ trợ đầy đủ giá giảm 20% Vé Vàng 1 dòng và chế độ lọc ánh sáng xanh",
+      "Cải thiện nhận diện hộp thoại nâng cấp trên mọi tỉ lệ màn hình (1:1 đến 21:9), tránh nhiễu từ nút nổi HUD và tối ưu độ ổn định"
     ]
   },
   "android": {
-    "version": "1.0.111",
-    "version_code": 112,
+    "version": "1.0.112",
+    "version_code": 113,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-183244/NHClash-update.apk",
-    "sha256": "918fe27ed287295042f52a2349962fca99f8908454918b8e65dfadb55b252053",
-    "size": 29282070,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-222518/NHClash-update.apk",
+    "sha256": "61691e650e4cbaafe3e46bdae9d8ed8d57dcb4788e2ff1ed00664ed43fa39be6",
+    "size": 29286340,
     "notes": [
-      "Nâng tường (PC & Android): sửa lỗi đọc giá hộp xác nhận trên tablet có thanh taskbar/trạng thái và CloudPhone 480P/VMOS ở mọi tỉ lệ, nhận chuẩn cả giá giảm Vé Vàng",
-      "Nâng cấp Công trình, Tướng, Phòng thí nghiệm & Linh thú: tối ưu tốc độ nhận diện, sửa kẹt lâu ở hộp xác nhận và tự chạm lại an toàn khi rớt chạm",
-      "Đa tài khoản & Khôi phục: tăng tốc độ quét và chuyển tài khoản nhanh hơn (vẫn đảm bảo không bỏ sót/nhảy acc), sửa kẹt vòng lặp khôi phục khi mất kết nối"
+      "Nâng tường (PC & Android): sửa lỗi đọc giá hộp xác nhận trên tablet 16:10 (2560x1600 / 1440x900) có thanh điều hướng, hỗ trợ đầy đủ giá giảm 20% Vé Vàng 1 dòng và chế độ lọc ánh sáng xanh",
+      "Cải thiện nhận diện hộp thoại nâng cấp trên mọi tỉ lệ màn hình (1:1 đến 21:9), tránh nhiễu từ nút nổi HUD và tối ưu độ ổn định"
     ]
   },
   "policy_issued_day": 20804,
-  "policy_sig": "54697c2c39b84fa331d0983aacecb9c66fdc807d44bf7b24b4a2a46bdd2fadeceaa16f19dada8a52fd7622ad5c90b1e0c90565b5a675822f0925197020dd8f6d"
+  "policy_sig": "8fc111a0cc477e51662ba2e9919115f23227858a703fa0a58fea396c49ea4ada7238a4da9c05811dec63fedcf8af43198d3bb205053ace138d9856df82ec0738"
 }
