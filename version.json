@@ -7,7 +7,8 @@
   "revoked_ids": [
     337279775,
     1963595472,
-    2482318750
+    2482318750,
+    3455905196
   ],
   "windows": {
     "version": "0.1.101",
@@ -33,5 +34,5 @@
     ]
   },
   "policy_issued_day": 20804,
-  "policy_sig": "f4ccda7fab46549f37f97c85c79d38c79825dff9e6e5baa4647aee818b411ea0befba836c8417494a6921eba6f9c42c9f1bdbd657ccc3b9afcd54168a23e8024"
+  "policy_sig": "fef0350f79c6b6ba486546884452a3d0b00dcdd3307b9a3f36b4f078f1afd432f45acfb2bd4c33a03abdcff798e76ef2a7840271c15de41a4d656ba011d3f434"
 }
