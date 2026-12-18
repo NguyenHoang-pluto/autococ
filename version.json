@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T06:02:46Z",
-  "tag": "v2026.12.18-130043",
+  "updated_at": "2026-12-18T11:43:04Z",
+  "tag": "v2026.12.18-184116",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -12,30 +12,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.104",
+    "version": "0.1.105",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-130043/NHClash-Windows-update.zip",
-    "sha256": "e1ff5dcb9b8ab6e7c8a4a4b17fddc4b9e992607ff0b969fb4d2b2f203c1a20b2",
-    "size": 81712503,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-184116/NHClash-Windows-update.zip",
+    "sha256": "5afbe6d60c592e6df6020562f7a478e5cfa00dd6779e913906ce264eb66b396d",
+    "size": 81740862,
     "notes": [
-      "Làng đêm: tách riêng Nâng tường Làng đêm, hỗ trợ nâng nhiều đoạn cùng lúc (+10/+1) và để dành thợ xây (mặc định 1) khi bật cùng Nâng công trình",
-      "Làng đêm: lướt 1 lượt thấy là nâng ngay và dừng sớm khi hết tài nguyên dư, không kéo thừa xuống cuối danh sách",
-      "Làng chính: sửa lỗi đọc giá vàng giảm giá Vé Vàng (Gold Pass) trên hộp xác nhận khi nâng viên tường cuối và công trình trên mọi tỉ lệ (tablet 16:10, CloudPhone, VMOS, 1:1 đến 2.6:1)"
+      "Tối ưu ổn định treo dài ngày & Đa giả lập: chống treo khi mất kết nối tạm, tự dọn RAM & kết nối lại giả lập, tối ưu nhận hộp thoại Tải lại trò chơi",
+      "Làng đêm: sửa bấm Tháp đồng hồ tăng tốc miễn phí, sửa nâng nhiều đoạn tường cấp thấp và bỏ qua nhanh dòng tường chưa đủ tài nguyên",
+      "Làng đêm & Đóng góp quân: thêm nghiên cứu Phòng thí nghiệm Sao chỉ định, sửa kẹt hộp Sắp xếp và sửa bấm nhầm viền khung Đóng góp quân"
     ]
   },
   "android": {
-    "version": "1.0.113",
-    "version_code": 114,
+    "version": "1.0.114",
+    "version_code": 115,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-130043/NHClash-update.apk",
-    "sha256": "3ca5d7bb681575088437434956c2b7b857ba83db143cf510aaec16f1074a59ed",
-    "size": 29301020,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-184116/NHClash-update.apk",
+    "sha256": "3ea7b48eca0fa55448313e81e258c5a346127fab6ec42b885c6ee0d7f8b79c18",
+    "size": 29312110,
     "notes": [
-      "Làng đêm: tách riêng Nâng tường Làng đêm, hỗ trợ nâng nhiều đoạn cùng lúc (+10/+1) và để dành thợ xây (mặc định 1) khi bật cùng Nâng công trình",
-      "Làng đêm: lướt 1 lượt thấy là nâng ngay và dừng sớm khi hết tài nguyên dư, không kéo thừa xuống cuối danh sách",
-      "Làng chính: sửa lỗi đọc giá vàng giảm giá Vé Vàng (Gold Pass) trên hộp xác nhận khi nâng viên tường cuối và công trình trên mọi tỉ lệ (tablet 16:10, CloudPhone, VMOS, 1:1 đến 2.6:1)"
+      "Tối ưu ổn định treo dài ngày & Đa giả lập: chống treo khi mất kết nối tạm, tự dọn RAM & kết nối lại giả lập, tối ưu nhận hộp thoại Tải lại trò chơi",
+      "Làng đêm: sửa bấm Tháp đồng hồ tăng tốc miễn phí, sửa nâng nhiều đoạn tường cấp thấp và bỏ qua nhanh dòng tường chưa đủ tài nguyên",
+      "Làng đêm & Đóng góp quân: thêm nghiên cứu Phòng thí nghiệm Sao chỉ định, sửa kẹt hộp Sắp xếp và sửa bấm nhầm viền khung Đóng góp quân"
     ]
   },
   "policy_issued_day": 20805,
-  "policy_sig": "c1e5250ad1c471daeff7287c342f8209d518a28ab3cccaac99adf45e0d75170b7ad2fbbe85d285031112e984cb9b924f9f20ede90b8b7446c7d68a35fda13857"
+  "policy_sig": "d73fb9f546f6b9bde6cc02c62292bdd8e4ea91aff70c98900e14cb1e1bb659623d0fe1ef18ca0598bfe456796ff0a1e257b544a7686b0ec6dbb7b835a5fdb3fa"
 }
