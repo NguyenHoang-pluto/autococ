@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T15:27:21Z",
-  "tag": "v2026.12.17-222518",
+  "updated_at": "2026-12-18T06:02:46Z",
+  "tag": "v2026.12.18-130043",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -12,28 +12,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.103",
+    "version": "0.1.104",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-222518/NHClash-Windows-update.zip",
-    "sha256": "964633214885bc6246f9ad8a8247e94a64011a019228db88cb97d8818ed505f0",
-    "size": 81675834,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-130043/NHClash-Windows-update.zip",
+    "sha256": "e1ff5dcb9b8ab6e7c8a4a4b17fddc4b9e992607ff0b969fb4d2b2f203c1a20b2",
+    "size": 81712503,
     "notes": [
-      "Nâng tường (PC & Android): sửa lỗi đọc giá hộp xác nhận trên tablet 16:10 (2560x1600 / 1440x900) có thanh điều hướng, hỗ trợ đầy đủ giá giảm 20% Vé Vàng 1 dòng và chế độ lọc ánh sáng xanh",
-      "Cải thiện nhận diện hộp thoại nâng cấp trên mọi tỉ lệ màn hình (1:1 đến 21:9), tránh nhiễu từ nút nổi HUD và tối ưu độ ổn định"
+      "Làng đêm: tách riêng Nâng tường Làng đêm, hỗ trợ nâng nhiều đoạn cùng lúc (+10/+1) và để dành thợ xây (mặc định 1) khi bật cùng Nâng công trình",
+      "Làng đêm: lướt 1 lượt thấy là nâng ngay và dừng sớm khi hết tài nguyên dư, không kéo thừa xuống cuối danh sách",
+      "Làng chính: sửa lỗi đọc giá vàng giảm giá Vé Vàng (Gold Pass) trên hộp xác nhận khi nâng viên tường cuối và công trình trên mọi tỉ lệ (tablet 16:10, CloudPhone, VMOS, 1:1 đến 2.6:1)"
     ]
   },
   "android": {
-    "version": "1.0.112",
-    "version_code": 113,
+    "version": "1.0.113",
+    "version_code": 114,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.17-222518/NHClash-update.apk",
-    "sha256": "61691e650e4cbaafe3e46bdae9d8ed8d57dcb4788e2ff1ed00664ed43fa39be6",
-    "size": 29286340,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-130043/NHClash-update.apk",
+    "sha256": "3ca5d7bb681575088437434956c2b7b857ba83db143cf510aaec16f1074a59ed",
+    "size": 29301020,
     "notes": [
-      "Nâng tường (PC & Android): sửa lỗi đọc giá hộp xác nhận trên tablet 16:10 (2560x1600 / 1440x900) có thanh điều hướng, hỗ trợ đầy đủ giá giảm 20% Vé Vàng 1 dòng và chế độ lọc ánh sáng xanh",
-      "Cải thiện nhận diện hộp thoại nâng cấp trên mọi tỉ lệ màn hình (1:1 đến 21:9), tránh nhiễu từ nút nổi HUD và tối ưu độ ổn định"
+      "Làng đêm: tách riêng Nâng tường Làng đêm, hỗ trợ nâng nhiều đoạn cùng lúc (+10/+1) và để dành thợ xây (mặc định 1) khi bật cùng Nâng công trình",
+      "Làng đêm: lướt 1 lượt thấy là nâng ngay và dừng sớm khi hết tài nguyên dư, không kéo thừa xuống cuối danh sách",
+      "Làng chính: sửa lỗi đọc giá vàng giảm giá Vé Vàng (Gold Pass) trên hộp xác nhận khi nâng viên tường cuối và công trình trên mọi tỉ lệ (tablet 16:10, CloudPhone, VMOS, 1:1 đến 2.6:1)"
     ]
   },
-  "policy_issued_day": 20804,
-  "policy_sig": "8fc111a0cc477e51662ba2e9919115f23227858a703fa0a58fea396c49ea4ada7238a4da9c05811dec63fedcf8af43198d3bb205053ace138d9856df82ec0738"
+  "policy_issued_day": 20805,
+  "policy_sig": "c1e5250ad1c471daeff7287c342f8209d518a28ab3cccaac99adf45e0d75170b7ad2fbbe85d285031112e984cb9b924f9f20ede90b8b7446c7d68a35fda13857"
 }
