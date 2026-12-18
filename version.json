@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T11:43:04Z",
-  "tag": "v2026.12.18-184116",
+  "updated_at": "2026-12-18T16:44:30Z",
+  "tag": "v2026.12.18-234236",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -12,30 +12,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.105",
+    "version": "0.1.106",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-184116/NHClash-Windows-update.zip",
-    "sha256": "5afbe6d60c592e6df6020562f7a478e5cfa00dd6779e913906ce264eb66b396d",
-    "size": 81740862,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-234236/NHClash-Windows-update.zip",
+    "sha256": "0d2ef82256100e7d4cbc1b0f9a9bc44b805b191f46a5c6d2cc3958f4c711a495",
+    "size": 81753366,
     "notes": [
-      "Tối ưu ổn định treo dài ngày & Đa giả lập: chống treo khi mất kết nối tạm, tự dọn RAM & kết nối lại giả lập, tối ưu nhận hộp thoại Tải lại trò chơi",
-      "Làng đêm: sửa bấm Tháp đồng hồ tăng tốc miễn phí, sửa nâng nhiều đoạn tường cấp thấp và bỏ qua nhanh dòng tường chưa đủ tài nguyên",
-      "Làng đêm & Đóng góp quân: thêm nghiên cứu Phòng thí nghiệm Sao chỉ định, sửa kẹt hộp Sắp xếp và sửa bấm nhầm viền khung Đóng góp quân"
+      "Kinh đô Hội: sửa mở Lò luyện kim, đi Khinh khí cầu, tự bắt đầu Đột kích cuối tuần (Thủ lĩnh/Phó thủ lĩnh), góp Vàng thanh 2 nút & thả bình phép không chồng lên nhau, tối ưu tốc độ các bước trên mọi tỉ lệ",
+      "Đóng góp quân Hội: sửa lỗi đóng góp phép Dầu đen & nén hình 480P/540P, tránh bấm nhầm viền khung / nút Đóng góp trên mọi tỉ lệ CloudPhone & VMOS",
+      "Android CloudPhone 720P: sửa triệt để lỗi kẹt khung quay dọc 506x900 khi mở Clash of Clans ở màn 1280x720, tự chuyển ngang mượt và giữ ổn định xoay màn hình"
     ]
   },
   "android": {
-    "version": "1.0.114",
-    "version_code": 115,
+    "version": "1.0.115",
+    "version_code": 116,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-184116/NHClash-update.apk",
-    "sha256": "3ea7b48eca0fa55448313e81e258c5a346127fab6ec42b885c6ee0d7f8b79c18",
-    "size": 29312110,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-234236/NHClash-update.apk",
+    "sha256": "026c7610000d7ba8ec4afb965348cff9062193cd27b816c027e5a033c0696abd",
+    "size": 29322391,
     "notes": [
-      "Tối ưu ổn định treo dài ngày & Đa giả lập: chống treo khi mất kết nối tạm, tự dọn RAM & kết nối lại giả lập, tối ưu nhận hộp thoại Tải lại trò chơi",
-      "Làng đêm: sửa bấm Tháp đồng hồ tăng tốc miễn phí, sửa nâng nhiều đoạn tường cấp thấp và bỏ qua nhanh dòng tường chưa đủ tài nguyên",
-      "Làng đêm & Đóng góp quân: thêm nghiên cứu Phòng thí nghiệm Sao chỉ định, sửa kẹt hộp Sắp xếp và sửa bấm nhầm viền khung Đóng góp quân"
+      "Kinh đô Hội: sửa mở Lò luyện kim, đi Khinh khí cầu, tự bắt đầu Đột kích cuối tuần (Thủ lĩnh/Phó thủ lĩnh), góp Vàng thanh 2 nút & thả bình phép không chồng lên nhau, tối ưu tốc độ các bước trên mọi tỉ lệ",
+      "Đóng góp quân Hội: sửa lỗi đóng góp phép Dầu đen & nén hình 480P/540P, tránh bấm nhầm viền khung / nút Đóng góp trên mọi tỉ lệ CloudPhone & VMOS",
+      "Android CloudPhone 720P: sửa triệt để lỗi kẹt khung quay dọc 506x900 khi mở Clash of Clans ở màn 1280x720, tự chuyển ngang mượt và giữ ổn định xoay màn hình"
     ]
   },
   "policy_issued_day": 20805,
-  "policy_sig": "d73fb9f546f6b9bde6cc02c62292bdd8e4ea91aff70c98900e14cb1e1bb659623d0fe1ef18ca0598bfe456796ff0a1e257b544a7686b0ec6dbb7b835a5fdb3fa"
+  "policy_sig": "313b3a65315bb911e5df6b2208623b2b0452e0c46a9a6b87de56ae3a6bdcbb4c1ff8acafb399597db3565a0227e0944bdc9812f0e01ea576faff3fbb08a2298f"
 }
