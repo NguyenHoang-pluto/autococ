@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T16:44:30Z",
-  "tag": "v2026.12.18-234236",
+  "updated_at": "2026-12-19T08:41:30Z",
+  "tag": "v2026.12.19-153955",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -12,30 +12,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.106",
+    "version": "0.1.107",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-234236/NHClash-Windows-update.zip",
-    "sha256": "0d2ef82256100e7d4cbc1b0f9a9bc44b805b191f46a5c6d2cc3958f4c711a495",
-    "size": 81753366,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-153955/NHClash-Windows-update.zip",
+    "sha256": "f9f206ce6cc8b26bc37d55d2f7b454df710f0e4f07b5daa27e9c16ba8dfaffc6",
+    "size": 81775234,
     "notes": [
-      "Kinh đô Hội: sửa mở Lò luyện kim, đi Khinh khí cầu, tự bắt đầu Đột kích cuối tuần (Thủ lĩnh/Phó thủ lĩnh), góp Vàng thanh 2 nút & thả bình phép không chồng lên nhau, tối ưu tốc độ các bước trên mọi tỉ lệ",
-      "Đóng góp quân Hội: sửa lỗi đóng góp phép Dầu đen & nén hình 480P/540P, tránh bấm nhầm viền khung / nút Đóng góp trên mọi tỉ lệ CloudPhone & VMOS",
-      "Android CloudPhone 720P: sửa triệt để lỗi kẹt khung quay dọc 506x900 khi mở Clash of Clans ở màn 1280x720, tự chuyển ngang mượt và giữ ổn định xoay màn hình"
+      "CloudPhone 720P / 480P & Android: sửa triệt để lỗi bot tự dừng giữa lúc thả quân, chặn chạm thả quân đè nút Dừng trên thanh nổi, ổn định xoay màn hình và chia cụm chạm mượt hơn",
+      "Làng đêm: tối ưu tốc độ chuyển qua lại 2 khu vực và thu Xe Tiên dược, sửa nâng nhiều đoạn tường, tăng tốc khi hạ về 1 đoạn và sửa giới hạn chỉ nâng tường / công trình khi kho đầy 90% (mặc định tắt) trên mọi tỉ lệ",
+      "Nâng tường Làng chính & độ ổn định: cải thiện nhận diện 1–2 viên tường lẻ cuối cùng, tối ưu chạm +1/+10 và nâng cao độ ổn định khi treo lâu trên mọi tỉ lệ màn hình"
     ]
   },
   "android": {
-    "version": "1.0.115",
-    "version_code": 116,
+    "version": "1.0.116",
+    "version_code": 117,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.18-234236/NHClash-update.apk",
-    "sha256": "026c7610000d7ba8ec4afb965348cff9062193cd27b816c027e5a033c0696abd",
-    "size": 29322391,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-153955/NHClash-update.apk",
+    "sha256": "49e638000f06abf8f3bee5656e0e241181499ac34689b098bbd5ff9c5e2f9771",
+    "size": 29328373,
     "notes": [
-      "Kinh đô Hội: sửa mở Lò luyện kim, đi Khinh khí cầu, tự bắt đầu Đột kích cuối tuần (Thủ lĩnh/Phó thủ lĩnh), góp Vàng thanh 2 nút & thả bình phép không chồng lên nhau, tối ưu tốc độ các bước trên mọi tỉ lệ",
-      "Đóng góp quân Hội: sửa lỗi đóng góp phép Dầu đen & nén hình 480P/540P, tránh bấm nhầm viền khung / nút Đóng góp trên mọi tỉ lệ CloudPhone & VMOS",
-      "Android CloudPhone 720P: sửa triệt để lỗi kẹt khung quay dọc 506x900 khi mở Clash of Clans ở màn 1280x720, tự chuyển ngang mượt và giữ ổn định xoay màn hình"
+      "CloudPhone 720P / 480P & Android: sửa triệt để lỗi bot tự dừng giữa lúc thả quân, chặn chạm thả quân đè nút Dừng trên thanh nổi, ổn định xoay màn hình và chia cụm chạm mượt hơn",
+      "Làng đêm: tối ưu tốc độ chuyển qua lại 2 khu vực và thu Xe Tiên dược, sửa nâng nhiều đoạn tường, tăng tốc khi hạ về 1 đoạn và sửa giới hạn chỉ nâng tường / công trình khi kho đầy 90% (mặc định tắt) trên mọi tỉ lệ",
+      "Nâng tường Làng chính & độ ổn định: cải thiện nhận diện 1–2 viên tường lẻ cuối cùng, tối ưu chạm +1/+10 và nâng cao độ ổn định khi treo lâu trên mọi tỉ lệ màn hình"
     ]
   },
-  "policy_issued_day": 20805,
-  "policy_sig": "313b3a65315bb911e5df6b2208623b2b0452e0c46a9a6b87de56ae3a6bdcbb4c1ff8acafb399597db3565a0227e0944bdc9812f0e01ea576faff3fbb08a2298f"
+  "policy_issued_day": 20806,
+  "policy_sig": "c3f44a64f5e87da8ef86be8540685320a5e98ee65d62314a9b2a45df91341ade855da3964bef8694420a22a5a646d1c319ccc630cfc83c4fd1e9aa37fa8f8d0b"
 }
