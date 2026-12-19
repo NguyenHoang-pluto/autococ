@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T08:41:30Z",
-  "tag": "v2026.12.19-153955",
+  "updated_at": "2026-12-19T09:58:10Z",
+  "tag": "v2026.12.19-165618",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -14,28 +14,26 @@
   "windows": {
     "version": "0.1.107",
     "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-153955/NHClash-Windows-update.zip",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-165618/NHClash-Windows-update.zip",
     "sha256": "f9f206ce6cc8b26bc37d55d2f7b454df710f0e4f07b5daa27e9c16ba8dfaffc6",
     "size": 81775234,
     "notes": [
-      "CloudPhone 720P / 480P & Android: sửa triệt để lỗi bot tự dừng giữa lúc thả quân, chặn chạm thả quân đè nút Dừng trên thanh nổi, ổn định xoay màn hình và chia cụm chạm mượt hơn",
-      "Làng đêm: tối ưu tốc độ chuyển qua lại 2 khu vực và thu Xe Tiên dược, sửa nâng nhiều đoạn tường, tăng tốc khi hạ về 1 đoạn và sửa giới hạn chỉ nâng tường / công trình khi kho đầy 90% (mặc định tắt) trên mọi tỉ lệ",
-      "Nâng tường Làng chính & độ ổn định: cải thiện nhận diện 1–2 viên tường lẻ cuối cùng, tối ưu chạm +1/+10 và nâng cao độ ổn định khi treo lâu trên mọi tỉ lệ màn hình"
+      "Android: sửa triệt để lỗi hệ thống tự tắt Trợ năng khi đang thả quân gần nút nổi Lối tắt Trợ năng ở mép màn hình trên mọi bản Android 7–16, CloudPhone 480P/720P/1080P, VMOS, Tablet và màn gập.",
+      "Android: tự động phát hiện nút nổi Lối tắt Trợ năng (qua Cài đặt hệ thống + thị giác khung hình) để né mép an toàn trên mọi chế độ đánh (Làng chính, Làng đêm, Kinh đô Hội, Đánh 3 Sao) và hiển thị cảnh báo tắt Lối tắt trong ứng dụng."
     ]
   },
   "android": {
-    "version": "1.0.116",
-    "version_code": 117,
+    "version": "1.0.117",
+    "version_code": 118,
     "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-153955/NHClash-update.apk",
-    "sha256": "49e638000f06abf8f3bee5656e0e241181499ac34689b098bbd5ff9c5e2f9771",
-    "size": 29328373,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-165618/NHClash-update.apk",
+    "sha256": "0a86721a214c9e31fac81cb8f84f3c1f91331ff5e3175748929a22760d087688",
+    "size": 29332409,
     "notes": [
-      "CloudPhone 720P / 480P & Android: sửa triệt để lỗi bot tự dừng giữa lúc thả quân, chặn chạm thả quân đè nút Dừng trên thanh nổi, ổn định xoay màn hình và chia cụm chạm mượt hơn",
-      "Làng đêm: tối ưu tốc độ chuyển qua lại 2 khu vực và thu Xe Tiên dược, sửa nâng nhiều đoạn tường, tăng tốc khi hạ về 1 đoạn và sửa giới hạn chỉ nâng tường / công trình khi kho đầy 90% (mặc định tắt) trên mọi tỉ lệ",
-      "Nâng tường Làng chính & độ ổn định: cải thiện nhận diện 1–2 viên tường lẻ cuối cùng, tối ưu chạm +1/+10 và nâng cao độ ổn định khi treo lâu trên mọi tỉ lệ màn hình"
+      "Android: sửa triệt để lỗi hệ thống tự tắt Trợ năng khi đang thả quân gần nút nổi Lối tắt Trợ năng ở mép màn hình trên mọi bản Android 7–16, CloudPhone 480P/720P/1080P, VMOS, Tablet và màn gập.",
+      "Android: tự động phát hiện nút nổi Lối tắt Trợ năng (qua Cài đặt hệ thống + thị giác khung hình) để né mép an toàn trên mọi chế độ đánh (Làng chính, Làng đêm, Kinh đô Hội, Đánh 3 Sao) và hiển thị cảnh báo tắt Lối tắt trong ứng dụng."
     ]
   },
   "policy_issued_day": 20806,
-  "policy_sig": "c3f44a64f5e87da8ef86be8540685320a5e98ee65d62314a9b2a45df91341ade855da3964bef8694420a22a5a646d1c319ccc630cfc83c4fd1e9aa37fa8f8d0b"
+  "policy_sig": "b6c3f6e95b0bab1c89bc4aa8def4a3cbe86d485dce260e4ac92f326f8c5e5a82e07aa1401cf96dce424da9246b0809fe25be9fe5e76a8e77c8879ca9f2ebbfe3"
 }
