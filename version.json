@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T15:44:54Z",
-  "tag": "v2026.12.20-224250",
+  "updated_at": "2026-12-20T23:00:34Z",
+  "tag": "v2026.12.21-055836",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,28 +13,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.109",
+    "version": "0.1.110",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-224250/NHClash-Windows-update.zip",
-    "sha256": "27d0679cd6327cd142ffadfdcba4ea58f680a7de1403892ffc08a7d5224922e8",
-    "size": 84082128,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-055836/NHClash-Windows-update.zip",
+    "sha256": "4c31335c8fe32199e119617b1e1cdc316dd18844f28f1330a2d4eb0d13ed1757",
+    "size": 84092515,
     "notes": [
-      "Kinh đô Hội: sửa triệt để lỗi không mở được Lò luyện kim, kẹt hộp thoại Đóng góp / màn hình chưa nhận diện được và nhận nhầm cánh buồm con thuyền trên mọi tỉ lệ màn hình, CloudPhone và VMOS.",
-      "Kinh đô Hội: cải thiện nhận diện hộp thoại khi màn hình giảm sáng, bật lọc màu ấm hoặc có thanh điều hướng 3 nút ép ngang trong khung; chống báo nhầm trên bản đồ Quận, bản đồ Đột kích và Làng chính."
+      "Kinh đô Hội: sửa triệt để lỗi đánh Đột kích (nhất là Vách đá Rồng trận #2+) đang chờ thả quân bị báo không nhận diện được rồi tự thoát trên mọi tỉ lệ 1:1..2,6:1, CloudPhone và VMOS.",
+      "Kinh đô Hội: sửa lỗi CloudPhone bấm hụt Lò luyện kim khi có huy hiệu Đột kích đỏ, zoom gần hoặc không có bong bóng tím; căn chuẩn tọa độ theo Khinh khí cầu và tỉ lệ zoom thực tế.",
+      "Nâng cấp Làng chính (Công trình, Tướng, Phòng thí nghiệm, Linh thú): sửa lỗi bấm vào hộp thoại nâng cấp rồi tự thoát trên CloudPhone 480P/540P/720P giảm sáng, lệch tông ấm và VMOS có thanh điều hướng."
     ]
   },
   "android": {
-    "version": "1.0.120",
-    "version_code": 121,
+    "version": "1.0.121",
+    "version_code": 122,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-224250/NHClash-update.apk",
-    "sha256": "a14209ee009e2b63c7b94c3f6a47046cf570bda4250787e96a26aa571c54aa65",
-    "size": 31704178,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-055836/NHClash-update.apk",
+    "sha256": "a31bdbb5c0d5a9e5cacdf01e0b8520984bf2749186fc67bb70ce4e73075eb3b4",
+    "size": 31707064,
     "notes": [
-      "Kinh đô Hội: sửa triệt để lỗi không mở được Lò luyện kim, kẹt hộp thoại Đóng góp / màn hình chưa nhận diện được và nhận nhầm cánh buồm con thuyền trên mọi tỉ lệ màn hình, CloudPhone và VMOS.",
-      "Kinh đô Hội: cải thiện nhận diện hộp thoại khi màn hình giảm sáng, bật lọc màu ấm hoặc có thanh điều hướng 3 nút ép ngang trong khung; chống báo nhầm trên bản đồ Quận, bản đồ Đột kích và Làng chính."
+      "Kinh đô Hội: sửa triệt để lỗi đánh Đột kích (nhất là Vách đá Rồng trận #2+) đang chờ thả quân bị báo không nhận diện được rồi tự thoát trên mọi tỉ lệ 1:1..2,6:1, CloudPhone và VMOS.",
+      "Kinh đô Hội: sửa lỗi CloudPhone bấm hụt Lò luyện kim khi có huy hiệu Đột kích đỏ, zoom gần hoặc không có bong bóng tím; căn chuẩn tọa độ theo Khinh khí cầu và tỉ lệ zoom thực tế.",
+      "Nâng cấp Làng chính (Công trình, Tướng, Phòng thí nghiệm, Linh thú): sửa lỗi bấm vào hộp thoại nâng cấp rồi tự thoát trên CloudPhone 480P/540P/720P giảm sáng, lệch tông ấm và VMOS có thanh điều hướng."
     ]
   },
-  "policy_issued_day": 20807,
-  "policy_sig": "d29f2fedc06c44ac5ef4ad1caf13153f1a65018c790bb3be13d3de259edff213f09fad8e99772e5f2d8488cf6297005b886f63b41d6f994d72849d649eec07bf"
+  "policy_issued_day": 20808,
+  "policy_sig": "209dae81f2d46d8b036bb1927c73b5def6e667317b722c04978f8c7eac463ac623a3bbef40c75e7d855693fc9560cc0c8ab65563a63f0a8da8239ae87465b4d2"
 }
