@@ -6,6 +6,7 @@
   "block_message": "",
   "revoked_ids": [
     337279775,
+    993211558,
     1963595472,
     2482318750,
     3133887448,
@@ -34,6 +35,6 @@
       "Android: tự động phát hiện nút nổi Lối tắt Trợ năng (qua Cài đặt hệ thống + thị giác khung hình) để né mép an toàn trên mọi chế độ đánh (Làng chính, Làng đêm, Kinh đô Hội, Đánh 3 Sao) và hiển thị cảnh báo tắt Lối tắt trong ứng dụng."
     ]
   },
-  "policy_issued_day": 20806,
-  "policy_sig": "b6c3f6e95b0bab1c89bc4aa8def4a3cbe86d485dce260e4ac92f326f8c5e5a82e07aa1401cf96dce424da9246b0809fe25be9fe5e76a8e77c8879ca9f2ebbfe3"
+  "policy_issued_day": 20807,
+  "policy_sig": "8d3771803202623e8b48f68db6405097ad524b6cf8275784340b381f031f95253c1b8fede9330c73f6f74461aa42ee0ac8cbcb1aae2bb1e532595716c7a8e3cb"
 }
