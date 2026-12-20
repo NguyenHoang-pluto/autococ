@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T08:07:59Z",
-  "tag": "v2026.12.20-150551",
+  "updated_at": "2026-12-20T15:44:54Z",
+  "tag": "v2026.12.20-224250",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,30 +13,28 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.108",
+    "version": "0.1.109",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-150551/NHClash-Windows-update.zip",
-    "sha256": "770c4a32908c96bf8406f35dc49b50bbe69ebb32bea5196e32535b7159764a3a",
-    "size": 82620973,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-224250/NHClash-Windows-update.zip",
+    "sha256": "27d0679cd6327cd142ffadfdcba4ea58f680a7de1403892ffc08a7d5224922e8",
+    "size": 84082128,
     "notes": [
-      "Sửa lỗi hiển thị trống danh sách trong các hộp thoại Chọn quân tự động trên Android (Quân & Siêu quân, Bình thần chú, Xe công thành, 6 Anh hùng, Quân & Anh hùng Làng đêm)",
-      "Bỏ nút 3 gạch ở ô Việc hằng ngày ngoài màn hình chính Android, đồng bộ giao diện gọn gàng hơn",
-      "Tối ưu bố cục hộp thoại ngang/dọc mượt mà trên điện thoại, máy tính bảng, CloudPhone và VMOS"
+      "Kinh đô Hội: sửa triệt để lỗi không mở được Lò luyện kim, kẹt hộp thoại Đóng góp / màn hình chưa nhận diện được và nhận nhầm cánh buồm con thuyền trên mọi tỉ lệ màn hình, CloudPhone và VMOS.",
+      "Kinh đô Hội: cải thiện nhận diện hộp thoại khi màn hình giảm sáng, bật lọc màu ấm hoặc có thanh điều hướng 3 nút ép ngang trong khung; chống báo nhầm trên bản đồ Quận, bản đồ Đột kích và Làng chính."
     ]
   },
   "android": {
-    "version": "1.0.119",
-    "version_code": 120,
+    "version": "1.0.120",
+    "version_code": 121,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-150551/NHClash-update.apk",
-    "sha256": "82ca1a5971b51b1843f8d7ef0cfe3af15e4c590b27f2920699fd456128f102a4",
-    "size": 30260303,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-224250/NHClash-update.apk",
+    "sha256": "a14209ee009e2b63c7b94c3f6a47046cf570bda4250787e96a26aa571c54aa65",
+    "size": 31704178,
     "notes": [
-      "Sửa lỗi hiển thị trống danh sách trong các hộp thoại Chọn quân tự động trên Android (Quân & Siêu quân, Bình thần chú, Xe công thành, 6 Anh hùng, Quân & Anh hùng Làng đêm)",
-      "Bỏ nút 3 gạch ở ô Việc hằng ngày ngoài màn hình chính Android, đồng bộ giao diện gọn gàng hơn",
-      "Tối ưu bố cục hộp thoại ngang/dọc mượt mà trên điện thoại, máy tính bảng, CloudPhone và VMOS"
+      "Kinh đô Hội: sửa triệt để lỗi không mở được Lò luyện kim, kẹt hộp thoại Đóng góp / màn hình chưa nhận diện được và nhận nhầm cánh buồm con thuyền trên mọi tỉ lệ màn hình, CloudPhone và VMOS.",
+      "Kinh đô Hội: cải thiện nhận diện hộp thoại khi màn hình giảm sáng, bật lọc màu ấm hoặc có thanh điều hướng 3 nút ép ngang trong khung; chống báo nhầm trên bản đồ Quận, bản đồ Đột kích và Làng chính."
     ]
   },
   "policy_issued_day": 20807,
-  "policy_sig": "c2b2998372a630698b1ea265753a6793beef51098b83086c73e50db57d0fc3d9545a1390b3b2ffb38477eec8585429a8b37e897ee737c028a0ea492f31d52715"
+  "policy_sig": "d29f2fedc06c44ac5ef4ad1caf13153f1a65018c790bb3be13d3de259edff213f09fad8e99772e5f2d8488cf6297005b886f63b41d6f994d72849d649eec07bf"
 }
