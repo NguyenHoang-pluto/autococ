@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T07:26:21Z",
-  "tag": "v2026.12.20-142427",
+  "updated_at": "2026-12-20T08:07:59Z",
+  "tag": "v2026.12.20-150551",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -15,28 +15,28 @@
   "windows": {
     "version": "0.1.108",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-142427/NHClash-Windows-update.zip",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-150551/NHClash-Windows-update.zip",
     "sha256": "770c4a32908c96bf8406f35dc49b50bbe69ebb32bea5196e32535b7159764a3a",
     "size": 82620973,
     "notes": [
-      "Đóng góp quân Hội: sửa triệt để nhận diện và cho đủ mọi loại quân, Siêu quân, Cỗ máy & phép mới trên mọi tỉ lệ 1:1..2,6:1, CloudPhone & VMOS; chống khóa nhầm giữa nhiều tài khoản đánh số và nâng tốc độ quét nút (!).",
-      "Làng đêm & Làng chính: chống bấm nhầm nút Cửa hàng (Ưu đãi) cạnh con thuyền khi chuyển làng, tự đóng ngay bảng Cửa hàng trên mọi tỉ lệ, thanh điều hướng & CloudPhone/VMOS (hết lỗi treo).",
-      "Kinh đô Hội: sửa nhận diện hộp thoại khi chỉ bật đóng góp và tự nhận biết tài khoản mới vào Hội chưa đủ điều kiện Đột kích."
+      "Sửa lỗi hiển thị trống danh sách trong các hộp thoại Chọn quân tự động trên Android (Quân & Siêu quân, Bình thần chú, Xe công thành, 6 Anh hùng, Quân & Anh hùng Làng đêm)",
+      "Bỏ nút 3 gạch ở ô Việc hằng ngày ngoài màn hình chính Android, đồng bộ giao diện gọn gàng hơn",
+      "Tối ưu bố cục hộp thoại ngang/dọc mượt mà trên điện thoại, máy tính bảng, CloudPhone và VMOS"
     ]
   },
   "android": {
-    "version": "1.0.118",
-    "version_code": 119,
+    "version": "1.0.119",
+    "version_code": 120,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-142427/NHClash-update.apk",
-    "sha256": "98b797c34cb705b2dc677ce524827e84f6fcfdcde2577a6694903f490cf84845",
-    "size": 30260961,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-150551/NHClash-update.apk",
+    "sha256": "82ca1a5971b51b1843f8d7ef0cfe3af15e4c590b27f2920699fd456128f102a4",
+    "size": 30260303,
     "notes": [
-      "Đóng góp quân Hội: sửa triệt để nhận diện và cho đủ mọi loại quân, Siêu quân, Cỗ máy & phép mới trên mọi tỉ lệ 1:1..2,6:1, CloudPhone & VMOS; chống khóa nhầm giữa nhiều tài khoản đánh số và nâng tốc độ quét nút (!).",
-      "Làng đêm & Làng chính: chống bấm nhầm nút Cửa hàng (Ưu đãi) cạnh con thuyền khi chuyển làng, tự đóng ngay bảng Cửa hàng trên mọi tỉ lệ, thanh điều hướng & CloudPhone/VMOS (hết lỗi treo).",
-      "Kinh đô Hội: sửa nhận diện hộp thoại khi chỉ bật đóng góp và tự nhận biết tài khoản mới vào Hội chưa đủ điều kiện Đột kích."
+      "Sửa lỗi hiển thị trống danh sách trong các hộp thoại Chọn quân tự động trên Android (Quân & Siêu quân, Bình thần chú, Xe công thành, 6 Anh hùng, Quân & Anh hùng Làng đêm)",
+      "Bỏ nút 3 gạch ở ô Việc hằng ngày ngoài màn hình chính Android, đồng bộ giao diện gọn gàng hơn",
+      "Tối ưu bố cục hộp thoại ngang/dọc mượt mà trên điện thoại, máy tính bảng, CloudPhone và VMOS"
     ]
   },
   "policy_issued_day": 20807,
-  "policy_sig": "5d2aa61f3ae344f62fa866688da8c13915ab02330c19bee1353097d947fcca8859a376afa3489f1697267c54a8d82bf1393105702405899355ea3b3eedf5023d"
+  "policy_sig": "c2b2998372a630698b1ea265753a6793beef51098b83086c73e50db57d0fc3d9545a1390b3b2ffb38477eec8585429a8b37e897ee737c028a0ea492f31d52715"
 }
