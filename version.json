@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T09:58:10Z",
-  "tag": "v2026.12.19-165618",
+  "updated_at": "2026-12-20T07:26:21Z",
+  "tag": "v2026.12.20-142427",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,28 +13,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.107",
-    "min_version": "0.1.94",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-165618/NHClash-Windows-update.zip",
-    "sha256": "f9f206ce6cc8b26bc37d55d2f7b454df710f0e4f07b5daa27e9c16ba8dfaffc6",
-    "size": 81775234,
+    "version": "0.1.108",
+    "min_version": "",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-142427/NHClash-Windows-update.zip",
+    "sha256": "770c4a32908c96bf8406f35dc49b50bbe69ebb32bea5196e32535b7159764a3a",
+    "size": 82620973,
     "notes": [
-      "Android: sửa triệt để lỗi hệ thống tự tắt Trợ năng khi đang thả quân gần nút nổi Lối tắt Trợ năng ở mép màn hình trên mọi bản Android 7–16, CloudPhone 480P/720P/1080P, VMOS, Tablet và màn gập.",
-      "Android: tự động phát hiện nút nổi Lối tắt Trợ năng (qua Cài đặt hệ thống + thị giác khung hình) để né mép an toàn trên mọi chế độ đánh (Làng chính, Làng đêm, Kinh đô Hội, Đánh 3 Sao) và hiển thị cảnh báo tắt Lối tắt trong ứng dụng."
+      "Đóng góp quân Hội: sửa triệt để nhận diện và cho đủ mọi loại quân, Siêu quân, Cỗ máy & phép mới trên mọi tỉ lệ 1:1..2,6:1, CloudPhone & VMOS; chống khóa nhầm giữa nhiều tài khoản đánh số và nâng tốc độ quét nút (!).",
+      "Làng đêm & Làng chính: chống bấm nhầm nút Cửa hàng (Ưu đãi) cạnh con thuyền khi chuyển làng, tự đóng ngay bảng Cửa hàng trên mọi tỉ lệ, thanh điều hướng & CloudPhone/VMOS (hết lỗi treo).",
+      "Kinh đô Hội: sửa nhận diện hộp thoại khi chỉ bật đóng góp và tự nhận biết tài khoản mới vào Hội chưa đủ điều kiện Đột kích."
     ]
   },
   "android": {
-    "version": "1.0.117",
-    "version_code": 118,
-    "min_version_code": 104,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.19-165618/NHClash-update.apk",
-    "sha256": "0a86721a214c9e31fac81cb8f84f3c1f91331ff5e3175748929a22760d087688",
-    "size": 29332409,
+    "version": "1.0.118",
+    "version_code": 119,
+    "min_version_code": 0,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.20-142427/NHClash-update.apk",
+    "sha256": "98b797c34cb705b2dc677ce524827e84f6fcfdcde2577a6694903f490cf84845",
+    "size": 30260961,
     "notes": [
-      "Android: sửa triệt để lỗi hệ thống tự tắt Trợ năng khi đang thả quân gần nút nổi Lối tắt Trợ năng ở mép màn hình trên mọi bản Android 7–16, CloudPhone 480P/720P/1080P, VMOS, Tablet và màn gập.",
-      "Android: tự động phát hiện nút nổi Lối tắt Trợ năng (qua Cài đặt hệ thống + thị giác khung hình) để né mép an toàn trên mọi chế độ đánh (Làng chính, Làng đêm, Kinh đô Hội, Đánh 3 Sao) và hiển thị cảnh báo tắt Lối tắt trong ứng dụng."
+      "Đóng góp quân Hội: sửa triệt để nhận diện và cho đủ mọi loại quân, Siêu quân, Cỗ máy & phép mới trên mọi tỉ lệ 1:1..2,6:1, CloudPhone & VMOS; chống khóa nhầm giữa nhiều tài khoản đánh số và nâng tốc độ quét nút (!).",
+      "Làng đêm & Làng chính: chống bấm nhầm nút Cửa hàng (Ưu đãi) cạnh con thuyền khi chuyển làng, tự đóng ngay bảng Cửa hàng trên mọi tỉ lệ, thanh điều hướng & CloudPhone/VMOS (hết lỗi treo).",
+      "Kinh đô Hội: sửa nhận diện hộp thoại khi chỉ bật đóng góp và tự nhận biết tài khoản mới vào Hội chưa đủ điều kiện Đột kích."
     ]
   },
   "policy_issued_day": 20807,
-  "policy_sig": "8d3771803202623e8b48f68db6405097ad524b6cf8275784340b381f031f95253c1b8fede9330c73f6f74461aa42ee0ac8cbcb1aae2bb1e532595716c7a8e3cb"
+  "policy_sig": "5d2aa61f3ae344f62fa866688da8c13915ab02330c19bee1353097d947fcca8859a376afa3489f1697267c54a8d82bf1393105702405899355ea3b3eedf5023d"
 }
