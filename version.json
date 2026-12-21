@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T04:39:28Z",
-  "tag": "v2026.12.21-113652",
+  "updated_at": "2026-12-21T13:37:19Z",
+  "tag": "v2026.12.21-203517",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,30 +13,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.111",
+    "version": "0.1.112",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-113652/NHClash-Windows-update.zip",
-    "sha256": "649f2a0eab012e9883a68bfabeb2e9edf38880edf2530530d0b4bd4abe0f4f89",
-    "size": 84091785,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-203517/NHClash-Windows-update.zip",
+    "sha256": "7cf431467e2b3bde6c1f23782d8a28a56c1ce87845c4328af79ae97a944debd8",
+    "size": 85091075,
     "notes": [
-      "Kinh đô Hội: thêm nút bật nhanh Đột kích cuối tuần ngay Tab 1 (Android), hiển thị rõ mục đang bật & tự nhận huy hiệu Đột kích đỏ trên Khinh khí cầu kể cả khi đồng hồ máy / CloudPhone bị lệch ngày.",
-      "Kinh đô Hội: sửa lỗi bấm hụt Lò luyện kim sát mép đáy trên CloudPhone chế độ Mượt / 480P–720P và loại sạch điểm giả gần thuyền trên mọi tỉ lệ 1:1..2,6:1 và VMOS.",
-      "Trợ năng (Android): sửa giao diện hiện cùng lúc 2 nút Bật/Tắt khi Xiaomi / HyperOS / máy tính bảng tạm ngắt dịch vụ, thêm hướng dẫn khôi phục nhanh & lưu ý tắt Trợ năng tạm thời khi dùng app Ngân hàng / VNeID / ví điện tử."
+      "Làng đêm: thêm nút gạt Nâng tường ngay sau khi thu mỏ dầu / Xe Tiên dược (tự xả tường kể cả khi đang farm dầu và tự quay lại thu xe nếu kho vừa đầy).",
+      "Làng đêm: sửa lỗi nhận diện mức kho ~90% khi nâng tường trên mọi tỉ lệ màn hình, CloudPhone và VMOS (lọc nền nâu/cát và ổn định khi màn hình tối hoặc lệch màu).",
+      "Tối ưu hiệu năng và độ ổn định chung cho cả bản Windows và Android."
     ]
   },
   "android": {
-    "version": "1.0.122",
-    "version_code": 123,
+    "version": "1.0.123",
+    "version_code": 124,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-113652/NHClash-update.apk",
-    "sha256": "c63f38b4d5465feb3ba04ed9eaa0c8209667d7b3f97689d77a3dfd5b6bbd23ed",
-    "size": 31709109,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-203517/NHClash-update.apk",
+    "sha256": "bc364a4f53574035376dad80585932103242817c609f1247ec236161c481678a",
+    "size": 31680854,
     "notes": [
-      "Kinh đô Hội: thêm nút bật nhanh Đột kích cuối tuần ngay Tab 1 (Android), hiển thị rõ mục đang bật & tự nhận huy hiệu Đột kích đỏ trên Khinh khí cầu kể cả khi đồng hồ máy / CloudPhone bị lệch ngày.",
-      "Kinh đô Hội: sửa lỗi bấm hụt Lò luyện kim sát mép đáy trên CloudPhone chế độ Mượt / 480P–720P và loại sạch điểm giả gần thuyền trên mọi tỉ lệ 1:1..2,6:1 và VMOS.",
-      "Trợ năng (Android): sửa giao diện hiện cùng lúc 2 nút Bật/Tắt khi Xiaomi / HyperOS / máy tính bảng tạm ngắt dịch vụ, thêm hướng dẫn khôi phục nhanh & lưu ý tắt Trợ năng tạm thời khi dùng app Ngân hàng / VNeID / ví điện tử."
+      "Làng đêm: thêm nút gạt Nâng tường ngay sau khi thu mỏ dầu / Xe Tiên dược (tự xả tường kể cả khi đang farm dầu và tự quay lại thu xe nếu kho vừa đầy).",
+      "Làng đêm: sửa lỗi nhận diện mức kho ~90% khi nâng tường trên mọi tỉ lệ màn hình, CloudPhone và VMOS (lọc nền nâu/cát và ổn định khi màn hình tối hoặc lệch màu).",
+      "Tối ưu hiệu năng và độ ổn định chung cho cả bản Windows và Android."
     ]
   },
   "policy_issued_day": 20808,
-  "policy_sig": "734ced3a4bc3c3019c0c479ceeebe995cd5c21b294d539939774a148d2e4c2e1d4b205d6d73d1a2dfa8a57dfbd76ba2d8d16a2ad8745cebc6414c0a3b3cf920c"
+  "policy_sig": "894be24bdc46ac317d2e4306ed4dc4961d0941b4cefe185001e3b558d1fc36986048a941fe1408db8c168076042345e6b215e883d07942b981af80c0187288a2"
 }
