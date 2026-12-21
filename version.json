@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T13:37:19Z",
-  "tag": "v2026.12.21-203517",
+  "updated_at": "2026-12-21T16:07:48Z",
+  "tag": "v2026.12.21-230516",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,30 +13,28 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.112",
+    "version": "0.1.113",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-203517/NHClash-Windows-update.zip",
-    "sha256": "7cf431467e2b3bde6c1f23782d8a28a56c1ce87845c4328af79ae97a944debd8",
-    "size": 85091075,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-230516/NHClash-Windows-update.zip",
+    "sha256": "a7a59cd98c9b425ce7a2c1eb9707cd1e8482fe38911fa11b8b579ddde5168b74",
+    "size": 85133269,
     "notes": [
-      "Làng đêm: thêm nút gạt Nâng tường ngay sau khi thu mỏ dầu / Xe Tiên dược (tự xả tường kể cả khi đang farm dầu và tự quay lại thu xe nếu kho vừa đầy).",
-      "Làng đêm: sửa lỗi nhận diện mức kho ~90% khi nâng tường trên mọi tỉ lệ màn hình, CloudPhone và VMOS (lọc nền nâu/cát và ổn định khi màn hình tối hoặc lệch màu).",
-      "Tối ưu hiệu năng và độ ổn định chung cho cả bản Windows và Android."
+      "Tối ưu tốc độ quét bảng, kiểm tra thẻ, nhận nhiệm vụ và chuyển lượt Trò chơi Hội nhanh mượt hơn trên cả Windows và Android",
+      "Sửa lỗi nhận diện Siêu quân trên thanh trận, Lều Siêu Quân (Siêu Thợ mỏ) và tự khôi phục đội hình sau khi bỏ nhiệm vụ"
     ]
   },
   "android": {
-    "version": "1.0.123",
-    "version_code": 124,
+    "version": "1.0.124",
+    "version_code": 125,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-203517/NHClash-update.apk",
-    "sha256": "bc364a4f53574035376dad80585932103242817c609f1247ec236161c481678a",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-230516/NHClash-update.apk",
+    "sha256": "ea2557e714244593e0d5ce7ea3c558554ae2d8af6605f1fde47e456c03210266",
     "size": 31680854,
     "notes": [
-      "Làng đêm: thêm nút gạt Nâng tường ngay sau khi thu mỏ dầu / Xe Tiên dược (tự xả tường kể cả khi đang farm dầu và tự quay lại thu xe nếu kho vừa đầy).",
-      "Làng đêm: sửa lỗi nhận diện mức kho ~90% khi nâng tường trên mọi tỉ lệ màn hình, CloudPhone và VMOS (lọc nền nâu/cát và ổn định khi màn hình tối hoặc lệch màu).",
-      "Tối ưu hiệu năng và độ ổn định chung cho cả bản Windows và Android."
+      "Tối ưu tốc độ quét bảng, kiểm tra thẻ, nhận nhiệm vụ và chuyển lượt Trò chơi Hội nhanh mượt hơn trên cả Windows và Android",
+      "Sửa lỗi nhận diện Siêu quân trên thanh trận, Lều Siêu Quân (Siêu Thợ mỏ) và tự khôi phục đội hình sau khi bỏ nhiệm vụ"
     ]
   },
   "policy_issued_day": 20808,
-  "policy_sig": "894be24bdc46ac317d2e4306ed4dc4961d0941b4cefe185001e3b558d1fc36986048a941fe1408db8c168076042345e6b215e883d07942b981af80c0187288a2"
+  "policy_sig": "56e5fb16f03b33e23d70aa55f70da31e50a752910dd15c2ab00e4befd05dd1315ac772e3cbe0540b94fc44242c3e7e2d8e882c94360427679114522a572c3e98"
 }
