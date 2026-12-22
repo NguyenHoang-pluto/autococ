@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T08:24:19Z",
-  "tag": "v2026.12.22-152144",
+  "updated_at": "2026-12-22T08:54:40Z",
+  "tag": "v2026.12.22-155225",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,28 +13,28 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.116",
+    "version": "0.1.117",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-152144/NHClash-Windows-update.zip",
-    "sha256": "940fddda772174bd041ee75a8d9221de1a5ea245a166ea761ce14b396e4403a9",
-    "size": 85138749,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-155225/NHClash-Windows-update.zip",
+    "sha256": "cd54af48bb78e6d357971fae790ad56654e2decd588e4d1a8f65edf426757e59",
+    "size": 85147557,
     "notes": [
-      "Sửa lỗi không mở được hộp Xe Tiên dược Làng đêm trên Android và PC (né nút Túi Vật phẩm và chờ camera dừng hẳn quán tính trước khi bấm).",
-      "Tối ưu thao tác thu hoạch, quay về Làng đêm 1 và kiểm tra Xe Tiên dược gọn nhanh hơn trên mọi tỉ lệ (điện thoại, tablet, CloudPhone, VMOS, LDPlayer)."
+      "Nâng cấp giao diện mượt 60 FPS khi kéo lên xuống và trượt ra vào trang, tab con, hộp thoại trên cả Android và Windows.",
+      "Giữ nguyên vị trí cuộn trang chính khi quay lại trên Android, tối ưu nền GPU cố định và tuyết rơi đồng bộ 60 FPS tự nhường khi cuộn."
     ]
   },
   "android": {
-    "version": "1.0.127",
-    "version_code": 128,
+    "version": "1.0.128",
+    "version_code": 129,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-152144/NHClash-update.apk",
-    "sha256": "a7662cdda58478e29f0053afd6b74d1eb49df96ef2be64f8af9491b18469572c",
-    "size": 31684950,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-155225/NHClash-update.apk",
+    "sha256": "951c341ea095ede11146ddacb4982438728186b1c975bd76155f95dd5f75d28c",
+    "size": 31689270,
     "notes": [
-      "Sửa lỗi không mở được hộp Xe Tiên dược Làng đêm trên Android và PC (né nút Túi Vật phẩm và chờ camera dừng hẳn quán tính trước khi bấm).",
-      "Tối ưu thao tác thu hoạch, quay về Làng đêm 1 và kiểm tra Xe Tiên dược gọn nhanh hơn trên mọi tỉ lệ (điện thoại, tablet, CloudPhone, VMOS, LDPlayer)."
+      "Nâng cấp giao diện mượt 60 FPS khi kéo lên xuống và trượt ra vào trang, tab con, hộp thoại trên cả Android và Windows.",
+      "Giữ nguyên vị trí cuộn trang chính khi quay lại trên Android, tối ưu nền GPU cố định và tuyết rơi đồng bộ 60 FPS tự nhường khi cuộn."
     ]
   },
   "policy_issued_day": 20809,
-  "policy_sig": "91ccd23a0c217fc3d8517b460bccbaa3db70ec7ec12d344865bfd36d7c4db9e93e604b5b46e6ca3879df7549c3bf61749e9276af9038dbb573be3a71739b002a"
+  "policy_sig": "0798873d0c73f1ff3aeb9fa7bd986861c2c4a5f1783b5f362717a94da2f3efde589dc977083baa402ba6b352774f289b151fd33abf3efcc632d157971f619061"
 }
