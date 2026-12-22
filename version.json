@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T16:07:48Z",
-  "tag": "v2026.12.21-230516",
+  "updated_at": "2026-12-22T05:11:05Z",
+  "tag": "v2026.12.22-120852",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,28 +13,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.113",
+    "version": "0.1.114",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-230516/NHClash-Windows-update.zip",
-    "sha256": "a7a59cd98c9b425ce7a2c1eb9707cd1e8482fe38911fa11b8b579ddde5168b74",
-    "size": 85133269,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-120852/NHClash-Windows-update.zip",
+    "sha256": "701e13757cfe5b32284bb38642e0221b1eee8bbee373599fe91264e81a696a6e",
+    "size": 85135315,
     "notes": [
-      "Tối ưu tốc độ quét bảng, kiểm tra thẻ, nhận nhiệm vụ và chuyển lượt Trò chơi Hội nhanh mượt hơn trên cả Windows và Android",
-      "Sửa lỗi nhận diện Siêu quân trên thanh trận, Lều Siêu Quân (Siêu Thợ mỏ) và tự khôi phục đội hình sau khi bỏ nhiệm vụ"
+      "Sửa lỗi thu Xe Tiên dược Làng đêm (tách rõ Làng đêm 1/2, hỗ trợ camera phóng to & đa tỉ lệ CloudPhone/VMOS)",
+      "Sửa lỗi nâng tường Làng đêm trên màn hình 480p/CloudPhone và nhận diện hộp xác nhận",
+      "Sửa lỗi vỡ giao diện & làm sáng màu sắc màn hình Luồng chạy trên Android"
     ]
   },
   "android": {
-    "version": "1.0.124",
-    "version_code": 125,
+    "version": "1.0.125",
+    "version_code": 126,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.21-230516/NHClash-update.apk",
-    "sha256": "ea2557e714244593e0d5ce7ea3c558554ae2d8af6605f1fde47e456c03210266",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-120852/NHClash-update.apk",
+    "sha256": "c92f0ec334f1ab5ef339e6aca5df1384433bdfbecef311ed3e59c97d2fa5ef1b",
     "size": 31680854,
     "notes": [
-      "Tối ưu tốc độ quét bảng, kiểm tra thẻ, nhận nhiệm vụ và chuyển lượt Trò chơi Hội nhanh mượt hơn trên cả Windows và Android",
-      "Sửa lỗi nhận diện Siêu quân trên thanh trận, Lều Siêu Quân (Siêu Thợ mỏ) và tự khôi phục đội hình sau khi bỏ nhiệm vụ"
+      "Sửa lỗi thu Xe Tiên dược Làng đêm (tách rõ Làng đêm 1/2, hỗ trợ camera phóng to & đa tỉ lệ CloudPhone/VMOS)",
+      "Sửa lỗi nâng tường Làng đêm trên màn hình 480p/CloudPhone và nhận diện hộp xác nhận",
+      "Sửa lỗi vỡ giao diện & làm sáng màu sắc màn hình Luồng chạy trên Android"
     ]
   },
-  "policy_issued_day": 20808,
-  "policy_sig": "56e5fb16f03b33e23d70aa55f70da31e50a752910dd15c2ab00e4befd05dd1315ac772e3cbe0540b94fc44242c3e7e2d8e882c94360427679114522a572c3e98"
+  "policy_issued_day": 20809,
+  "policy_sig": "12ce47e09b1ab5cb59715df3b68b3e098feeba5d37a9f9fb4e6c39a256db2ffd0c9604af1db166b0ed64f69943b85d3910e036a384acfcf85eda9cb24c74ba73"
 }
