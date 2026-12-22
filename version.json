@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T06:44:31Z",
-  "tag": "v2026.12.22-134224",
+  "updated_at": "2026-12-22T08:24:19Z",
+  "tag": "v2026.12.22-152144",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,30 +13,28 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.115",
+    "version": "0.1.116",
     "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-134224/NHClash-Windows-update.zip",
-    "sha256": "dfefe224841cbda01d105b7a69ff82cb2a85decb5db259287a2ed8196c9fb639",
-    "size": 85138966,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-152144/NHClash-Windows-update.zip",
+    "sha256": "940fddda772174bd041ee75a8d9221de1a5ea245a166ea761ce14b396e4403a9",
+    "size": 85138749,
     "notes": [
-      "Làng đêm: sửa lỗi kẹt Làng đêm 2 sau khi nâng công trình / nâng tường và tự đưa camera về Làng đêm 1 trước khi tìm trận, quét Tháp đồng hồ hoặc đi thuyền về.",
-      "Làng đêm: tối ưu thu Xe Tiên dược nhanh gọn và ổn định cả trước lẫn sau khi đánh trên mọi tỉ lệ 1:1..2,6:1, CloudPhone 480P/720P và VMOS 540P (bỏ véo thừa và kéo vọt).",
-      "Làng đêm: gộp Nâng công trình và Nâng tường vào chung 1 phiên mở bảng Thợ xây duy nhất (không đóng mở lặp 2 lần) và sửa lỗi bấm nâng tường chưa kịp tải đã thoát ra khi nhảy giữa 2 làng."
+      "Sửa lỗi không mở được hộp Xe Tiên dược Làng đêm trên Android và PC (né nút Túi Vật phẩm và chờ camera dừng hẳn quán tính trước khi bấm).",
+      "Tối ưu thao tác thu hoạch, quay về Làng đêm 1 và kiểm tra Xe Tiên dược gọn nhanh hơn trên mọi tỉ lệ (điện thoại, tablet, CloudPhone, VMOS, LDPlayer)."
     ]
   },
   "android": {
-    "version": "1.0.126",
-    "version_code": 127,
+    "version": "1.0.127",
+    "version_code": 128,
     "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-134224/NHClash-update.apk",
-    "sha256": "11d2c433d6b2c3631e35045f1cfd7e2a740cd46db7ef4dffb475d9bb1cf3e3c9",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.22-152144/NHClash-update.apk",
+    "sha256": "a7662cdda58478e29f0053afd6b74d1eb49df96ef2be64f8af9491b18469572c",
     "size": 31684950,
     "notes": [
-      "Làng đêm: sửa lỗi kẹt Làng đêm 2 sau khi nâng công trình / nâng tường và tự đưa camera về Làng đêm 1 trước khi tìm trận, quét Tháp đồng hồ hoặc đi thuyền về.",
-      "Làng đêm: tối ưu thu Xe Tiên dược nhanh gọn và ổn định cả trước lẫn sau khi đánh trên mọi tỉ lệ 1:1..2,6:1, CloudPhone 480P/720P và VMOS 540P (bỏ véo thừa và kéo vọt).",
-      "Làng đêm: gộp Nâng công trình và Nâng tường vào chung 1 phiên mở bảng Thợ xây duy nhất (không đóng mở lặp 2 lần) và sửa lỗi bấm nâng tường chưa kịp tải đã thoát ra khi nhảy giữa 2 làng."
+      "Sửa lỗi không mở được hộp Xe Tiên dược Làng đêm trên Android và PC (né nút Túi Vật phẩm và chờ camera dừng hẳn quán tính trước khi bấm).",
+      "Tối ưu thao tác thu hoạch, quay về Làng đêm 1 và kiểm tra Xe Tiên dược gọn nhanh hơn trên mọi tỉ lệ (điện thoại, tablet, CloudPhone, VMOS, LDPlayer)."
     ]
   },
   "policy_issued_day": 20809,
-  "policy_sig": "3becfdd9e1b064396bfbe8d6a660874be2036b9cf6a117c30898a4ecbf78113f9dc9c2c14e8dfeb4d21978084ca2bf938eb24cf244bfc533c19a0dd84c18ef21"
+  "policy_sig": "91ccd23a0c217fc3d8517b460bccbaa3db70ec7ec12d344865bfd36d7c4db9e93e604b5b46e6ca3879df7549c3bf61749e9276af9038dbb573be3a71739b002a"
 }
