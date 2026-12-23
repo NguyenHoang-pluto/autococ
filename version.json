@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T13:15:16Z",
-  "tag": "v2026.12.23-201320",
+  "updated_at": "2026-12-23T14:18:28Z",
+  "tag": "v2026.12.23-211600",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,32 +13,28 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.118",
-    "min_version": "",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.23-201320/NHClash-Windows-update.zip",
-    "sha256": "15fff4334922b134c6ac53c9bada624f88aede86865872c90a0e90153d562f12",
-    "size": 85162479,
+    "version": "0.1.119",
+    "min_version": "0.1.117",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.23-211600/NHClash-Windows-update.zip",
+    "sha256": "acf37a6b7bd00513548f90a0f40826f736dfe0e5e81832d7a8ba8591d6429c66",
+    "size": 85163576,
     "notes": [
-      "Tối ưu mạnh tốc độ cày Trò chơi Hội (PC & Android): tự chọn nhiệm vụ về đích nhanh nhất theo số điểm còn thiếu đến mốc 4.000 / 10.000đ.",
-      "Tăng tốc đầu hàng sớm khi đã đạt đủ chỉ tiêu sao, %, tài nguyên (kể cả nhiệm vụ cướp tổng) và rút gọn thời gian quét bảng 12 thẻ.",
-      "Chống đánh thừa trận: tự bấm thẳng nút xanh Thử thách mới khi hoàn thành, kiểm tra ngay sau rương Thưởng Sao / trận 3 sao 100%, tự dừng sạch tại mốc điểm.",
-      "Cải thiện nhận diện: hỗ trợ chữ số tài nguyên màu vàng Bánh Quy x2 (Clashmas), đọc chuẩn 4–6 sao bạc Làng đêm 2.0, vá bảng 4 hàng và chống nhầm nhiệm vụ giữa Làng đêm và Làng chính."
+      "Cải thiện tốc độ và độ ổn định nhận diện tài nguyên Làng chính, Kinh đô Hội trên mọi tỉ lệ khung hình (CloudPhone, VMOS, máy tính bảng).",
+      "Tối ưu hiệu năng xử lý hình ảnh đa tỉ lệ và tinh gọn dung lượng ứng dụng Android & Windows."
     ]
   },
   "android": {
-    "version": "1.0.129",
-    "version_code": 130,
-    "min_version_code": 0,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.23-201320/NHClash-update.apk",
-    "sha256": "5c9c76ce8b6c75d3ab44dd2d696a1e7d0d923082a364a8eb4f60ed4967a1654a",
-    "size": 31697462,
+    "version": "1.0.130",
+    "version_code": 131,
+    "min_version_code": 129,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.23-211600/NHClash-update.apk",
+    "sha256": "debbf3cf4b573cf70d01f54961810f1da2ec0fda9a738dbf9a01c532c4264160",
+    "size": 31705717,
     "notes": [
-      "Tối ưu mạnh tốc độ cày Trò chơi Hội (PC & Android): tự chọn nhiệm vụ về đích nhanh nhất theo số điểm còn thiếu đến mốc 4.000 / 10.000đ.",
-      "Tăng tốc đầu hàng sớm khi đã đạt đủ chỉ tiêu sao, %, tài nguyên (kể cả nhiệm vụ cướp tổng) và rút gọn thời gian quét bảng 12 thẻ.",
-      "Chống đánh thừa trận: tự bấm thẳng nút xanh Thử thách mới khi hoàn thành, kiểm tra ngay sau rương Thưởng Sao / trận 3 sao 100%, tự dừng sạch tại mốc điểm.",
-      "Cải thiện nhận diện: hỗ trợ chữ số tài nguyên màu vàng Bánh Quy x2 (Clashmas), đọc chuẩn 4–6 sao bạc Làng đêm 2.0, vá bảng 4 hàng và chống nhầm nhiệm vụ giữa Làng đêm và Làng chính."
+      "Cải thiện tốc độ và độ ổn định nhận diện tài nguyên Làng chính, Kinh đô Hội trên mọi tỉ lệ khung hình (CloudPhone, VMOS, máy tính bảng).",
+      "Tối ưu hiệu năng xử lý hình ảnh đa tỉ lệ và tinh gọn dung lượng ứng dụng Android & Windows."
     ]
   },
   "policy_issued_day": 20810,
-  "policy_sig": "f579417bbf04c251e71b1a2e333b3f86678859bc814cf646c1061fe75e6940b111082a77c652e0f3409edf8c2b354eadaa19220fe168953b1a169443d0d18eda"
+  "policy_sig": "2ab58b42ade0e6b9b697eadf57f353af10c461565ccd6a40e0c7d847c620fbe927c75b6dde4028b1fadd38d487acf29a0913f6b47ad52a449fa746df93ea3c43"
 }
