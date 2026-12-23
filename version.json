@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T14:18:28Z",
-  "tag": "v2026.12.23-211600",
+  "updated_at": "2026-12-23T17:08:22Z",
+  "tag": "v2026.12.24-000605",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,28 +13,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.119",
+    "version": "0.1.120",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.23-211600/NHClash-Windows-update.zip",
-    "sha256": "acf37a6b7bd00513548f90a0f40826f736dfe0e5e81832d7a8ba8591d6429c66",
-    "size": 85163576,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.24-000605/NHClash-Windows-update.zip",
+    "sha256": "9016fb2215f78b8020dfd265d0b219488ab39184b6614079a20e5b0e774b2a7d",
+    "size": 85171179,
     "notes": [
-      "Cải thiện tốc độ và độ ổn định nhận diện tài nguyên Làng chính, Kinh đô Hội trên mọi tỉ lệ khung hình (CloudPhone, VMOS, máy tính bảng).",
-      "Tối ưu hiệu năng xử lý hình ảnh đa tỉ lệ và tinh gọn dung lượng ứng dụng Android & Windows."
+      "Làng đêm: sửa triệt để lỗi ngừng thu Xe Tiên dược và nâng tường khi chạy nhiều trận liên tiếp (phân biệt kho đầy 100% với mức 90%, chống nhận nhầm kho dầu tím ở Làng đêm 2).",
+      "Làng đêm: ưu tiên nâng tường bằng Dầu tím khi kho dầu đầy / bật nâng tường sau thu dầu để xả kho rồi quay lại thu xe ngay, tự chuyển sang Vàng khi hết tường Dầu.",
+      "Làng đêm: ổn định đọc tài nguyên sau thu xe, chống chọn nhầm công trình khi bỏ chọn ở Làng đêm 2, tối ưu nâng tường loạt, nhận diện hộp Xe Tiên dược 480P/540P/CloudPhone và thả Anh hùng trước khi farm dầu."
     ]
   },
   "android": {
-    "version": "1.0.130",
-    "version_code": 131,
+    "version": "1.0.131",
+    "version_code": 132,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.23-211600/NHClash-update.apk",
-    "sha256": "debbf3cf4b573cf70d01f54961810f1da2ec0fda9a738dbf9a01c532c4264160",
-    "size": 31705717,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.24-000605/NHClash-update.apk",
+    "sha256": "d420cd744f4cdac79fb1a3134cdfdd103520bb2a707e639b3c022194763e301d",
+    "size": 31709813,
     "notes": [
-      "Cải thiện tốc độ và độ ổn định nhận diện tài nguyên Làng chính, Kinh đô Hội trên mọi tỉ lệ khung hình (CloudPhone, VMOS, máy tính bảng).",
-      "Tối ưu hiệu năng xử lý hình ảnh đa tỉ lệ và tinh gọn dung lượng ứng dụng Android & Windows."
+      "Làng đêm: sửa triệt để lỗi ngừng thu Xe Tiên dược và nâng tường khi chạy nhiều trận liên tiếp (phân biệt kho đầy 100% với mức 90%, chống nhận nhầm kho dầu tím ở Làng đêm 2).",
+      "Làng đêm: ưu tiên nâng tường bằng Dầu tím khi kho dầu đầy / bật nâng tường sau thu dầu để xả kho rồi quay lại thu xe ngay, tự chuyển sang Vàng khi hết tường Dầu.",
+      "Làng đêm: ổn định đọc tài nguyên sau thu xe, chống chọn nhầm công trình khi bỏ chọn ở Làng đêm 2, tối ưu nâng tường loạt, nhận diện hộp Xe Tiên dược 480P/540P/CloudPhone và thả Anh hùng trước khi farm dầu."
     ]
   },
-  "policy_issued_day": 20810,
-  "policy_sig": "2ab58b42ade0e6b9b697eadf57f353af10c461565ccd6a40e0c7d847c620fbe927c75b6dde4028b1fadd38d487acf29a0913f6b47ad52a449fa746df93ea3c43"
+  "policy_issued_day": 20811,
+  "policy_sig": "911ecf70722ea2c12f4e5fd061592f719ce14877bff464ff3635e81267fd798c24f00dc265f1f6b3f05d5c2cec5ac21598d7078d136a9e7b8d82dc892e76d219"
 }
