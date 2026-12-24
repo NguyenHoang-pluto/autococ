@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T17:08:22Z",
-  "tag": "v2026.12.24-000605",
+  "updated_at": "2026-12-24T05:45:41Z",
+  "tag": "v2026.12.24-124335",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,30 +13,30 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.120",
+    "version": "0.1.121",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.24-000605/NHClash-Windows-update.zip",
-    "sha256": "9016fb2215f78b8020dfd265d0b219488ab39184b6614079a20e5b0e774b2a7d",
-    "size": 85171179,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.24-124335/NHClash-Windows-update.zip",
+    "sha256": "e01c71741740ed4b5b4f4c1e6dc5d2aeed8e46f2cb2ec23193cd39f0ba60bc12",
+    "size": 85177608,
     "notes": [
-      "Làng đêm: sửa triệt để lỗi ngừng thu Xe Tiên dược và nâng tường khi chạy nhiều trận liên tiếp (phân biệt kho đầy 100% với mức 90%, chống nhận nhầm kho dầu tím ở Làng đêm 2).",
-      "Làng đêm: ưu tiên nâng tường bằng Dầu tím khi kho dầu đầy / bật nâng tường sau thu dầu để xả kho rồi quay lại thu xe ngay, tự chuyển sang Vàng khi hết tường Dầu.",
-      "Làng đêm: ổn định đọc tài nguyên sau thu xe, chống chọn nhầm công trình khi bỏ chọn ở Làng đêm 2, tối ưu nâng tường loạt, nhận diện hộp Xe Tiên dược 480P/540P/CloudPhone và thả Anh hùng trước khi farm dầu."
+      "Làng đêm: sửa lỗi Tháp đồng hồ đã bấm trước đó gây lỗi nâng cấp phía sau và kẹt camera góc 3 giờ khi phóng to (chụm thu nhỏ mượt hơn trên CloudPhone 10-15 FPS, tự bỏ chọn an toàn không chọn nhầm tường, kéo 4 hướng cân tâm và bỏ qua nhanh khi đang hồi chiêu).",
+      "Làng đêm (nâng tường): sửa lỗi chạm trượt sang công trình bên cạnh gây hủy 'giá/tài nguyên xác nhận không khớp' — tự đóng hộp công trình, căn ổn định dòng tường và bấm đúng tâm dòng trước khi nâng.",
+      "CloudPhone / VMOS (mọi tỉ lệ 1:1..2,6:1): cải thiện nâng tường liên tiếp lượt 2+, ổn định đọc thanh tài nguyên, thợ xây, bảng giá, nút nâng tường trên màn hình tối/ấm/lạnh và cảnh báo rõ khi dán nhầm ký tự key (0/1/8/9)."
     ]
   },
   "android": {
-    "version": "1.0.131",
-    "version_code": 132,
+    "version": "1.0.132",
+    "version_code": 133,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.24-000605/NHClash-update.apk",
-    "sha256": "d420cd744f4cdac79fb1a3134cdfdd103520bb2a707e639b3c022194763e301d",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.24-124335/NHClash-update.apk",
+    "sha256": "4cbbf3b86c51c7b1e1056f8099e5438b5286f8d5032f0c170af8dcf8f992f6f7",
     "size": 31709813,
     "notes": [
-      "Làng đêm: sửa triệt để lỗi ngừng thu Xe Tiên dược và nâng tường khi chạy nhiều trận liên tiếp (phân biệt kho đầy 100% với mức 90%, chống nhận nhầm kho dầu tím ở Làng đêm 2).",
-      "Làng đêm: ưu tiên nâng tường bằng Dầu tím khi kho dầu đầy / bật nâng tường sau thu dầu để xả kho rồi quay lại thu xe ngay, tự chuyển sang Vàng khi hết tường Dầu.",
-      "Làng đêm: ổn định đọc tài nguyên sau thu xe, chống chọn nhầm công trình khi bỏ chọn ở Làng đêm 2, tối ưu nâng tường loạt, nhận diện hộp Xe Tiên dược 480P/540P/CloudPhone và thả Anh hùng trước khi farm dầu."
+      "Làng đêm: sửa lỗi Tháp đồng hồ đã bấm trước đó gây lỗi nâng cấp phía sau và kẹt camera góc 3 giờ khi phóng to (chụm thu nhỏ mượt hơn trên CloudPhone 10-15 FPS, tự bỏ chọn an toàn không chọn nhầm tường, kéo 4 hướng cân tâm và bỏ qua nhanh khi đang hồi chiêu).",
+      "Làng đêm (nâng tường): sửa lỗi chạm trượt sang công trình bên cạnh gây hủy 'giá/tài nguyên xác nhận không khớp' — tự đóng hộp công trình, căn ổn định dòng tường và bấm đúng tâm dòng trước khi nâng.",
+      "CloudPhone / VMOS (mọi tỉ lệ 1:1..2,6:1): cải thiện nâng tường liên tiếp lượt 2+, ổn định đọc thanh tài nguyên, thợ xây, bảng giá, nút nâng tường trên màn hình tối/ấm/lạnh và cảnh báo rõ khi dán nhầm ký tự key (0/1/8/9)."
     ]
   },
   "policy_issued_day": 20811,
-  "policy_sig": "911ecf70722ea2c12f4e5fd061592f719ce14877bff464ff3635e81267fd798c24f00dc265f1f6b3f05d5c2cec5ac21598d7078d136a9e7b8d82dc892e76d219"
+  "policy_sig": "602527c75e132c4a8ed9bd232f6561b7f3044141ceb3a5f98a7d8697b271b71c7912853fc73014e638593dd1129876692e3933eb83855b0b0d96b3911d482836"
 }
