@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T02:02:43Z",
-  "tag": "v2026.12.25-090014",
+  "updated_at": "2026-12-26T04:48:10Z",
+  "tag": "v2026.12.26-114623",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -13,31 +13,33 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.122",
+    "version": "0.1.123",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.25-090014/NHClash-Windows-update.zip",
-    "sha256": "c37a9c185df9f2ae6cecbbcbcaf9777daa09f13a63582bd7f2cabc002f080619",
-    "size": 90016295,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.26-114623/NHClash-Windows-update.zip",
+    "sha256": "2e65b0b5b0652bfa286b236b287d88f3d9535cb68d6ba210ec4c6e40457c1e93",
+    "size": 90631582,
     "notes": [
-      "Đa tài khoản: thêm tự động chuyển tài khoản khi kho tài nguyên Làng đêm đầy cả Vàng và Dầu tím (tự thử nâng công trình/tường xả kho trước khi đổi, đồng bộ PC & Android).",
-      "Telegram: sửa lỗi không đọc thông tin & trận đánh Làng đêm — nay hiển thị đầy đủ kho Vàng/Dầu (% đầy), Thưởng sao, Thợ/Phòng thí nghiệm, báo từng trận thắng/farm dầu & Xe Tiên dược.",
-      "Telegram: nâng cấp hàng loạt tính năng mới — Trung tâm Làng đêm (/bb), Lịch sử trận (/battles), Bật/Tắt nhanh cài đặt (/toggles), Đổi tài khoản ngay (/switch), Hẹn giờ dừng & báo cáo định kỳ (/timer), Xuất mã NHC1 (/export), thêm chế độ Luồng chạy/Việc hằng ngày & cập nhật tin nhắn tại chỗ mượt mà hơn."
+      "Kinh đô Hội: sửa lỗi không tìm thấy Khinh khí cầu sau khi mở lại game trên CloudPhone và chịu được huy hiệu đỏ Đột kích cuối tuần.",
+      "Kinh đô Hội: sửa triệt để lỗi không bấm vào Đỉnh núi Kinh đô (nhà đầu tiên) và báo nhầm hết suất 50 người trên quận đã phá 100%, gia cố thả quân 24 điểm trên mọi tỉ lệ.",
+      "Đa tài khoản: chống trôi quán tính khi cuộn danh sách trên CloudPhone, hỗ trợ lùi nhiều nhịp, quét ngược từ đáy lên đỉnh và thử mở lại bảng 1 lần để không bỏ sót tài khoản.",
+      "Việc hằng ngày: gỡ bỏ mục thu Hòm Ngọc (+25 Ngọc) và cập nhật biểu tượng bước Hằng ngày trong Luồng chạy."
     ]
   },
   "android": {
-    "version": "1.0.133",
-    "version_code": 134,
+    "version": "1.0.134",
+    "version_code": 135,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.25-090014/NHClash-update.apk",
-    "sha256": "e14d7c77725f0c1745796bf7518338ff586da9ae1b20d7334e12f6c83e186fff",
-    "size": 31746733,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.26-114623/NHClash-update.apk",
+    "sha256": "ff67a0bfaa533856fe9d0c2ecdb17488d2f235e24c870c60c58b1bf37ab5910c",
+    "size": 32072315,
     "notes": [
-      "Đa tài khoản: thêm tự động chuyển tài khoản khi kho tài nguyên Làng đêm đầy cả Vàng và Dầu tím (tự thử nâng công trình/tường xả kho trước khi đổi, đồng bộ PC & Android).",
-      "Telegram: sửa lỗi không đọc thông tin & trận đánh Làng đêm — nay hiển thị đầy đủ kho Vàng/Dầu (% đầy), Thưởng sao, Thợ/Phòng thí nghiệm, báo từng trận thắng/farm dầu & Xe Tiên dược.",
-      "Telegram: nâng cấp hàng loạt tính năng mới — Trung tâm Làng đêm (/bb), Lịch sử trận (/battles), Bật/Tắt nhanh cài đặt (/toggles), Đổi tài khoản ngay (/switch), Hẹn giờ dừng & báo cáo định kỳ (/timer), Xuất mã NHC1 (/export), thêm chế độ Luồng chạy/Việc hằng ngày & cập nhật tin nhắn tại chỗ mượt mà hơn."
+      "Kinh đô Hội: sửa lỗi không tìm thấy Khinh khí cầu sau khi mở lại game trên CloudPhone và chịu được huy hiệu đỏ Đột kích cuối tuần.",
+      "Kinh đô Hội: sửa triệt để lỗi không bấm vào Đỉnh núi Kinh đô (nhà đầu tiên) và báo nhầm hết suất 50 người trên quận đã phá 100%, gia cố thả quân 24 điểm trên mọi tỉ lệ.",
+      "Đa tài khoản: chống trôi quán tính khi cuộn danh sách trên CloudPhone, hỗ trợ lùi nhiều nhịp, quét ngược từ đáy lên đỉnh và thử mở lại bảng 1 lần để không bỏ sót tài khoản.",
+      "Việc hằng ngày: gỡ bỏ mục thu Hòm Ngọc (+25 Ngọc) và cập nhật biểu tượng bước Hằng ngày trong Luồng chạy."
     ]
   },
-  "policy_issued_day": 20812,
-  "policy_sig": "90c44451d4eb8fecd14cf33dac6a3deb69bfb974b27cab470e122aec217ba46d57e2587f888d3f90a58995db6823d79c967bbeb7f6f87cf9fac20a4970ac196f",
-  "release_sig": "5fa46bc7b0788494ce237361d2f84d7980cd05ee1b5ec07fad9ea1a05fa9d9903cb85f3b4c49e81251528092bdce9fa659175f7951c81d1d4f8e7113ec68f981"
+  "policy_issued_day": 20813,
+  "policy_sig": "bdcad586f16d0de2ae47ada35fac2e099a667219b78a8781b622e1e6ee7519d36c66446a1edc0e39f3b361f13723c29dbc6f2ee42fa320b3f57ff6356bf421c1",
+  "release_sig": "4afe14eb99ba1aea602f9a395044407101995466f9b3bc38766122224886e56b15625192e392c6386a4100ac0b237b3306177d75656fd719f7387e3118fdee7f"
 }
