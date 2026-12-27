@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T04:48:10Z",
-  "tag": "v2026.12.26-114623",
+  "updated_at": "2026-12-27T05:10:49Z",
+  "tag": "v2026.12.27-120810",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -14,33 +14,33 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.123",
+    "version": "0.1.124",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.26-114623/NHClash-Windows-update.zip",
-    "sha256": "2e65b0b5b0652bfa286b236b287d88f3d9535cb68d6ba210ec4c6e40457c1e93",
-    "size": 90631582,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-120810/NHClash-Windows-update.zip",
+    "sha256": "03ad52c834c07be7f0bdc0c4244aa09100402c0bf22d62e518d1111bb4a9e4a0",
+    "size": 90675541,
     "notes": [
-      "Kinh đô Hội: sửa lỗi không tìm thấy Khinh khí cầu sau khi mở lại game trên CloudPhone và chịu được huy hiệu đỏ Đột kích cuối tuần.",
-      "Kinh đô Hội: sửa triệt để lỗi không bấm vào Đỉnh núi Kinh đô (nhà đầu tiên) và báo nhầm hết suất 50 người trên quận đã phá 100%, gia cố thả quân 24 điểm trên mọi tỉ lệ.",
-      "Đa tài khoản: chống trôi quán tính khi cuộn danh sách trên CloudPhone, hỗ trợ lùi nhiều nhịp, quét ngược từ đáy lên đỉnh và thử mở lại bảng 1 lần để không bỏ sót tài khoản.",
-      "Việc hằng ngày: gỡ bỏ mục thu Hòm Ngọc (+25 Ngọc) và cập nhật biểu tượng bước Hằng ngày trong Luồng chạy."
+      "Tự đọc tên tài khoản thật và cấp Nhà Chính (TH) trên cả Android/CloudPhone lẫn Windows, tự đọc lại tên từ ảnh thẻ đã lưu mà không cần quét lại game.",
+      "Hoàn thiện Bảng tổng quan Sức khỏe Dàn Acc đầy đủ Làng chính, Làng đêm, Quặng, Thợ xây rảnh, Lab/Pet rảnh, 5 sao Quặng, Trò chơi Hội, Đột kích Kinh đô kèm nút Sao chép và Xuất CSV.",
+      "Telegram /accounts: bổ sung phân trang đầy đủ (10 acc/trang cho Dàn Acc, 12 nút/trang cho Nhảy tới TK và Bật/Tắt TK, giữ nguyên trang khi bật/tắt) để hiển thị hết toàn bộ tài khoản.",
+      "Cảnh báo nhiệt độ thiết bị Telegram: đọc cảm biến phần cứng thật trên PC và lọc ngưỡng vật lý pin trên Android, sửa triệt để lỗi báo nóng ảo 90 độ C."
     ]
   },
   "android": {
-    "version": "1.0.134",
-    "version_code": 135,
+    "version": "1.0.135",
+    "version_code": 136,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.26-114623/NHClash-update.apk",
-    "sha256": "ff67a0bfaa533856fe9d0c2ecdb17488d2f235e24c870c60c58b1bf37ab5910c",
-    "size": 32072315,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-120810/NHClash-update.apk",
+    "sha256": "e5e42bc4fee67dc31b91188e05b89016e76b3ad3f2a7d636e0da70c45e5bae7d",
+    "size": 32080563,
     "notes": [
-      "Kinh đô Hội: sửa lỗi không tìm thấy Khinh khí cầu sau khi mở lại game trên CloudPhone và chịu được huy hiệu đỏ Đột kích cuối tuần.",
-      "Kinh đô Hội: sửa triệt để lỗi không bấm vào Đỉnh núi Kinh đô (nhà đầu tiên) và báo nhầm hết suất 50 người trên quận đã phá 100%, gia cố thả quân 24 điểm trên mọi tỉ lệ.",
-      "Đa tài khoản: chống trôi quán tính khi cuộn danh sách trên CloudPhone, hỗ trợ lùi nhiều nhịp, quét ngược từ đáy lên đỉnh và thử mở lại bảng 1 lần để không bỏ sót tài khoản.",
-      "Việc hằng ngày: gỡ bỏ mục thu Hòm Ngọc (+25 Ngọc) và cập nhật biểu tượng bước Hằng ngày trong Luồng chạy."
+      "Tự đọc tên tài khoản thật và cấp Nhà Chính (TH) trên cả Android/CloudPhone lẫn Windows, tự đọc lại tên từ ảnh thẻ đã lưu mà không cần quét lại game.",
+      "Hoàn thiện Bảng tổng quan Sức khỏe Dàn Acc đầy đủ Làng chính, Làng đêm, Quặng, Thợ xây rảnh, Lab/Pet rảnh, 5 sao Quặng, Trò chơi Hội, Đột kích Kinh đô kèm nút Sao chép và Xuất CSV.",
+      "Telegram /accounts: bổ sung phân trang đầy đủ (10 acc/trang cho Dàn Acc, 12 nút/trang cho Nhảy tới TK và Bật/Tắt TK, giữ nguyên trang khi bật/tắt) để hiển thị hết toàn bộ tài khoản.",
+      "Cảnh báo nhiệt độ thiết bị Telegram: đọc cảm biến phần cứng thật trên PC và lọc ngưỡng vật lý pin trên Android, sửa triệt để lỗi báo nóng ảo 90 độ C."
     ]
   },
-  "policy_issued_day": 20813,
-  "policy_sig": "1005d89a15cc0a3eaf1f132451386efcabf202d6519933dec463cc34019511e8ef4dd4ab7e08f59026417439da692c17078b09b1ba2fc87ca3d58b90db6d7805",
-  "release_sig": "bfe0feb40151695d2c3f0ece8ddd1a5ab43834d435fb287e97802667971b30748b3b46229fe7aa43b5e46b0424baf1ab2e3f476fd33699343a471bb3db1fc6aa"
+  "policy_issued_day": 20814,
+  "policy_sig": "285e46a0eae6cba7f16274999ec4b8696193735d19a12446863b59974487e1393e25612c01886b959a2ae2dafad8bc4a6d1763913ebb8bb3fbf45a0a024481a3",
+  "release_sig": "d1aef11128a14b993342c44e5cae874428d69f46e41e9be3122d9db770ed97397c84775ad809b9a8b2d468ac9196515230304cd9b40eb23b398fd205cebd5e87"
 }
