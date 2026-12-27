@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T05:10:49Z",
-  "tag": "v2026.12.27-120810",
+  "updated_at": "2026-12-27T06:32:03Z",
+  "tag": "v2026.12.27-132900",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -14,33 +14,31 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.124",
+    "version": "0.1.125",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-120810/NHClash-Windows-update.zip",
-    "sha256": "03ad52c834c07be7f0bdc0c4244aa09100402c0bf22d62e518d1111bb4a9e4a0",
-    "size": 90675541,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-132900/NHClash-Windows-update.zip",
+    "sha256": "560e0e13b2b03374f9571617f0310e166b088b773871a8efff685a79c969363a",
+    "size": 90672173,
     "notes": [
-      "Tự đọc tên tài khoản thật và cấp Nhà Chính (TH) trên cả Android/CloudPhone lẫn Windows, tự đọc lại tên từ ảnh thẻ đã lưu mà không cần quét lại game.",
-      "Hoàn thiện Bảng tổng quan Sức khỏe Dàn Acc đầy đủ Làng chính, Làng đêm, Quặng, Thợ xây rảnh, Lab/Pet rảnh, 5 sao Quặng, Trò chơi Hội, Đột kích Kinh đô kèm nút Sao chép và Xuất CSV.",
-      "Telegram /accounts: bổ sung phân trang đầy đủ (10 acc/trang cho Dàn Acc, 12 nút/trang cho Nhảy tới TK và Bật/Tắt TK, giữ nguyên trang khi bật/tắt) để hiển thị hết toàn bộ tài khoản.",
-      "Cảnh báo nhiệt độ thiết bị Telegram: đọc cảm biến phần cứng thật trên PC và lọc ngưỡng vật lý pin trên Android, sửa triệt để lỗi báo nóng ảo 90 độ C."
+      "Đa tài khoản: khôi phục tốc độ quét và đổi tài khoản nhanh như nguyên bản (0ms trễ), đồng thời khắc phục lỗi báo cuộn quá tay lặp lại trên màn hình 1920x1080 và CloudPhone.",
+      "Đọc tên từ thẻ tài khoản: lọc sạch biểu tượng màu trước khi nhận diện chữ (hết lỗi dính ký tự đầu như AVN#), tự sửa tên lỗi cũ và điền chuẩn tên làng cùng cấp Nhà Chính (TH).",
+      "Nâng cấp giao diện Đa tài khoản: thẻ ảnh trắng trải dài toàn chiều ngang sắc nét kèm huy hiệu TH, và tô hiệu ứng chuyển sắc đa màu nổi bật cho tên từng tài khoản."
     ]
   },
   "android": {
-    "version": "1.0.135",
-    "version_code": 136,
+    "version": "1.0.136",
+    "version_code": 137,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-120810/NHClash-update.apk",
-    "sha256": "e5e42bc4fee67dc31b91188e05b89016e76b3ad3f2a7d636e0da70c45e5bae7d",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-132900/NHClash-update.apk",
+    "sha256": "8dff5b454d1e6ff3a17707bf73e27ad69332ac3592cea764f021692803a3e5bb",
     "size": 32080563,
     "notes": [
-      "Tự đọc tên tài khoản thật và cấp Nhà Chính (TH) trên cả Android/CloudPhone lẫn Windows, tự đọc lại tên từ ảnh thẻ đã lưu mà không cần quét lại game.",
-      "Hoàn thiện Bảng tổng quan Sức khỏe Dàn Acc đầy đủ Làng chính, Làng đêm, Quặng, Thợ xây rảnh, Lab/Pet rảnh, 5 sao Quặng, Trò chơi Hội, Đột kích Kinh đô kèm nút Sao chép và Xuất CSV.",
-      "Telegram /accounts: bổ sung phân trang đầy đủ (10 acc/trang cho Dàn Acc, 12 nút/trang cho Nhảy tới TK và Bật/Tắt TK, giữ nguyên trang khi bật/tắt) để hiển thị hết toàn bộ tài khoản.",
-      "Cảnh báo nhiệt độ thiết bị Telegram: đọc cảm biến phần cứng thật trên PC và lọc ngưỡng vật lý pin trên Android, sửa triệt để lỗi báo nóng ảo 90 độ C."
+      "Đa tài khoản: khôi phục tốc độ quét và đổi tài khoản nhanh như nguyên bản (0ms trễ), đồng thời khắc phục lỗi báo cuộn quá tay lặp lại trên màn hình 1920x1080 và CloudPhone.",
+      "Đọc tên từ thẻ tài khoản: lọc sạch biểu tượng màu trước khi nhận diện chữ (hết lỗi dính ký tự đầu như AVN#), tự sửa tên lỗi cũ và điền chuẩn tên làng cùng cấp Nhà Chính (TH).",
+      "Nâng cấp giao diện Đa tài khoản: thẻ ảnh trắng trải dài toàn chiều ngang sắc nét kèm huy hiệu TH, và tô hiệu ứng chuyển sắc đa màu nổi bật cho tên từng tài khoản."
     ]
   },
   "policy_issued_day": 20814,
-  "policy_sig": "285e46a0eae6cba7f16274999ec4b8696193735d19a12446863b59974487e1393e25612c01886b959a2ae2dafad8bc4a6d1763913ebb8bb3fbf45a0a024481a3",
-  "release_sig": "d1aef11128a14b993342c44e5cae874428d69f46e41e9be3122d9db770ed97397c84775ad809b9a8b2d468ac9196515230304cd9b40eb23b398fd205cebd5e87"
+  "policy_sig": "5e1963e479f7e14d378c25be307f778a662a2bd512b76a9ff18ebaf57c9d243183574569415fa449e1daad31a49c4448262d08e435767d3ce384030f6f8fd71a",
+  "release_sig": "32902632eb7db9f350e4c129fcf2b73fb56a27f05297b0843fbd8eaffe2a8e42b9648386e06aca7146636c06d5231b19371eb45e9e5ba069d4ccc47d76fc9f52"
 }
