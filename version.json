@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T06:32:03Z",
-  "tag": "v2026.12.27-132900",
+  "updated_at": "2026-12-27T10:56:26Z",
+  "tag": "v2026.12.27-175359",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -14,31 +14,31 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.125",
+    "version": "0.1.126",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-132900/NHClash-Windows-update.zip",
-    "sha256": "560e0e13b2b03374f9571617f0310e166b088b773871a8efff685a79c969363a",
-    "size": 90672173,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-175359/NHClash-Windows-update.zip",
+    "sha256": "c927a0fa148e5dde7339e37bd096c5e23a4c8e6268922a78db4853ee14e24938",
+    "size": 90902850,
     "notes": [
-      "Đa tài khoản: khôi phục tốc độ quét và đổi tài khoản nhanh như nguyên bản (0ms trễ), đồng thời khắc phục lỗi báo cuộn quá tay lặp lại trên màn hình 1920x1080 và CloudPhone.",
-      "Đọc tên từ thẻ tài khoản: lọc sạch biểu tượng màu trước khi nhận diện chữ (hết lỗi dính ký tự đầu như AVN#), tự sửa tên lỗi cũ và điền chuẩn tên làng cùng cấp Nhà Chính (TH).",
-      "Nâng cấp giao diện Đa tài khoản: thẻ ảnh trắng trải dài toàn chiều ngang sắc nét kèm huy hiệu TH, và tô hiệu ứng chuyển sắc đa màu nổi bật cho tên từng tài khoản."
+      "Trợ lý AI (NHClash): thêm biểu tượng nổi logo NHClash kéo thả tự do, gợi ý tức thì khi gõ, trả lời đầy đủ kèm nút bấm mở hướng dẫn thiết lập từng bước trực tiếp trên màn hình, giao diện màu pastel-aurora tươi sáng dễ nhìn.",
+      "Trợ lý AI: bổ sung hơn 100 chủ đề hướng dẫn kèm trọn bộ câu hỏi kết hợp Đa tài khoản với mọi chế độ (Farm Làng chính, Treo tường Làng đêm + Xe dầu chế độ Đánh lấy sao, Đóng góp, Việc hằng ngày 0 Ngọc, Rush Hall 6, Đánh 3 Sao AI, Luồng chạy, Tự nâng cấp).",
+      "Đa tài khoản (CloudPhone & Android/PC): tối ưu tốc độ quét giữ mượt ổn định từ tài khoản 1 đến 50+ (hết lag sau 10 tài khoản đầu), khắc phục triệt để lỗi đọc thiếu 18/20 tài khoản do trễ khung hình, thẻ cắt mép hoặc trượt quán tính trên CloudPhone."
     ]
   },
   "android": {
-    "version": "1.0.136",
-    "version_code": 137,
+    "version": "1.0.137",
+    "version_code": 138,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-132900/NHClash-update.apk",
-    "sha256": "8dff5b454d1e6ff3a17707bf73e27ad69332ac3592cea764f021692803a3e5bb",
-    "size": 32080563,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-175359/NHClash-update.apk",
+    "sha256": "e1522934b03ad467f3fa33dcba9a52657c4374943b2a36d7ee36788b0fca2bc1",
+    "size": 32162483,
     "notes": [
-      "Đa tài khoản: khôi phục tốc độ quét và đổi tài khoản nhanh như nguyên bản (0ms trễ), đồng thời khắc phục lỗi báo cuộn quá tay lặp lại trên màn hình 1920x1080 và CloudPhone.",
-      "Đọc tên từ thẻ tài khoản: lọc sạch biểu tượng màu trước khi nhận diện chữ (hết lỗi dính ký tự đầu như AVN#), tự sửa tên lỗi cũ và điền chuẩn tên làng cùng cấp Nhà Chính (TH).",
-      "Nâng cấp giao diện Đa tài khoản: thẻ ảnh trắng trải dài toàn chiều ngang sắc nét kèm huy hiệu TH, và tô hiệu ứng chuyển sắc đa màu nổi bật cho tên từng tài khoản."
+      "Trợ lý AI (NHClash): thêm biểu tượng nổi logo NHClash kéo thả tự do, gợi ý tức thì khi gõ, trả lời đầy đủ kèm nút bấm mở hướng dẫn thiết lập từng bước trực tiếp trên màn hình, giao diện màu pastel-aurora tươi sáng dễ nhìn.",
+      "Trợ lý AI: bổ sung hơn 100 chủ đề hướng dẫn kèm trọn bộ câu hỏi kết hợp Đa tài khoản với mọi chế độ (Farm Làng chính, Treo tường Làng đêm + Xe dầu chế độ Đánh lấy sao, Đóng góp, Việc hằng ngày 0 Ngọc, Rush Hall 6, Đánh 3 Sao AI, Luồng chạy, Tự nâng cấp).",
+      "Đa tài khoản (CloudPhone & Android/PC): tối ưu tốc độ quét giữ mượt ổn định từ tài khoản 1 đến 50+ (hết lag sau 10 tài khoản đầu), khắc phục triệt để lỗi đọc thiếu 18/20 tài khoản do trễ khung hình, thẻ cắt mép hoặc trượt quán tính trên CloudPhone."
     ]
   },
   "policy_issued_day": 20814,
-  "policy_sig": "5e1963e479f7e14d378c25be307f778a662a2bd512b76a9ff18ebaf57c9d243183574569415fa449e1daad31a49c4448262d08e435767d3ce384030f6f8fd71a",
-  "release_sig": "32902632eb7db9f350e4c129fcf2b73fb56a27f05297b0843fbd8eaffe2a8e42b9648386e06aca7146636c06d5231b19371eb45e9e5ba069d4ccc47d76fc9f52"
+  "policy_sig": "520329a414a9b75082024be8af7260bb61207b05dc5449c3876036d97e7c2c14b7bb55e0c1f7f76edb3e482d3d65868b0f8892c824156c698a0766bdb2765f2b",
+  "release_sig": "7e1f7c42928317756da4eb2554c9e9f1c8014da61196be2f74fc5293b99e5776bb86861d949bfe51870760a2651cd42a80d778eb8f8d06447a6aeb1c33abee64"
 }
