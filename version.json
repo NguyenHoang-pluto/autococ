@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T10:56:26Z",
-  "tag": "v2026.12.27-175359",
+  "updated_at": "2027-01-01T13:55:13Z",
+  "tag": "v2027.01.01-205233",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -15,31 +15,33 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.126",
+    "version": "0.1.127",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-175359/NHClash-Windows-update.zip",
-    "sha256": "c927a0fa148e5dde7339e37bd096c5e23a4c8e6268922a78db4853ee14e24938",
-    "size": 90902850,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.01-205233/NHClash-Windows-update.zip",
+    "sha256": "8d710400b0e6b8bd6823878e5ce53c419a02379ec399631a98fb76fb088354c7",
+    "size": 91807303,
     "notes": [
-      "Trợ lý AI (NHClash): thêm biểu tượng nổi logo NHClash kéo thả tự do, gợi ý tức thì khi gõ, trả lời đầy đủ kèm nút bấm mở hướng dẫn thiết lập từng bước trực tiếp trên màn hình, giao diện màu pastel-aurora tươi sáng dễ nhìn.",
-      "Trợ lý AI: bổ sung hơn 100 chủ đề hướng dẫn kèm trọn bộ câu hỏi kết hợp Đa tài khoản với mọi chế độ (Farm Làng chính, Treo tường Làng đêm + Xe dầu chế độ Đánh lấy sao, Đóng góp, Việc hằng ngày 0 Ngọc, Rush Hall 6, Đánh 3 Sao AI, Luồng chạy, Tự nâng cấp).",
-      "Đa tài khoản (CloudPhone & Android/PC): tối ưu tốc độ quét giữ mượt ổn định từ tài khoản 1 đến 50+ (hết lag sau 10 tài khoản đầu), khắc phục triệt để lỗi đọc thiếu 18/20 tài khoản do trễ khung hình, thẻ cắt mép hoặc trượt quán tính trên CloudPhone."
+      "Làng chính (Windows & Android): bổ sung tự nhận diện và mở trọn bộ thẻ bài sự kiện sau khi kết thúc trận đánh trên mọi tỉ lệ màn hình (bao gồm CloudPhone 480p/720p & VMOS), không làm ảnh hưởng đến các tính năng thả quân, thả phép hiện có.",
+      "Thư Ký Hội (Windows & Android): tăng tốc quét danh sách thành viên (mở thẳng từ tên Hội trong khung Chat), sửa trùng tên & lỗi hiển thị tên Hội đa tỉ lệ CloudPhone/VMOS; nâng cấp chụp & đọc chữ kênh Chat Liên Minh chính xác và gửi tin nhắn tiếng Việt có dấu rõ ràng, mạch lạc.",
+      "Quản lý Mục tiêu & Rush Hall 19 (Windows): bổ sung bộ 7 công cụ theo dõi mục tiêu tài khoản, Góp Vàng Kinh Đô, phối hợp Trò chơi Hội 50k, Lộ trình Cấp Hội Lv1–20, Đẩy Cúp, Bơm XP & Cày Sự Kiện Quặng kèm tối ưu tốc độ Rush Hall và Auto-OTP Supercell ID.",
+      "Trò chơi Hội & Hệ thống (Windows & Android): cải thiện nhận diện nhiệm vụ Trò chơi Hội, tinh chỉnh giao diện tối giản mượt mà và tối ưu lưu cấu hình ổn định hơn."
     ]
   },
   "android": {
-    "version": "1.0.137",
-    "version_code": 138,
+    "version": "1.0.138",
+    "version_code": 139,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2026.12.27-175359/NHClash-update.apk",
-    "sha256": "e1522934b03ad467f3fa33dcba9a52657c4374943b2a36d7ee36788b0fca2bc1",
-    "size": 32162483,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.01-205233/NHClash-update.apk",
+    "sha256": "7a34d251bbba8c2903fb633204a052087c28b72237965441a9a9156b28358efa",
+    "size": 32350999,
     "notes": [
-      "Trợ lý AI (NHClash): thêm biểu tượng nổi logo NHClash kéo thả tự do, gợi ý tức thì khi gõ, trả lời đầy đủ kèm nút bấm mở hướng dẫn thiết lập từng bước trực tiếp trên màn hình, giao diện màu pastel-aurora tươi sáng dễ nhìn.",
-      "Trợ lý AI: bổ sung hơn 100 chủ đề hướng dẫn kèm trọn bộ câu hỏi kết hợp Đa tài khoản với mọi chế độ (Farm Làng chính, Treo tường Làng đêm + Xe dầu chế độ Đánh lấy sao, Đóng góp, Việc hằng ngày 0 Ngọc, Rush Hall 6, Đánh 3 Sao AI, Luồng chạy, Tự nâng cấp).",
-      "Đa tài khoản (CloudPhone & Android/PC): tối ưu tốc độ quét giữ mượt ổn định từ tài khoản 1 đến 50+ (hết lag sau 10 tài khoản đầu), khắc phục triệt để lỗi đọc thiếu 18/20 tài khoản do trễ khung hình, thẻ cắt mép hoặc trượt quán tính trên CloudPhone."
+      "Làng chính (Windows & Android): bổ sung tự nhận diện và mở trọn bộ thẻ bài sự kiện sau khi kết thúc trận đánh trên mọi tỉ lệ màn hình (bao gồm CloudPhone 480p/720p & VMOS), không làm ảnh hưởng đến các tính năng thả quân, thả phép hiện có.",
+      "Thư Ký Hội (Windows & Android): tăng tốc quét danh sách thành viên (mở thẳng từ tên Hội trong khung Chat), sửa trùng tên & lỗi hiển thị tên Hội đa tỉ lệ CloudPhone/VMOS; nâng cấp chụp & đọc chữ kênh Chat Liên Minh chính xác và gửi tin nhắn tiếng Việt có dấu rõ ràng, mạch lạc.",
+      "Quản lý Mục tiêu & Rush Hall 19 (Windows): bổ sung bộ 7 công cụ theo dõi mục tiêu tài khoản, Góp Vàng Kinh Đô, phối hợp Trò chơi Hội 50k, Lộ trình Cấp Hội Lv1–20, Đẩy Cúp, Bơm XP & Cày Sự Kiện Quặng kèm tối ưu tốc độ Rush Hall và Auto-OTP Supercell ID.",
+      "Trò chơi Hội & Hệ thống (Windows & Android): cải thiện nhận diện nhiệm vụ Trò chơi Hội, tinh chỉnh giao diện tối giản mượt mà và tối ưu lưu cấu hình ổn định hơn."
     ]
   },
-  "policy_issued_day": 20814,
-  "policy_sig": "243b075f88b3c1939aef780318dacf72fb231b668344bab3947fbe74621a1bb8061c414ef5e652ddc60d1a2f6f48dd88ca28352bff8bfccf246b7b597c3f033a",
-  "release_sig": "f89c20696d29b3603e83ec5e85a3e3cdf6e93c0da1f3fec15374757813c5dad7dfbfeb457c06ab4d6fe01aa0bd6ba4b00bd74661dcf1efa4a95be25516f23c02"
+  "policy_issued_day": 20819,
+  "policy_sig": "179753510bf02d8618e73a6f093a6b39229c305775c680a1a692a9437fc7448c8a82c41279aa2494a6c4e8dd988a8992322fa637dbadb70c22c5cc40dcd1203c",
+  "release_sig": "65bd79ddc96091c79dc04925df2a250458e8053e0af6ef92224644b4bd31e293ddcb8e8853d6d9758c7ac9a391d48d8071f39fb040b463c39a5af506fc6f7edf"
 }
