@@ -4,45 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src https://raw.githubusercontent.com https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none';">
-<title>NHClash — Cổng tải chính thức cho Windows &amp; Android</title>
-<meta name="description" content="NHClash cho Windows (LDPlayer) và Android: tự farm tài nguyên, đầy kho tự nâng tường, Làng đêm, Kinh đô Hội, Trò chơi Hội. 0 thu thập thông tin cá nhân.">
+<title>NHClash — Nền tảng Tự động hóa Clash of Clans cho Windows &amp; Android</title>
+<meta name="description" content="NHClash cho Windows (LDPlayer) và Android: tự farm tài nguyên, đầy kho nâng tường 0 Ngọc, Rush Hall 19 &amp; Auto-OTP, Quản lý Mục tiêu, Thư Ký Hội, Làng đêm, Kinh đô Hội &amp; Trò chơi Hội. 0 thu thập thông tin cá nhân.">
 <meta property="og:title" content="NHClash — Tự động hóa Clash of Clans (Windows &amp; Android)">
-<meta property="og:description" content="Tự farm tài nguyên, đầy kho tự nâng tường, Làng đêm, Kinh đô Hội, Trò chơi Hội. Không thu thập thông tin người dùng.">
+<meta property="og:description" content="Tự farm tài nguyên, đầy kho nâng tường 0 Ngọc, Rush Hall 19, Quản lý Mục tiêu, Thư Ký Hội, Làng đêm, Kinh đô Hội &amp; Trò chơi Hội. 0 thu thập thông tin cá nhân.">
 <meta property="og:image" content="https://nguyenhoang-pluto.github.io/autococ/assets/logo.png">
 <meta property="og:url" content="https://nguyenhoang-pluto.github.io/autococ/">
-<meta name="theme-color" content="#070b14">
+<meta name="theme-color" content="#0b0e15">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.1 10.4 4v7.2H3V5.1zm0 13.8L10.4 20v-7.1H3v6zm8.3 1.2L21 21.5v-8.6h-9.7v7.2zm0-16.2v7.3H21V2.5l-9.7 1.4z"/></symbol>
   <symbol id="i-android" viewBox="0 0 24 24"><path fill="currentColor" d="M17.6 9.48 19.44 6.3a.38.38 0 0 0-.66-.38L16.9 9.14a11.4 11.4 0 0 0-9.8 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M21 12a8 8 0 0 1-11.7 7.1L3 21l1.9-6.3A8 8 0 1 1 21 12z"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 12h12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M21 12a8 8 0 0 1-11.7 7.1L3 21l1.9-6.3A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></symbol>
 </svg>
 
-<header>
+<header id="site-header">
   <div class="wrap nav">
     <a class="brand" href="#top">
       <img src="assets/logo.png" alt="NHClash">
       <span>NHClash<small>Windows &amp; Android</small></span>
     </a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Mở trình đơn" aria-expanded="false">
-      <svg width="22" height="22"><use href="#i-menu"/></svg>
-    </button>
+
     <nav class="nav-links" id="nav-links" aria-label="Điều hướng chính">
       <a href="#tinh-nang">Tính năng</a>
+      <a href="#giai-phap">Giải pháp</a>
       <a href="#so-sanh">So sánh</a>
       <a href="#cong-cu">Tiện ích</a>
       <a href="#cai-dat">Cài đặt</a>
       <a href="#cap-nhat">Phiên bản</a>
       <a href="#hoi-dap">Hỏi đáp</a>
       <a href="privacy.html">Bảo mật</a>
-      <a class="btn small nav-cta" href="#tai-ve">Tải ngay</a>
     </nav>
+
+    <div class="nav-actions">
+      <a class="btn small nav-cta-desktop" href="#tai-ve">Tải ngay</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Mở trình đơn" aria-expanded="false">
+        <svg width="20" height="20"><use href="#i-menu"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -50,256 +62,596 @@
   <!-- ================================================================ HERO -->
   <section class="hero" id="tai-ve">
     <div class="wrap hero-grid">
-      <div>
+      <div class="hero-copy">
         <div class="hero-badges">
-          <span class="pill"><span class="pulse-dot"></span><span id="hero-ver-pill">Bản mới nhất · Windows &amp; Android</span></span>
-          <span class="pill green"><svg width="14" height="14"><use href="#i-shield"/></svg>0 thu thập thông tin</span>
+          <span class="pill blue"><span class="pulse-dot"></span><span id="hero-ver-pill">Bản chính thức cho Windows &amp; Android</span></span>
+          <span class="pill jade"><svg class="ico-svg" aria-hidden="true"><use href="#i-shield"/></svg>0 thu thập thông tin</span>
         </div>
-        <h1>Tự farm tài nguyên,<br><span class="hl">đầy kho tự nâng tường</span></h1>
-        <p class="lead">NHClash tự tìm làng nhiều tài nguyên, thả quân – anh hùng – phép chuẩn nhịp, tự nâng tường &amp; công trình 0 Ngọc, hỗ trợ đủ Làng đêm, Kinh đô Hội và Trò chơi Hội trên cả máy tính Windows lẫn điện thoại Android.</p>
+
+        <h1>
+          Tự động hóa Clash&nbsp;of&nbsp;Clans.
+          <span class="sub-line">An toàn 0&nbsp;Ngọc, mượt mọi màn hình.</span>
+        </h1>
+
+        <p class="lead">Vận hành hoàn toàn cục bộ trên máy tính Windows (LDPlayer) và điện thoại Android: tự farm tài nguyên, đầy kho nâng tường hàng loạt, Rush Hall 19 kèm Auto-OTP, bộ 7 công cụ Quản lý Mục tiêu và Thư Ký Hội xếp War.</p>
+
         <div class="cta">
           <a class="btn" id="dl-win" href="#cai-dat">
             <svg><use href="#i-win"/></svg>
-            <span class="label">Tải bản Windows<small id="dl-win-sub">LDPlayer 9 · Đa giả lập</small></span>
+            <span class="label">Tải bản Windows<small id="dl-win-sub">LDPlayer 9 · Đa giả lập &amp; Quản lý Mục tiêu</small></span>
           </a>
-          <a class="btn green" id="dl-apk" href="#cai-dat">
+          <a class="btn jade" id="dl-apk" href="#cai-dat">
             <svg><use href="#i-android"/></svg>
             <span class="label">Tải bản Android<small id="dl-apk-sub">File APK · Không cần root</small></span>
           </a>
         </div>
+
         <div class="hero-meta" id="hero-meta">
-          <span><span class="pulse-dot"></span><span id="ver">Bản mới nhất</span></span>
-          <span>Cơ chế kiểm tra: <b>Chặn Ngọc · Chặn Nhẫn tường</b></span>
-          <span>Cần <b>key</b> — <a href="#key">hướng dẫn nhận key</a></span>
+          <span><span class="pulse-dot"></span><span id="ver">Bản phát hành mới nhất</span></span>
+          <span>Bảo vệ kép: <b>Chặn Ngọc &amp; Nhẫn tường</b></span>
+          <span>1 key chung PC &amp; Mobile — <a href="#key">Nhận key</a></span>
         </div>
       </div>
 
-      <div class="hero-visual" aria-hidden="true">
-        <div class="hero-stage">
-          <div class="hero-emblem-wrap">
-            <img class="hero-emblem" src="assets/logo.png" alt="">
+      <!-- Interactive NHClash Studio Preview -->
+      <div class="studio-shell">
+        <div class="studio-window" id="studio-preview" data-spotlight>
+          <div class="studio-bar">
+            <div class="studio-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="studio-title">
+              <img src="assets/logo.png" alt="">
+              <span>NHClash Studio</span>
+            </div>
+            <span class="studio-status"><span class="pulse-dot"></span>0 Ngọc · Cục bộ</span>
           </div>
-          <div class="stage-title">NHClash Automation</div>
-          <div class="stage-sub">Cân chuẩn mọi tỉ lệ 1:1 – 2,6:1</div>
-          <div class="stage-chips">
-            <div class="stage-chip"><img src="assets/gold.png" alt=""><span>Farm Vàng</span></div>
-            <div class="stage-chip"><img src="assets/elixir.png" alt=""><span>Farm Dầu</span></div>
-            <div class="stage-chip"><img src="assets/dark.png" alt=""><span>Dầu Đen</span></div>
-            <div class="stage-chip"><img src="assets/wall.png" alt=""><span>Nâng Tường</span></div>
+
+          <div class="studio-tabs" role="tablist" aria-label="Xem nhanh mô-đun NHClash">
+            <button class="studio-tab active" type="button" role="tab" aria-selected="true" data-pane="farm">
+              <img src="assets/wall.png" alt="">Farm &amp; Tường
+            </button>
+            <button class="studio-tab" type="button" role="tab" aria-selected="false" data-pane="rush">
+              <img src="assets/town_hall_19.png" alt="">Rush TH19
+            </button>
+            <button class="studio-tab" type="button" role="tab" aria-selected="false" data-pane="pro">
+              <img src="assets/season_pass.png" alt="">Quản lý Mục tiêu
+            </button>
+            <button class="studio-tab" type="button" role="tab" aria-selected="false" data-pane="clan">
+              <img src="assets/clan_war.png" alt="">Thư Ký Hội
+            </button>
+          </div>
+
+          <div class="studio-body">
+            <!-- Pane 1: Farm & Wall -->
+            <div class="studio-pane active" data-pane-panel="farm">
+              <div class="pane-head">
+                <div class="pane-head-left">
+                  <div class="pane-ico"><img src="assets/attack.png" alt=""></div>
+                  <div>
+                    <h3>Farm Làng chính &amp; Nâng Tường hàng loạt</h3>
+                    <small>Tỉ lệ 1:1–2,6:1 · Chặn Ngọc &amp; Nhẫn tường 3 lớp</small>
+                  </div>
+                </div>
+                <span class="pane-tag">Đang chạy</span>
+              </div>
+              <div class="pane-metrics">
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/gold.png" alt="">Vàng / giờ</div>
+                  <div class="pm-val">7,4 triệu</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/elixir.png" alt="">Dầu / giờ</div>
+                  <div class="pm-val">7,1 triệu</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/dark.png" alt="">Dầu đen</div>
+                  <div class="pm-val">68.500</div>
+                </div>
+              </div>
+              <div class="pane-rows">
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/wall.png" alt=""><span>Đầy 90% kho: tự nâng loạt Tường cấp 16</span></div>
+                  <span class="pane-tag">0 Ngọc</span>
+                </div>
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/builder_hall.png" alt=""><span>Làng đêm 2.0 + Xe Tiên dược &amp; Tháp đồng hồ</span></div>
+                  <span class="pane-tag blue">Tự xoay</span>
+                </div>
+              </div>
+              <div class="pane-foot">
+                <div class="pane-foot-top"><span>Mức kho Vàng &amp; Dầu hiện tại</span><span class="mono">92%</span></div>
+                <div class="pane-bar"><i style="width:92%"></i></div>
+              </div>
+            </div>
+
+            <!-- Pane 2: Rush TH19 -->
+            <div class="studio-pane" data-pane-panel="rush">
+              <div class="pane-head">
+                <div class="pane-head-left">
+                  <div class="pane-ico blue"><img src="assets/town_hall_19.png" alt=""></div>
+                  <div>
+                    <h3>Rush Hall 19 &amp; Tự Động Gắn Supercell ID</h3>
+                    <small>Gmail biến thể + Tự đọc OTP IMAP + Kiểm soát thời gian</small>
+                  </div>
+                </div>
+                <span class="pane-tag blue">TH2–TH19</span>
+              </div>
+              <div class="pane-metrics">
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/supercell_id.png" alt="">Đã gắn SCID</div>
+                  <div class="pm-val">18 acc</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/builder.png" alt="">Đang chạy</div>
+                  <div class="pm-val">3 luồng</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/town_hall.png" alt="">Hàng đợi</div>
+                  <div class="pm-val">24 acc</div>
+                </div>
+              </div>
+              <div class="pane-rows">
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/supercell_id.png" alt=""><span>Sinh biến thể Gmail + tự điền mã OTP Supercell ID</span></div>
+                  <span class="pane-tag">Tự động</span>
+                </div>
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/town_hall_19.png" alt=""><span>18 mốc TH2–TH19 · tự nâng Kho &amp; Công trình chuẩn</span></div>
+                  <span class="pane-tag gold">Độc quyền PC</span>
+                </div>
+              </div>
+              <div class="pane-foot">
+                <div class="pane-foot-top"><span>Tiến độ hoàn thành mẻ hiện tại</span><span class="mono">75%</span></div>
+                <div class="pane-bar blue"><i style="width:75%"></i></div>
+              </div>
+            </div>
+
+            <!-- Pane 3: Quản lý Mục tiêu -->
+            <div class="studio-pane" data-pane-panel="pro">
+              <div class="pane-head">
+                <div class="pane-head-left">
+                  <div class="pane-ico"><img src="assets/season_pass.png" alt=""></div>
+                  <div>
+                    <h3>Quản lý Mục tiêu · Bộ 7 Công Cụ Tiến Độ</h3>
+                    <small>Mục tiêu tài khoản · Tự dừng 100% · Báo cáo Telegram</small>
+                  </div>
+                </div>
+                <span class="pane-tag gold">7 Mô-đun</span>
+              </div>
+              <div class="pane-metrics">
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/raid_medal.png" alt="">Góp Kinh Đô</div>
+                  <div class="pm-val">Dàn TH6+</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/clan_games.png" alt="">TCH 50.000đ</div>
+                  <div class="pm-val">6 Bậc Thưởng</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/glowy_ore.png" alt="">Fake Legends</div>
+                  <div class="pm-val">4.950 Cúp</div>
+                </div>
+              </div>
+              <div class="pane-rows">
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/capital_hall.png" alt=""><span>Kế hoạch Góp Vàng Kinh Đô &amp; Lộ trình Cấp Hội Lv1–20</span></div>
+                  <span class="pane-tag blue">Độc quyền PC</span>
+                </div>
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/super_troops.png" alt=""><span>Trạm Bơm Siêu Quân 24/7 + Sự Kiện &amp; Cảnh báo Quặng</span></div>
+                  <span class="pane-tag">Tự động</span>
+                </div>
+              </div>
+              <div class="pane-foot">
+                <div class="pane-foot-top"><span>Mục tiêu #MT-08 · Tự dừng bot &amp; báo Telegram khi đạt</span><span class="mono">100%</span></div>
+                <div class="pane-bar"><i style="width:100%"></i></div>
+              </div>
+            </div>
+
+            <!-- Pane 4: Thư Ký Hội -->
+            <div class="studio-pane" data-pane-panel="clan">
+              <div class="pane-head">
+                <div class="pane-head-left">
+                  <div class="pane-ico jade"><img src="assets/clan_war.png" alt=""></div>
+                  <div>
+                    <h3>Thư Ký Hội · Xếp War &amp; Chat Liên Minh</h3>
+                    <small>Điểm danh Đột kích · Tự chọn War · Gửi báo cáo Chat Hội</small>
+                  </div>
+                </div>
+                <span class="pane-tag">5v5–50v50</span>
+              </div>
+              <div class="pane-metrics">
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/clan_war.png" alt="">Đội hình War</div>
+                  <div class="pm-val">30 / 30</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/trophy.png" alt="">Vinh danh</div>
+                  <div class="pm-val">Top 3 Hội</div>
+                </div>
+                <div class="pm-box">
+                  <div class="pm-label"><img src="assets/clan_castle.png" alt="">Chat Hội</div>
+                  <div class="pm-val">1 Bấm</div>
+                </div>
+              </div>
+              <div class="pane-rows">
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/clan_war.png" alt=""><span>Chấm điểm &amp; tự chọn thành viên War ngay sau quét</span></div>
+                  <span class="pane-tag">Tự động</span>
+                </div>
+                <div class="pane-row">
+                  <div class="pane-row-l"><img src="assets/clan_castle.png" alt=""><span>Chụp tin nhắn &amp; gửi báo cáo lên kênh Chat Liên Minh</span></div>
+                  <span class="pane-tag blue">Không cần vào game</span>
+                </div>
+              </div>
+              <div class="pane-foot">
+                <div class="pane-foot-top"><span>Tỉ lệ hoàn thành Đột kích tuần này</span><span class="mono">88%</span></div>
+                <div class="pane-bar"><i style="width:88%"></i></div>
+              </div>
+            </div>
+
+            <div class="studio-note">Số liệu minh họa quy trình vận hành thực tế trong NHClash</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================================== REAL GITHUB STATS & ZERO-TRACKING -->
-  <section class="band-alt band-compact" id="tong-quan">
+  <!-- ============================ ARCHITECTURAL TELEMETRY & PRIVACY RIBBON -->
+  <section class="telemetry-band" id="tong-quan" aria-label="Thông số phát hành và bảo mật">
     <div class="wrap">
-      <div class="kpi-grid">
-        <article class="card kpi-card" style="--accent: var(--gold);">
-          <div class="kpi-top">
-            <span>Bản Windows (PC)</span>
-            <span class="kpi-ico"><img src="assets/emulators.png" alt=""></span>
-          </div>
-          <div class="kpi-val" id="kpi-win-ver">—</div>
-          <div class="kpi-sub">
-            <span>Dung lượng: <b id="kpi-win-size" class="mono">—</b></span>
-          </div>
-        </article>
-
-        <article class="card kpi-card" style="--accent: var(--green);">
-          <div class="kpi-top">
-            <span>Bản Android (APK)</span>
-            <span class="kpi-ico"><img src="assets/star_bonus.png" alt=""></span>
-          </div>
-          <div class="kpi-val" id="kpi-apk-ver">—</div>
-          <div class="kpi-sub">
-            <span>Dung lượng: <b id="kpi-apk-size" class="mono">—</b></span>
-            <span id="kpi-apk-code-wrap">Mã: <b id="kpi-apk-code" class="mono">—</b></span>
-          </div>
-        </article>
-
-        <article class="card kpi-card" style="--accent: var(--blue);">
-          <div class="kpi-top">
-            <span>Tổng lượt tải GitHub</span>
-            <span class="kpi-ico"><img src="assets/trophy.png" alt=""></span>
-          </div>
-          <div class="kpi-val" id="kpi-downloads">—</div>
-          <div class="kpi-sub">
-            <span>Số liệu thực từ GitHub Releases</span>
-          </div>
-        </article>
-
-        <article class="card kpi-card" style="--accent: var(--gold-hi);">
-          <div class="kpi-top">
-            <span>Tỉ lệ màn hình hỗ trợ</span>
-            <span class="kpi-ico"><img src="assets/town_hall.png" alt=""></span>
-          </div>
-          <div class="kpi-val">1:1 – 2,6:1</div>
-          <div class="kpi-sub">
-            <span>Chặn Ngọc · 0 cần root</span>
-          </div>
-        </article>
+      <div class="telemetry-strip">
+        <div class="tel-cell">
+          <div class="tel-label"><img src="assets/emulators.png" alt="">Phiên bản Windows (PC)</div>
+          <div class="tel-val" id="kpi-win-ver">—</div>
+          <div class="tel-sub">Dung lượng: <b id="kpi-win-size" class="mono">—</b></div>
+        </div>
+        <div class="tel-cell">
+          <div class="tel-label"><img src="assets/star_bonus.png" alt="">Phiên bản Android (APK)</div>
+          <div class="tel-val" id="kpi-apk-ver">—</div>
+          <div class="tel-sub">Dung lượng: <b id="kpi-apk-size" class="mono">—</b> · Mã: <b id="kpi-apk-code" class="mono">—</b></div>
+        </div>
+        <div class="tel-cell">
+          <div class="tel-label"><img src="assets/trophy.png" alt="">Tổng lượt tải GitHub</div>
+          <div class="tel-val" id="kpi-downloads">—</div>
+          <div class="tel-sub">Số liệu đồng bộ từ GitHub Releases</div>
+        </div>
+        <div class="tel-cell">
+          <div class="tel-label"><img src="assets/town_hall.png" alt="">Tỉ lệ màn hình tương thích</div>
+          <div class="tel-val">1:1 – 2,6:1</div>
+          <div class="tel-sub">Chặn Ngọc · Không yêu cầu root</div>
+        </div>
       </div>
 
-      <div class="card privacy-banner">
-        <div class="privacy-top">
-          <div class="privacy-copy">
-            <h3><svg width="20" height="20"><use href="#i-shield"/></svg>Cam kết 0 thu thập thông tin cá nhân tự động</h3>
-            <p>Cả trang web lẫn ứng dụng NHClash đều chạy cục bộ — <b>không cài cookie, không gắn Google Analytics, không theo dõi người dùng và không đọc dữ liệu tài khoản game của bạn</b>.</p>
-          </div>
-          <div class="privacy-actions">
-            <a class="btn ghost small" href="privacy.html">Chính sách Bảo mật →</a>
-            <a class="btn ghost small" href="terms.html">Điều khoản Sử dụng</a>
+      <div class="privacy-strip">
+        <div class="privacy-left">
+          <span class="privacy-lead"><svg class="ico-svg" aria-hidden="true"><use href="#i-shield"/></svg>Cam kết 0 thu thập thông tin cá nhân</span>
+          <div class="privacy-points">
+            <span><svg aria-hidden="true"><use href="#i-check"/></svg>0 Cookie &amp; Analytics</span>
+            <span><svg aria-hidden="true"><use href="#i-check"/></svg>0 lưu Supercell ID</span>
+            <span><svg aria-hidden="true"><use href="#i-check"/></svg>Ảnh xử lý tức thì trong RAM</span>
+            <span><svg aria-hidden="true"><use href="#i-check"/></svg>Đối chiếu SHA-256</span>
           </div>
         </div>
-        <div class="privacy-checks">
-          <span>Không lưu Supercell ID / tên làng</span>
-          <span>Không lưu IP hay theo dõi người dùng</span>
-          <span>Ảnh màn hình chỉ xử lý trong RAM</span>
-          <span>Kiểm tra toàn vẹn file bằng SHA-256</span>
+        <div class="privacy-links">
+          <a href="privacy.html">Chính sách Bảo mật</a>
+          <a href="terms.html">Điều khoản Sử dụng</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- =========================================================== FEATURES -->
+  <!-- ================================== FLAGSHIP ASYMMETRIC BENTO SHOWCASE -->
   <section id="tinh-nang">
     <div class="wrap">
-      <div class="sec-head-row">
-        <div class="sec-head">
-          <span class="eyebrow">9 mô-đun tự động toàn diện</span>
-          <h2>NHClash làm được những gì?</h2>
-          <p>Từ farm tài nguyên Làng chính đến Làng đêm, Kinh đô Hội, Trò chơi Hội và Sắp xếp nhà từ ảnh — tất cả giữ chốt an toàn 0 Ngọc.</p>
+      <div class="sec-head">
+        <h2>Bốn trụ cột vận hành cốt lõi.<br><span class="muted-clause">Thiết kế cho độ chính xác dài hạn.</span></h2>
+        <p>Mọi thao tác nhận diện trực tiếp trên màn hình cục bộ với nhiều lớp xác minh tài nguyên — vừa phục vụ người chơi cá nhân, vừa đáp ứng nhu cầu quản trị Hội và theo dõi tiến độ đa tài khoản.</p>
+      </div>
+
+      <div class="bento-stack">
+        <!-- Row 1: 7fr / 5fr -->
+        <div class="bento-row r1">
+          <article class="bento-card tint-jade" data-spotlight>
+            <div class="bento-head">
+              <div class="bento-ico"><img src="assets/wall.png" alt=""></div>
+              <span class="pill jade">Windows &amp; Android</span>
+            </div>
+            <h3>Farm Làng chính &amp; Nâng Tường hàng loạt 0 Ngọc</h3>
+            <p>Đọc chuẩn Vàng, Dầu, Dầu đen địch; hỗ trợ Nhắm tài nguyên (Goblin), 8 hướng thả quân, Đánh 3 Sao chiến thuật và tự nâng hàng loạt tường cùng cấp khi kho gần đầy.</p>
+            <div class="bento-stage">
+              <div class="guard-list">
+                <div class="guard-item">
+                  <strong><svg aria-hidden="true"><use href="#i-shield"/></svg>Kiểm tra biểu tượng</strong>
+                  <span>Nhận diện đúng Vàng/Dầu trước mọi cú chạm xác nhận.</span>
+                </div>
+                <div class="guard-item">
+                  <strong><svg aria-hidden="true"><use href="#i-shield"/></svg>Chặn Ngọc &amp; Nhẫn</strong>
+                  <span>Tự động hủy ngay khi phát hiện nút Ngọc hoặc Nhẫn tường.</span>
+                </div>
+                <div class="guard-item">
+                  <strong><svg aria-hidden="true"><use href="#i-shield"/></svg>Giữ mức dự trữ</strong>
+                  <span>Chừa sẵn thợ xây &amp; ngưỡng tài nguyên bạn thiết lập.</span>
+                </div>
+              </div>
+              <div class="ratio-rail">
+                <span>Tự cân tọa độ mọi tỉ lệ màn hình</span>
+                <b>1:1 · 4:3 · 16:9 · 19:9 · 20:9 · 2,6:1</b>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card tint-blue" data-spotlight>
+            <div class="bento-head">
+              <div class="bento-ico"><img src="assets/town_hall_19.png" alt=""></div>
+              <span class="pill blue">Độc quyền Windows</span>
+            </div>
+            <h3>Rush Hall 19 &amp; Auto-OTP Supercell ID</h3>
+            <p>Lộ trình đầy đủ 18 mốc từ TH2 lên TH19, tạo sẵn Gmail biến thể đổ về 1 hộp thư gốc và tự lấy mã OTP gắn Supercell ID qua IMAP SSL.</p>
+            <div class="bento-stage">
+              <div class="milestone-track">
+                <div class="ms-node done"><b>TH2</b><span>Gắn SCID</span></div>
+                <div class="ms-node done"><b>TH6</b><span>Kinh đô · TCH</span></div>
+                <div class="ms-node active"><b>TH12</b><span>Công Thành</span></div>
+                <div class="ms-node"><b>TH19</b><span>Mục tiêu tối đa</span></div>
+              </div>
+              <div class="otp-flow">
+                <span>Hàng đợi · Đếm trạng thái acc · Giới hạn giờ</span>
+                <strong>DPAPI IMAP OTP</strong>
+              </div>
+            </div>
+          </article>
         </div>
-        <div class="filter-bar" role="group" aria-label="Lọc tính năng">
-          <button class="filter-btn active" type="button" data-cat="all">Tất cả (9)</button>
-          <button class="filter-btn" type="button" data-cat="home">Làng chính</button>
-          <button class="filter-btn" type="button" data-cat="clan">Hội &amp; Làng đêm</button>
-          <button class="filter-btn" type="button" data-cat="pc">Đa acc &amp; PC</button>
+
+        <!-- Row 2: 5fr / 7fr -->
+        <div class="bento-row r2">
+          <article class="bento-card" data-spotlight>
+            <div class="bento-head">
+              <div class="bento-ico"><img src="assets/clan_war.png" alt=""></div>
+              <span class="pill blue">Quản trị Hội PC</span>
+            </div>
+            <h3>Thư Ký Hội · Xếp War &amp; Chat Liên Minh</h3>
+            <p>Tự quét điểm danh Đột kích &amp; Trò chơi Hội, chấm điểm chọn đội hình War 5v5–50v50, chụp tin nhắn và gửi báo cáo trực tiếp lên kênh Chat Liên Minh.</p>
+            <div class="bento-stage">
+              <div class="war-rows">
+                <div class="war-row">
+                  <span>Điểm Đột kích</span>
+                  <div class="war-bar"><i style="width:94%"></i></div>
+                  <b>6 / 6</b>
+                </div>
+                <div class="war-row">
+                  <span>Khiên War xanh</span>
+                  <div class="war-bar"><i style="width:86%"></i></div>
+                  <b>30v30</b>
+                </div>
+                <div class="war-row">
+                  <span>Báo cáo Chat Hội</span>
+                  <div class="war-bar mid"><i style="width:100%"></i></div>
+                  <b>1080px</b>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card tint-gold" data-spotlight>
+            <div class="bento-head">
+              <div class="bento-ico"><img src="assets/season_pass.png" alt=""></div>
+              <span class="pill gold">Quản lý Mục tiêu · 7 Công cụ</span>
+            </div>
+            <h3>Theo Dõi Mục Tiêu Tài Khoản &amp; Lộ Trình Hội</h3>
+            <p>Đặt chỉ tiêu cho từng tài khoản tự dừng chính xác khi đủ 100%, điều phối góp Vàng Kinh Đô, đạt 50.000đ Trò Chơi Hội và giữ vùng Fake Legends.</p>
+            <div class="bento-stage">
+              <div class="pro-grid">
+                <div class="pro-row">
+                  <div class="pro-row-l"><img src="assets/raid_medal.png" alt=""><span>Kế hoạch Góp Vàng Kinh Đô</span></div>
+                  <small>Dàn TH6+</small>
+                </div>
+                <div class="pro-row">
+                  <div class="pro-row-l"><img src="assets/clan_games.png" alt=""><span>Mục tiêu TCH 50.000đ</span></div>
+                  <small>4.000đ/acc</small>
+                </div>
+                <div class="pro-row">
+                  <div class="pro-row-l"><img src="assets/capital_hall.png" alt=""><span>Lộ trình Nâng Cấp Hội</span></div>
+                  <small>Lv1–Lv20</small>
+                </div>
+                <div class="pro-row">
+                  <div class="pro-row-l"><img src="assets/glowy_ore.png" alt=""><span>Fake Legends &amp; Quặng</span></div>
+                  <small>4.900–4.999</small>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
 
-      <div class="features-grid">
-        <article class="card card-hover feat-card" data-cat="home">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/attack.png" alt=""></div>
-            <span class="feat-tag both">Windows &amp; Android</span>
+      <!-- Hairline Editorial Capability Index (Remaining 8 Core Modules — Zero Card Spam) -->
+      <div class="cap-wrap">
+        <div class="cap-top">
+          <h3>Và 8 mô-đun tự động hóa đầy đủ đi kèm</h3>
+          <div class="filter-bar" role="group" aria-label="Lọc nhóm mô-đun">
+            <button class="filter-btn active" type="button" data-cat="all">Tất cả (8)</button>
+            <button class="filter-btn" type="button" data-cat="home">Làng chính</button>
+            <button class="filter-btn" type="button" data-cat="clan">Hội &amp; Làng đêm</button>
+            <button class="filter-btn" type="button" data-cat="pc">Đa acc &amp; PC</button>
           </div>
-          <h3>Farm Làng chính thông minh</h3>
-          <p>Đọc chuẩn Vàng, Dầu, Dầu đen địch; hỗ trợ Nhắm tài nguyên (Goblin) &amp; 8 hướng thả quân, tự bật tốc độ 4x và cộng Phần thưởng thắng.</p>
+        </div>
+
+        <div class="cap-grid">
+          <article class="cap-item" data-cat="clan">
+            <div class="cap-item-head"><img src="assets/builder_hall.png" alt=""><span>O.T.T.O 2 giai đoạn</span></div>
+            <h4>Làng đêm 2.0 &amp; Xe Tiên dược</h4>
+            <p>Tự đi thuyền đánh lấy Thưởng sao hoặc farm dầu tím, thu Xe Tiên dược chuẩn trên cả nền cỏ xanh &amp; hang đá, bật Tháp đồng hồ miễn phí.</p>
+          </article>
+
+          <article class="cap-item" data-cat="clan">
+            <div class="cap-item-head"><img src="assets/clan_games.png" alt=""><span>Tự hoàn trả đội hình</span></div>
+            <h4>Trò chơi Hội 4.000 điểm</h4>
+            <p>Quét 12 thẻ nhiệm vụ bằng hình ảnh + OCR, tự mở Siêu quân bằng 25.000 Dầu đen, kẹp đúng quân/phép yêu cầu rồi khôi phục đội hình gốc.</p>
+          </article>
+
+          <article class="cap-item" data-cat="clan">
+            <div class="cap-item-head"><img src="assets/capital_hall.png" alt=""><span>Trực Hội 24/7</span></div>
+            <h4>Kinh đô Hội &amp; Đóng góp quân</h4>
+            <p>Chế tạo &amp; góp Vàng Kinh đô đúng công trình ưu tiên, tự đánh lượt Đột kích cuối tuần và trực cho quân/phép/cỗ máy đúng loại yêu cầu.</p>
+          </article>
+
+          <article class="cap-item" data-cat="home">
+            <div class="cap-item-head"><img src="assets/builder.png" alt=""><span>0 Ngọc · 0 Búa</span></div>
+            <h4>Nâng Công trình, Lab &amp; Tướng</h4>
+            <p>Ưu tiên Rẻ nhất, Đắt nhất, Nhanh nhất hoặc danh sách tùy chọn TH19; tự chừa thợ nâng tường và xác minh giá chính xác trước khi bấm.</p>
+          </article>
+
+          <article class="cap-item" data-cat="pc">
+            <div class="cap-item-head"><img src="assets/supercell_id.png" alt=""><span>Hồ sơ riêng từng acc</span></div>
+            <h4>Đa tài khoản &amp; Hồ sơ người dùng</h4>
+            <p>Xoay vòng tài khoản theo thời gian, số trận hoặc điều kiện thông minh (đầy kho, đủ 4.000đ, xong Làng đêm/Kinh đô) cùng thẻ Hồ sơ chi tiết.</p>
+          </article>
+
+          <article class="cap-item" data-cat="pc">
+            <div class="cap-item-head"><img src="assets/emulators.png" alt=""><span>Độc quyền Windows</span></div>
+            <h4>Đa giả lập &amp; Tắt màn hình PC</h4>
+            <p>Chạy song song hoặc xoay vòng nhiều LDPlayer cho máy cấu hình vừa, cô lập dữ liệu từng máy và hỗ trợ tắt màn hình tiết kiệm điện.</p>
+          </article>
+
+          <article class="cap-item" data-cat="home">
+            <div class="cap-item-head"><img src="assets/layout.png" alt=""><span>Windows &amp; Android</span></div>
+            <h4>Sắp xếp nhà từ ảnh &amp; link</h4>
+            <p>Nhận diện sơ đồ trực tiếp từ ảnh chụp hoặc dán link ảnh mạng, tự kéo tường &amp; công trình trong ô Căn cứ Chiến tranh rồi chép sang Làng chính.</p>
+          </article>
+
+          <article class="cap-item" data-cat="pc">
+            <div class="cap-item-head"><img src="assets/super_troops.png" alt=""><span>Tiện ích mở rộng</span></div>
+            <h4>Bơm Siêu Quân XP &amp; Telegram</h4>
+            <p>Trạm bơm Siêu quân Req &amp; Leave cày cấp XP, tự cập nhật giữ nguyên <code>userdata</code> và theo dõi trạng thái bot từ xa qua Telegram.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================= OPERATIONAL TIERS -->
+  <section class="band-soft" id="giai-phap">
+    <div class="wrap">
+      <div class="sec-head center">
+        <h2>Phù hợp từ người chơi cá nhân đến Chủ Hội đa acc.</h2>
+        <p>Tất cả quy trình được gom gọn thành giao diện trực quan để bạn bật lên và chạy ngay, không cần cài đặt kịch bản phức tạp.</p>
+      </div>
+
+      <div class="tiers-grid">
+        <article class="tier-card">
+          <div class="tier-top">
+            <div class="tier-ico"><img src="assets/gold.png" alt=""></div>
+            <span class="pill">Người chơi Cá nhân</span>
+          </div>
+          <h3>Treo nhàn, max nhà đều tay</h3>
+          <p>Dành cho người bận rộn muốn kho luôn đầy, tường nâng đều và hoàn thành đủ sự kiện mỗi tuần.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Farm Vàng, Dầu, Dầu đen trên PC hoặc Android</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Đầy kho tự nâng tường hàng loạt an toàn 0 Ngọc</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Đủ Làng đêm 2.0, Xe Tiên dược &amp; TCH 4.000đ</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Sắp xếp nhà từ ảnh &amp; điều khiển từ xa Telegram</span></li>
+          </ul>
         </article>
 
-        <article class="card card-hover feat-card" data-cat="home">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/wall.png" alt=""></div>
-            <span class="feat-tag safe">Đa tỉ lệ 1:1 .. 2,6:1</span>
+        <article class="tier-card">
+          <div class="tier-top">
+            <div class="tier-ico"><img src="assets/clan_war.png" alt=""></div>
+            <span class="pill blue">Chủ Hội &amp; Quản trị</span>
           </div>
-          <h3>Đầy kho tự nâng tường hàng loạt</h3>
-          <p>Kho gần đầy tự chọn nhiều đoạn tường cùng cấp bằng Vàng, Dầu hoặc Cả hai. Chừa mức giữ lại, tuyệt đối không bấm Ngọc hay Nhẫn tường.</p>
+          <h3>Vận hành Hội 50 người nhẹ nhàng</h3>
+          <p>Tự động hóa điểm danh cuối tuần, chọn đội hình War công tâm và duy trì nguồn cho quân 24/7.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Thư Ký Hội quét Đột kích, TCH &amp; vinh danh Top 3</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Tự chấm điểm &amp; chọn đội hình War / CWL 5v5–50v50</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Chụp tin nhắn &amp; gửi báo cáo lên kênh Chat Liên Minh</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Trực cho quân, phép &amp; cỗ máy đúng loại Hội cần</span></li>
+          </ul>
         </article>
 
-        <article class="card card-hover feat-card" data-cat="home">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/builder.png" alt=""></div>
-            <span class="feat-tag safe">0 Ngọc · 0 Búa</span>
+        <article class="tier-card featured">
+          <div class="tier-top">
+            <div class="tier-ico"><img src="assets/town_hall_19.png" alt=""></div>
+            <span class="pill gold">Quản lý Đa Tài Khoản</span>
           </div>
-          <h3>Tự nâng cấp công trình</h3>
-          <p>Ưu tiên Rẻ nhất / Đắt nhất / Nhanh nhất, chừa sẵn số thợ để dành nâng tường, nâng Nhà chính sau cùng và xác minh giá trước khi bấm.</p>
-        </article>
-
-        <article class="card card-hover feat-card" data-cat="clan">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/builder_hall.png" alt=""></div>
-            <span class="feat-tag both">Cả 2 giai đoạn O.T.T.O</span>
-          </div>
-          <h3>Làng đêm 2.0 &amp; Xe Tiên dược</h3>
-          <p>Tự đi thuyền sang Làng đêm, đánh thắng lấy Thưởng sao hoặc farm dầu tím, thu Xe Tiên dược trên cả nền cỏ xanh &amp; hang đá, bật Tháp đồng hồ miễn phí.</p>
-        </article>
-
-        <article class="card card-hover feat-card" data-cat="clan">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/clan_games.png" alt=""></div>
-            <span class="feat-tag both">Điều phối cùng Hội</span>
-          </div>
-          <h3>Trò chơi Hội 4.000 điểm tự động</h3>
-          <p>Quét 12 thẻ bằng hình ảnh + OCR, xếp hạng ưu tiên, tự mở Siêu quân bằng 25.000 Dầu đen, kẹp đúng số quân/phép yêu cầu rồi tự hoàn trả đội hình gốc.</p>
-        </article>
-
-        <article class="card card-hover feat-card" data-cat="clan">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/capital_hall.png" alt=""></div>
-            <span class="feat-tag both">Trực Hội 24/7</span>
-          </div>
-          <h3>Kinh đô Hội &amp; Đóng góp quân</h3>
-          <p>Tự chế tạo Vàng Kinh đô, góp công trình ưu tiên, tự đánh lượt Đột kích cuối tuần và trực cho quân/phép/cỗ máy đúng loại Hội yêu cầu.</p>
-        </article>
-
-        <article class="card card-hover feat-card" data-cat="pc">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/supercell_id.png" alt=""></div>
-            <span class="feat-tag both">Hồ sơ riêng từng acc</span>
-          </div>
-          <h3>Đa tài khoản Supercell ID</h3>
-          <p>Tự xoay vòng danh sách tài khoản theo thời gian, số trận hoặc khi hoàn thành điều kiện thông minh (đầy kho, đủ 4.000đ, xong Làng đêm/Kinh đô).</p>
-        </article>
-
-        <article class="card card-hover feat-card" data-cat="pc">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/emulators.png" alt=""></div>
-            <span class="feat-tag pc">Độc quyền Windows</span>
-          </div>
-          <h3>Đa giả lập &amp; Tắt màn hình PC</h3>
-          <p>Chạy song song hoặc xoay vòng nhiều LDPlayer cho PC yếu, cô lập dữ liệu từng máy và hỗ trợ tắt màn hình tiết kiệm điện mà bot vẫn chạy mượt.</p>
-        </article>
-
-        <article class="card card-hover feat-card" data-cat="home">
-          <div class="feat-head">
-            <div class="feat-ico"><img src="assets/layout.png" alt=""></div>
-            <span class="feat-tag both">Windows &amp; Android</span>
-          </div>
-          <h3>Sắp xếp nhà từ ảnh &amp; link</h3>
-          <p>Nhận diện sơ đồ trực tiếp từ ảnh chụp (hoặc dán link ảnh từ mạng), tự kéo tường &amp; công trình trong ô Căn cứ Chiến tranh rồi chép sang Làng chính.</p>
+          <h3>Nhiều tài khoản &amp; Mục tiêu rõ ràng</h3>
+          <p>Theo dõi tiến độ từng làng cùng lúc, điều phối sự kiện Hội và tự dừng an toàn khi hoàn thành chỉ tiêu.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Rush Hall 19 + Gmail biến thể &amp; tự lấy OTP IMAP</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>7 tab Quản lý Mục tiêu: Mục tiêu, Góp KĐ, TCH 50k, Cấp Hội</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Tự dừng khi đủ 100% &amp; báo tiến độ qua Telegram</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Đa giả lập song song/xoay vòng + Tắt màn hình PC</span></li>
+          </ul>
         </article>
       </div>
     </div>
   </section>
 
   <!-- ================================================ PLATFORM COMPARISON -->
-  <section class="band-alt" id="so-sanh">
+  <section id="so-sanh">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow blue">Chọn đúng phiên bản</span>
-        <h2>So sánh bản Windows &amp; bản Android</h2>
-        <p>Cả hai nền tảng đều dùng chung 1 hệ thống key và tích hợp đầy đủ tính năng farm, Đánh 3 Sao &amp; Sắp xếp nhà; bản PC bổ sung thêm đa giả lập và tắt màn hình.</p>
+        <h2>So sánh bản Windows &amp; bản Android.</h2>
+        <p>Cả hai phiên bản dùng chung 1 hệ thống key và tích hợp đầy đủ tính năng farm cốt lõi; bản PC mở rộng thêm bộ công cụ đa giả lập, Rush Hall 19, Quản lý Mục tiêu và Thư Ký Hội.</p>
       </div>
 
-      <div class="card compare-card">
+      <div class="compare-box">
         <div class="compare-wrap">
           <table class="cmp-table">
             <thead>
               <tr>
-                <th>Tính năng nổi bật</th>
+                <th>Tính năng &amp; Khả năng vận hành</th>
                 <th><span class="th-plat win"><svg><use href="#i-win"/></svg>Windows (LDPlayer 9)</span></th>
-                <th><span class="th-plat apk"><svg><use href="#i-android"/></svg>Android (Điện thoại / Cloud Phone)</span></th>
+                <th><span class="th-plat apk"><svg><use href="#i-android"/></svg>Android (Điện thoại / Cloud)</span></th>
               </tr>
             </thead>
             <tbody>
-              <tr><td>Farm Làng chính, Nâng tường &amp; Công trình (0 Ngọc)</td><td class="c-ok">✓ Đầy đủ</td><td class="c-ok">✓ Đầy đủ (1:1 .. 2,6:1)</td></tr>
-              <tr><td>Làng đêm 2.0 + Thu Xe Tiên dược (cỏ xanh &amp; hang đá)</td><td class="c-ok">✓ Đầy đủ</td><td class="c-ok">✓ Đầy đủ</td></tr>
-              <tr><td>Trò chơi Hội 4.000đ + Kinh đô Hội + Đóng góp quân</td><td class="c-ok">✓ Đầy đủ</td><td class="c-ok">✓ Đầy đủ</td></tr>
-              <tr><td>Đa tài khoản Supercell ID tự động chuyển thông minh</td><td class="c-ok">✓ Đầy đủ</td><td class="c-ok">✓ Đầy đủ</td></tr>
-              <tr><td>Đa giả lập (Song song &amp; Xoay vòng) + Tắt màn hình</td><td class="c-ok">✓ Có</td><td class="c-no">— Riêng bản PC</td></tr>
-              <tr><td>Sắp xếp nhà từ ảnh chụp / link mạng</td><td class="c-ok">✓ Có</td><td class="c-ok">✓ Đầy đủ</td></tr>
-              <tr><td>Tự động cập nhật trong app &amp; dùng chung hệ thống key</td><td class="c-ok">✓ Có (giữ userdata)</td><td class="c-ok">✓ Có (cài đè APK)</td></tr>
+              <tr>
+                <td>Farm Làng chính, Đánh 3 Sao, Nâng tường &amp; Công trình (0 Ngọc)</td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ (1:1–2,6:1)</span></td>
+              </tr>
+              <tr>
+                <td>Làng đêm 2.0 + Thu Xe Tiên dược (cỏ xanh &amp; hang đá)</td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+              </tr>
+              <tr>
+                <td>Trò chơi Hội 4.000đ + Kinh đô Hội + Đóng góp quân 24/7</td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+              </tr>
+              <tr>
+                <td>Đa tài khoản Supercell ID + Sắp xếp nhà từ ảnh / link</td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+              </tr>
+              <tr>
+                <td>Rush Hall 19 &amp; Auto-OTP Supercell ID (Gmail IMAP)</td>
+                <td><span class="cell-status pro"><svg aria-hidden="true"><use href="#i-spark"/></svg>Độc quyền PC</span></td>
+                <td><span class="cell-status no"><svg aria-hidden="true"><use href="#i-minus"/></svg>Riêng bản PC</span></td>
+              </tr>
+              <tr>
+                <td>Quản lý Mục tiêu (7 công cụ) &amp; Thư Ký Hội Xếp War</td>
+                <td><span class="cell-status pro"><svg aria-hidden="true"><use href="#i-spark"/></svg>Độc quyền PC</span></td>
+                <td><span class="cell-status no"><svg aria-hidden="true"><use href="#i-minus"/></svg>Riêng bản PC</span></td>
+              </tr>
+              <tr>
+                <td>Đa giả lập (Song song / Xoay vòng) + Tắt màn hình tiết kiệm điện</td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Đầy đủ</span></td>
+                <td><span class="cell-status no"><svg aria-hidden="true"><use href="#i-minus"/></svg>Riêng bản PC</span></td>
+              </tr>
+              <tr>
+                <td>Tự động cập nhật trong app &amp; dùng chung hệ thống key</td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Giữ nguyên userdata</span></td>
+                <td><span class="cell-status ok"><svg aria-hidden="true"><use href="#i-check"/></svg>Cài đè APK trực tiếp</span></td>
+              </tr>
             </tbody>
           </table>
         </div>
         <div class="compare-foot">
-          <span>Sẵn sàng cài đặt ngay — hỗ trợ Windows 10/11 (64-bit) và Android 7.0 – 15.</span>
+          <span>Hỗ trợ <b>Windows 10/11 (64-bit)</b> và <b>Android 7.0 – 15</b> (không yêu cầu root).</span>
           <div class="compare-foot-btns">
             <a class="btn small" data-dl="win" href="#cai-dat"><svg><use href="#i-win"/></svg>Tải Windows</a>
-            <a class="btn small green" data-dl="apk" href="#cai-dat"><svg><use href="#i-android"/></svg>Tải Android APK</a>
+            <a class="btn small jade" data-dl="apk" href="#cai-dat"><svg><use href="#i-android"/></svg>Tải Android APK</a>
           </div>
         </div>
       </div>
@@ -307,28 +659,27 @@
   </section>
 
   <!-- =============================================== INTERACTIVE TOOLS -->
-  <section id="cong-cu">
+  <section class="band-soft" id="cong-cu">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Tiện ích miễn phí ngay trên trình duyệt</span>
-        <h2>Ước tính Max Tường &amp; Kiểm tra Màn hình</h2>
-        <p>Tất cả tính toán chạy 100% cục bộ ngay trên trình duyệt của bạn — không gửi bất kỳ dữ liệu nào ra ngoài.</p>
+        <h2>Ước tính Max Tường &amp; Kiểm tra Màn hình.</h2>
+        <p>Tiện ích miễn phí chạy 100% cục bộ ngay trên trình duyệt của bạn — không gửi bất kỳ dữ liệu nào ra ngoài.</p>
       </div>
 
       <div class="tools-grid">
-        <div class="card tool-card">
+        <div class="tool-card">
           <div class="tool-head">
             <div class="tool-ico"><img src="assets/wall.png" alt="Tường"></div>
             <div>
               <h3>Máy tính Ước tính Thời gian Max Tường</h3>
-              <p>Tính tổng Vàng/Dầu cần thiết và số ngày treo NHClash để hoàn thành bộ tường</p>
+              <p>Dự toán tổng Vàng/Dầu cần thiết và số ngày treo NHClash hoàn thành bộ tường</p>
             </div>
           </div>
 
           <div class="calc-form">
             <div class="calc-row">
               <div class="field">
-                <label for="calc-lvl">Nâng cấp tường</label>
+                <label for="calc-lvl">Cấp nâng tường</label>
                 <select id="calc-lvl">
                   <option value="1000000">Cấp 12 → 13 (1.000.000 / đoạn)</option>
                   <option value="2000000">Cấp 13 → 14 (2.000.000 / đoạn)</option>
@@ -378,44 +729,44 @@
             </div>
             <div>
               <div class="co-label">Dự kiến hoàn thành</div>
-              <div class="co-val accent-green" id="out-days">—</div>
+              <div class="co-val accent-jade" id="out-days">—</div>
             </div>
           </div>
-          <div class="calc-tip" id="out-tip"></div>
+          <div class="note-box gold" id="out-tip"></div>
         </div>
 
-        <div class="card tool-card">
+        <div class="tool-card">
           <div class="tool-head">
             <div class="tool-ico"><img src="assets/town_hall.png" alt="Tỉ lệ màn hình"></div>
             <div>
               <h3>Kiểm tra Tỉ lệ Màn hình Thiết bị</h3>
-              <p>Đọc trực tiếp kích thước màn hình trên máy bạn (100% offline)</p>
+              <p>Đo trực tiếp kích thước hiển thị ngay trên máy bạn (100% offline)</p>
             </div>
           </div>
 
           <div class="ratio-box">
-            <button class="btn small" id="btn-check-ratio" type="button">Kiểm tra màn hình hiện tại</button>
+            <button class="btn soft-blue small" id="btn-check-ratio" type="button">Kiểm tra màn hình hiện tại</button>
             <div class="ratio-result" id="ratio-result">
-              Bấm nút trên để kiểm tra xem tỉ lệ màn hình máy bạn đã được NHClash tối ưu sẵn hay chưa.
+              Bấm nút trên để kiểm tra xem tỉ lệ màn hình máy bạn đã nằm trong vùng tối ưu của NHClash hay chưa.
             </div>
           </div>
 
-          <div class="ratio-label">Các tỉ lệ đã kiểm thử &amp; hỗ trợ chuẩn:</div>
+          <div class="ratio-label">Các tỉ lệ đã kiểm thử &amp; cân tọa độ chuẩn:</div>
           <div class="ratio-chips">
             <span>1:1 (900×900)</span>
             <span>4:3 (1200×900)</span>
             <span>16:10 (2880×1800)</span>
             <span>16:9 (1600×900)</span>
             <span>720p (1280×720)</span>
-            <span>19:9 (1900×900 Samsung)</span>
+            <span>19:9 (Samsung)</span>
             <span>20:9 (2400×1080)</span>
             <span>20.5:9 (1640×720)</span>
             <span>2.2:1 (3168×1440)</span>
             <span>2.6:1 (2808×1080)</span>
           </div>
 
-          <div class="tip">
-            Hỗ trợ cả điện thoại có <b>camera đục lỗ / tai thỏ 1 bên</b> và <b>thanh điều hướng 3 nút</b> (Samsung, Xiaomi, Oppo, Vivo, Realme…).
+          <div class="note-box blue">
+            Hỗ trợ cả điện thoại có <b>camera đục lỗ / tai thỏ 1 bên</b> và <b>thanh điều hướng 3 nút</b> (Samsung, Xiaomi, Oppo, Vivo, Realme, Cloud Phone…).
           </div>
         </div>
       </div>
@@ -423,72 +774,71 @@
   </section>
 
   <!-- ============================================================== GUIDE -->
-  <section class="band-alt" id="cai-dat">
+  <section id="cai-dat">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow green">Cài nhanh trong 5 phút</span>
-        <h2>Hướng dẫn cài đặt từng bước</h2>
-        <p>Chọn đúng nền tảng bạn đang dùng — không cần root điện thoại, không cần cài Python trên máy tính.</p>
+        <h2>Cài đặt hoàn chỉnh trong 5 phút.</h2>
+        <p>Chọn nền tảng bạn đang dùng — không cần root điện thoại, không cần cài Python trên máy tính.</p>
       </div>
 
       <div class="tabs" role="tablist">
-        <button class="tab" role="tab" id="tab-win" aria-controls="panel-win" aria-selected="true"><svg><use href="#i-win"/></svg>Windows · LDPlayer</button>
-        <button class="tab" role="tab" id="tab-apk" aria-controls="panel-apk" aria-selected="false"><svg><use href="#i-android"/></svg>Android · Điện thoại</button>
+        <button class="tab" role="tab" id="tab-win" aria-controls="panel-win" aria-selected="true"><svg><use href="#i-win"/></svg>Windows · LDPlayer 9</button>
+        <button class="tab" role="tab" id="tab-apk" aria-controls="panel-apk" aria-selected="false"><svg><use href="#i-android"/></svg>Android · Điện thoại / Cloud</button>
       </div>
 
       <div class="panel" id="panel-win" role="tabpanel" aria-labelledby="tab-win">
         <div class="need">
           <div><b>Windows 10 / 11 (64-bit)</b>Chạy thẳng file NHClash.exe</div>
           <div><b>Giả lập LDPlayer 9</b>Tải miễn phí tại ldplayer.net</div>
-          <div><b>Game để Tiếng Việt</b>Bot đọc giao diện tiếng Việt</div>
+          <div><b>Game để Tiếng Việt</b>Bot nhận diện giao diện tiếng Việt</div>
         </div>
         <ol class="steps">
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Cài LDPlayer 9 và Clash of Clans</h3></div>
-            <p>Cài Clash of Clans từ CH Play trong LDPlayer, đăng nhập làng của bạn rồi chỉnh: <span class="path">Cài đặt game → Ngôn ngữ → Tiếng Việt</span>.</p>
+            <p>Cài Clash of Clans từ CH Play trong LDPlayer, đăng nhập làng của bạn rồi chỉnh: <span class="path">Cài đặt game / Ngôn ngữ / Tiếng Việt</span>.</p>
           </li>
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Chỉnh độ phân giải &amp; bật ADB</h3></div>
-            <p>Độ phân giải chuẩn: <span class="path">Cài đặt LDPlayer → Nâng cao → Máy tính bảng 1600 × 900 (DPI 240)</span>.</p>
-            <p>Bật ADB: <span class="path">Cài đặt LDPlayer → Khác → Gỡ lỗi ADB → Kết nối cục bộ</span> rồi khởi động lại giả lập.</p>
+            <p>Độ phân giải chuẩn: <span class="path">Cài đặt LDPlayer / Nâng cao / Máy tính bảng 1600 × 900 (DPI 240)</span>.</p>
+            <p>Bật ADB: <span class="path">Cài đặt LDPlayer / Khác / Gỡ lỗi ADB / Kết nối cục bộ</span> rồi khởi động lại giả lập.</p>
           </li>
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Tải và giải nén NHClash</h3></div>
-            <p>Tải <b>NHClash-Windows.zip</b>, bấm chuột phải → <b>Giải nén tất cả</b> ra một thư mục riêng, sau đó mở <b>NHClash.exe</b>.</p>
-            <div class="tip warn">Nếu Windows hiện "Windows đã bảo vệ PC": bấm <b>Thông tin thêm → Vẫn chạy</b> (app chưa mua chứng chỉ ký số thương mại nên SmartScreen cảnh báo nhầm).</div>
+            <p>Tải <b>NHClash-Windows.zip</b>, bấm chuột phải chọn <b>Giải nén tất cả</b> ra một thư mục riêng, sau đó mở <b>NHClash.exe</b>.</p>
+            <div class="note-box gold">Nếu Windows hiện "Windows đã bảo vệ PC": bấm <b>Thông tin thêm</b> rồi chọn <b>Vẫn chạy</b> (app chưa mua chứng chỉ ký số thương mại nên SmartScreen cảnh báo nhầm).</div>
             <a class="btn small" data-dl="win" href="#">Tải NHClash-Windows.zip</a>
           </li>
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Kích hoạt key &amp; Bấm Bắt đầu (F5)</h3></div>
-            <p>Mở app lần đầu sẽ hiện <b>Mã máy</b> → sao chép gửi admin để nhận key → dán key bấm <b>Kích hoạt</b> → mở game ở màn hình làng và bấm <b>Bắt đầu (F5)</b>.</p>
+            <p>Mở app lần đầu sẽ hiện <b>Mã máy</b>. Sao chép gửi admin nhận key, dán key bấm <b>Kích hoạt</b>, mở game ở màn hình làng và bấm <b>Bắt đầu (F5)</b>.</p>
           </li>
         </ol>
       </div>
 
       <div class="panel" id="panel-apk" role="tabpanel" aria-labelledby="tab-apk" hidden>
         <div class="need">
-          <div><b>Android 7.0 trở lên</b>Hoàn toàn không cần root</div>
+          <div><b>Android 7.0 – 15</b>Hoàn toàn không cần root</div>
           <div><b>Clash of Clans đã cài</b>Đăng nhập sẵn tài khoản</div>
-          <div><b>Game để Tiếng Việt</b>Tự cân chuẩn mọi tỉ lệ 1:1..2,6:1</div>
+          <div><b>Game để Tiếng Việt</b>Tự cân chuẩn mọi tỉ lệ 1:1–2,6:1</div>
         </div>
         <ol class="steps">
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Tải &amp; cài đặt NHClash.apk</h3></div>
             <p>Mở file <b>NHClash.apk</b> vừa tải, bật cho phép <b>Cài ứng dụng không rõ nguồn gốc</b>. Nếu Play Protect hiện cảnh báo, chọn <b>Vẫn cài</b>.</p>
-            <a class="btn small green" data-dl="apk" href="#">Tải NHClash.apk</a>
+            <a class="btn small jade" data-dl="apk" href="#">Tải NHClash.apk</a>
           </li>
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Kích hoạt key bản quyền</h3></div>
-            <p>Mở NHClash, sao chép <b>Mã máy</b> gửi admin nhận key → dán vào ô kích hoạt → bấm <b>Kích hoạt</b>.</p>
+            <p>Mở NHClash, sao chép <b>Mã máy</b> gửi admin nhận key, dán vào ô kích hoạt rồi bấm <b>Kích hoạt</b>.</p>
           </li>
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Bật Trợ năng (Accessibility)</h3></div>
-            <p>Bấm <b>Bắt đầu</b> → <b>Mở Trợ năng</b> → chọn <b>NHClash</b> → <b>Bật</b>.</p>
-            <div class="tip">Android 13+ nếu bị mờ nút bật ("Cài đặt bị hạn chế"): vào <span class="path">Cài đặt → Ứng dụng → NHClash → ⋮ (góc trên phải) → Cho phép cài đặt bị hạn chế</span> rồi quay lại bật Trợ năng.</div>
+            <p>Bấm <b>Bắt đầu</b>, chọn <b>Mở Trợ năng</b>, tìm <b>NHClash</b> và gạt <b>Bật</b>.</p>
+            <div class="note-box blue">Android 13+ nếu bị mờ nút bật ("Cài đặt bị hạn chế"): vào <span class="path">Cài đặt / Ứng dụng / NHClash / ⋮ / Cho phép cài đặt bị hạn chế</span> rồi quay lại bật Trợ năng.</div>
           </li>
-          <li class="card step">
+          <li class="step">
             <div class="step-head"><h3>Cấp quyền quay màn hình &amp; Chạy bot</h3></div>
-            <p>Quay lại app bấm <b>Bắt đầu</b> → chọn <b>Toàn bộ màn hình</b> (trên Android 14+, không chọn "Một ứng dụng"). App tự mở game kèm nút nổi <b>▶ / ⏸ / ■</b> tiện lợi.</p>
+            <p>Quay lại app bấm <b>Bắt đầu</b>, chọn <b>Toàn bộ màn hình</b> (trên Android 14+, không chọn "Một ứng dụng"). App tự mở game kèm cụm nút nổi tiện lợi.</p>
           </li>
         </ol>
       </div>
@@ -496,56 +846,58 @@
   </section>
 
   <!-- ================================================================ KEY -->
-  <section id="key">
+  <section class="band-warm" id="key">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Kích hoạt nhanh</span>
-        <h2>Nhận key bản quyền</h2>
-        <p>Mỗi key gắn cố định theo thiết bị; cả bản Windows và Android đều dùng chung 1 hệ thống key.</p>
+        <h2>Kích hoạt key bản quyền trong 3 bước.</h2>
+        <p>Mỗi key gắn cố định theo thiết bị; cả bản Windows PC lẫn Android APK đều dùng chung một hệ thống key và được hỗ trợ trực tiếp.</p>
       </div>
+
       <div class="key-grid">
-        <div class="card key-step"><div class="num">01</div><h3>Sao chép Mã máy</h3><p>Mở NHClash, màn hình kích hoạt hiện sẵn <b>Mã máy</b> — chỉ cần bấm 1 nút Sao chép.</p></div>
-        <div class="card key-step"><div class="num">02</div><h3>Gửi cho Admin</h3><p>Nhắn mã máy cho admin hoặc người giới thiệu NHClash qua kênh bên dưới.</p></div>
-        <div class="card key-step"><div class="num">03</div><h3>Dán key &amp; Chạy</h3><p>Dán key nhận được vào app, bấm <b>Kích hoạt</b> là sẵn sàng chạy ngay.</p></div>
+        <div class="key-step"><div class="num">1</div><h3>Sao chép Mã máy</h3><p>Mở NHClash, màn hình kích hoạt hiển thị sẵn <b>Mã máy</b> chỉ cần một chạm sao chép.</p></div>
+        <div class="key-step"><div class="num">2</div><h3>Gửi cho Admin</h3><p>Nhắn mã máy cho admin hoặc người giới thiệu NHClash qua kênh liên hệ chính thức bên dưới.</p></div>
+        <div class="key-step"><div class="num">3</div><h3>Dán key &amp; Chạy</h3><p>Dán mã key nhận được vào app, bấm <b>Kích hoạt</b> là toàn bộ mô-đun sẵn sàng hoạt động.</p></div>
       </div>
-      <div class="card contact" id="contact">
-        <p id="contact-text">Liên hệ admin để nhận key:</p>
+
+      <div class="contact" id="contact">
+        <p id="contact-text">Liên hệ admin qua kênh chính thức để nhận key và tư vấn gói phù hợp:</p>
+        <div class="contact-btns" id="contact-btns"></div>
       </div>
-      <div class="tip" style="margin-top:14px">
+
+      <div class="note-box blue" style="margin-top:14px">
         Trước khi mua hoặc kích hoạt key, vui lòng đọc kỹ <a href="terms.html">Điều khoản Sử dụng &amp; Chính sách Hoàn tiền</a> và <a href="privacy.html">Chính sách Bảo mật</a>. Sử dụng công cụ tự động hóa bên thứ ba là quyết định tự nguyện của người dùng.
       </div>
     </div>
   </section>
 
   <!-- =============================================== RELEASE STATUS & SHA -->
-  <section class="band-alt" id="cap-nhat">
+  <section class="band-soft" id="cap-nhat">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow blue">Minh bạch &amp; Xác minh file tải</span>
-        <h2>Trạng thái phiên bản &amp; Lịch sử cập nhật</h2>
-        <p>Tự động đồng bộ từ trang phát hành chính thức — kèm mã kiểm tra SHA-256 để bạn tự đối chiếu file tải về.</p>
+        <h2>Phiên bản chính thức &amp; Xác minh SHA-256.</h2>
+        <p>Dữ liệu tự động đồng bộ từ kênh phát hành GitHub — kèm mã kiểm tra toàn vẹn tệp để bạn đối chiếu trước khi cài đặt.</p>
       </div>
 
       <div class="status-grid">
-        <div class="card release-card" style="--accent: var(--gold);">
-          <h3><span>Bản Windows (PC)</span><span class="pill" id="rel-win-ver">Đang tải…</span></h3>
+        <div class="release-card">
+          <h3><span>Bản Windows (PC)</span><span class="pill gold" id="rel-win-ver">Đang tải…</span></h3>
           <div class="rel-meta">Dung lượng: <b class="mono" id="rel-win-size">—</b> · Cập nhật: <b id="rel-win-date">—</b></div>
           <div class="hash-box">
             <span id="rel-win-sha">SHA-256: Đang đọc từ GitHub…</span>
-            <button class="copy-btn" type="button" data-copy="rel-win-sha">Chép</button>
+            <button class="copy-btn" type="button" data-copy="rel-win-sha">Sao chép</button>
           </div>
         </div>
-        <div class="card release-card" style="--accent: var(--green);">
-          <h3><span>Bản Android (APK)</span><span class="pill green" id="rel-apk-ver">Đang tải…</span></h3>
+        <div class="release-card">
+          <h3><span>Bản Android (APK)</span><span class="pill jade" id="rel-apk-ver">Đang tải…</span></h3>
           <div class="rel-meta">Dung lượng: <b class="mono" id="rel-apk-size">—</b> · Mã bản: <b class="mono" id="rel-apk-code">—</b></div>
           <div class="hash-box">
             <span id="rel-apk-sha">SHA-256: Đang đọc từ GitHub…</span>
-            <button class="copy-btn" type="button" data-copy="rel-apk-sha">Chép</button>
+            <button class="copy-btn" type="button" data-copy="rel-apk-sha">Sao chép</button>
           </div>
         </div>
       </div>
 
-      <div class="card changes-card" id="changes">
+      <div class="changes-card" id="changes">
         <h3 id="changes-title">Ghi chú bản phát hành mới nhất</h3>
         <ul id="changes-list"><li>Đang tải ghi chú cập nhật mới nhất…</li></ul>
       </div>
@@ -556,33 +908,86 @@
   <section id="hoi-dap">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Giải đáp nhanh</span>
-        <h2>Câu hỏi thường gặp</h2>
-        <p>Tìm nhanh các câu hỏi phổ biến về an toàn tài nguyên, cài đặt trên Windows/Android và cập nhật phần mềm.</p>
+        <h2>Câu hỏi thường gặp.</h2>
+        <p>Tìm nhanh giải đáp về cơ chế chặn Ngọc, Rush Hall 19, Quản lý Mục tiêu, cài đặt Windows/Android và chính sách bảo mật.</p>
       </div>
 
-      <div class="faq-search">
-        <svg><use href="#i-search"/></svg>
-        <input id="faq-filter" type="search" placeholder="Tìm nhanh: ngọc, tường, 720p, trợ năng, smart app control, xe dầu, bảo mật…">
+      <div class="faq-controls">
+        <div class="faq-search">
+          <svg aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="faq-filter" type="search" placeholder="Tìm nhanh: ngọc, tường, rush hall 19, mục tiêu, trợ năng, bảo mật…">
+        </div>
+        <div class="faq-tags" aria-label="Từ khóa gợi ý">
+          <button class="faq-tag" type="button" data-faq-q="ngọc">An toàn Ngọc</button>
+          <button class="faq-tag" type="button" data-faq-q="rush">Rush Hall 19</button>
+          <button class="faq-tag" type="button" data-faq-q="mục tiêu">Quản lý Mục tiêu</button>
+          <button class="faq-tag" type="button" data-faq-q="trợ năng">Android Trợ năng</button>
+          <button class="faq-tag" type="button" data-faq-q="bảo mật">Bảo mật</button>
+        </div>
       </div>
 
       <div class="faq" id="faq-list">
-        <details class="card"><summary>NHClash có thu thập thông tin cá nhân hay tài khoản game không?</summary>
-          <div class="ans"><p><b>Trong ứng dụng &amp; trang web: tuyệt đối không.</b> Ứng dụng không đọc email, số điện thoại, Supercell ID, mật khẩu hay lịch sử chơi của bạn; hình ảnh màn hình chỉ xử lý tức thì trong RAM rồi hủy ngay. Khi bạn chủ động nhắn tin mua key/hỗ trợ, thông tin bạn gửi chỉ dùng để cấp key và bảo hành. Xem chi tiết tại <a href="privacy.html">Chính sách Bảo mật</a>.</p></div></details>
-        <details class="card"><summary>Bot có cơ chế hạn chế bấm nhầm Ngọc hay Nhẫn tường không?</summary>
-          <div class="ans"><p>Có. Mọi thao tác nâng tường, nâng công trình và mở Siêu quân đều có nhiều lớp kiểm tra biểu tượng tài nguyên &amp; màu nút trước khi bấm; khi phát hiện biểu tượng Ngọc hay Nhẫn tường sẽ tự động hủy ngay. Tuy vậy, sau mỗi bản cập nhật giao diện lớn của game, bạn vẫn nên bật chế độ <b>Chạy thử</b> trước để kiểm tra.</p></div></details>
-        <details class="card"><summary>Windows báo "Smart App Control" hoặc diệt virus cảnh báo nhầm?</summary>
-          <div class="ans"><p>Do file <code>NHClash.exe</code> chưa mua chứng chỉ ký số thương mại nên Windows Defender / SmartScreen đôi khi hiện cảnh báo với phần mềm mới. Với SmartScreen: bấm <b>Thông tin thêm → Vẫn chạy</b>. Với <b>Smart App Control</b> trên Windows 11: Start → gõ <b>Smart App Control</b> → chuyển sang <b>Off</b>, hoặc cài bản Android (<code>NHClash.apk</code>) ngay trong LDPlayer.</p></div></details>
-        <details class="card"><summary>Nâng tường tự động hoạt động thế nào &amp; cần điều kiện gì?</summary>
-          <div class="ans"><p>Bật ở mục <b>Làng &amp; Nâng cấp</b>. Game cần tối thiểu <b>1 thợ xây rảnh</b> để nâng tường. Khi kho Vàng hoặc Dầu đạt ~90%, bot tự mở bảng thợ xây, chọn nhiều đoạn tường cùng cấp và nâng liên tiếp cho tới mức "Giữ lại" bạn đặt rồi quay lại farm tiếp.</p></div></details>
-        <details class="card"><summary>Xe Tiên dược (xe dầu) Làng đêm có nhận được trên phông cỏ xanh &amp; màn hình lạ không?</summary>
-          <div class="ans"><p>Có. Từ bản mới nhất, bộ nhận diện Xe Tiên dược hỗ trợ cả phông cỏ xanh mặc định lẫn phông hang đá, phủ đầy đủ các tỉ lệ 1:1..2,6:1 (bao gồm 720p và Samsung 19:9), tự thu nhỏ 2 lần và định vị lại theo Thuyền Thợ xây khi xe khuất góc.</p></div></details>
-        <details class="card"><summary>Cập nhật bản mới có bị mất cài đặt hay key không?</summary>
-          <div class="ans"><p>Không. Cả Windows lẫn Android đều tích hợp sẵn nút <b>Tự động cập nhật</b> trong app, tự động giữ nguyên 100% key và thư mục cấu hình <code>userdata</code>. Nếu cập nhật thủ công: Windows giải nén đè (giữ thư mục <code>userdata</code>), Android cài đè file APK mới trực tiếp.</p></div></details>
-        <details class="card"><summary>Đang mở game trên điện thoại khác thì bot báo mất kết nối?</summary>
-          <div class="ans"><p>Clash of Clans chỉ cho phép 1 thiết bị đăng nhập 1 tài khoản tại cùng thời điểm. Khi bạn muốn tự chơi tay, hãy tạm dừng hoặc dừng bot trước.</p></div></details>
-        <details class="card"><summary>Có cần root điện thoại Android không?</summary>
-          <div class="ans"><p>Không cần root. NHClash chỉ sử dụng quyền Trợ năng (Accessibility) để chạm màn hình và quyền Quay màn hình để đọc hình ảnh game cục bộ ngay trên máy.</p></div></details>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>NHClash có thu thập thông tin cá nhân hay tài khoản game không?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p><b>Trong ứng dụng và trang web: tuyệt đối không.</b> Ứng dụng không đọc email, số điện thoại, Supercell ID, mật khẩu hay lịch sử chơi của bạn; hình ảnh màn hình chỉ xử lý tức thì trong RAM rồi hủy ngay. Khi bạn chủ động nhắn tin mua key hoặc hỗ trợ, thông tin bạn gửi chỉ dùng để cấp key và bảo hành. Xem chi tiết tại <a href="privacy.html">Chính sách Bảo mật</a>.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Bot có cơ chế hạn chế bấm nhầm Ngọc hay Nhẫn tường không?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Có. Mọi thao tác nâng tường, nâng công trình và mở Siêu quân đều có nhiều lớp kiểm tra biểu tượng tài nguyên và màu nút trước khi bấm; khi phát hiện biểu tượng Ngọc hay Nhẫn tường sẽ tự động hủy ngay. Sau mỗi bản cập nhật giao diện lớn của game, bạn nên bật chế độ <b>Chạy thử</b> trước để kiểm tra.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Chức năng Rush Hall 19 &amp; Auto-OTP Supercell ID hoạt động như thế nào?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Trên bản Windows PC, <b>Rush Hall 19</b> cho phép chọn mốc Nhà chính mục tiêu bất kỳ từ TH3 đến TH19, tạo sẵn danh sách Gmail biến thể đổ về 1 hộp thư gốc và kết nối IMAP SSL (App Password mã hóa cục bộ bằng Windows DPAPI) để tự đọc mã OTP gắn Supercell ID, kèm bảng đếm trực tiếp số acc Đang chờ, Đang tạo, Đang Rush, Đã xong và Bị hủy.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Bộ Quản lý Mục tiêu và Thư Ký Hội hỗ trợ gì cho người chơi đa acc &amp; Chủ Hội?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p><b>Quản lý Mục tiêu</b> tích hợp 7 công cụ chuyên sâu: theo dõi mục tiêu từng tài khoản tự dừng khi đủ 100%, kế hoạch Góp Vàng Kinh Đô, phối hợp đạt 50.000đ Trò chơi Hội, Lộ trình Cấp Hội Lv1–20, Đẩy Cúp / Fake Legends, Bơm Siêu Quân XP và Cày Sự Kiện Quặng — kèm gửi báo cáo tiến độ qua Telegram. <b>Thư Ký Hội</b> tự quét điểm danh, chấm điểm chọn đội hình War 5v5–50v50, chụp tin nhắn và gửi báo cáo thẳng lên kênh Chat Liên Minh.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Windows báo "Smart App Control" hoặc diệt virus cảnh báo nhầm?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Do file <code>NHClash.exe</code> chưa mua chứng chỉ ký số thương mại nên Windows Defender / SmartScreen đôi khi cảnh báo với phần mềm mới. Với SmartScreen: bấm <b>Thông tin thêm</b> rồi chọn <b>Vẫn chạy</b>. Với <b>Smart App Control</b> trên Windows 11: mở Start, gõ <b>Smart App Control</b> và chuyển sang <b>Off</b>, hoặc cài bản Android (<code>NHClash.apk</code>) ngay trong LDPlayer.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Nâng tường tự động hoạt động thế nào và cần điều kiện gì?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Bật ở mục <b>Làng &amp; Nâng cấp</b>. Game cần tối thiểu <b>1 thợ xây rảnh</b> để nâng tường. Khi kho Vàng hoặc Dầu đạt ~90%, bot tự mở bảng thợ xây, chọn nhiều đoạn tường cùng cấp và nâng liên tiếp cho tới mức "Giữ lại" bạn đặt rồi quay lại farm tiếp.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Xe Tiên dược Làng đêm có nhận được trên phông cỏ xanh &amp; màn hình lạ không?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Có. Bộ nhận diện Xe Tiên dược hỗ trợ cả phông cỏ xanh mặc định lẫn phông hang đá, phủ đầy đủ các tỉ lệ 1:1–2,6:1 (bao gồm 720p và Samsung 19:9), tự thu nhỏ 2 lần và định vị lại theo Thuyền Thợ xây khi xe khuất góc.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Cập nhật bản mới có bị mất cài đặt hay key không?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Không. Cả Windows lẫn Android đều tích hợp sẵn nút <b>Tự động cập nhật</b> trong app, giữ nguyên 100% key và thư mục cấu hình <code>userdata</code>. Nếu cập nhật thủ công: Windows giải nén đè (giữ thư mục <code>userdata</code>), Android cài đè file APK mới trực tiếp.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Đang mở game trên điện thoại khác thì bot báo mất kết nối?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Clash of Clans chỉ cho phép 1 thiết bị đăng nhập 1 tài khoản tại cùng thời điểm. Khi bạn muốn tự chơi tay, hãy tạm dừng hoặc dừng bot trước.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Có cần root điện thoại Android không?</span><span class="faq-plus" aria-hidden="true"><svg width="15" height="15"><use href="#i-plus"/></svg></span></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p>Không cần root. NHClash chỉ sử dụng quyền Trợ năng (Accessibility) để chạm màn hình và quyền Quay màn hình để đọc hình ảnh game cục bộ ngay trên máy.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= FINAL CTA -->
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-card">
+        <span class="pill jade"><svg class="ico-svg" aria-hidden="true"><use href="#i-shield"/></svg>100% cục bộ · Xác minh SHA-256</span>
+        <h2>Bắt đầu trải nghiệm NHClash ngay hôm nay.</h2>
+        <p>Tải bản phát hành mới nhất cho Windows hoặc Android, cài đặt gọn trong 5 phút và sử dụng chung một hệ thống key duy nhất.</p>
+        <div class="cta">
+          <a class="btn" data-dl="win" href="#cai-dat">
+            <svg><use href="#i-win"/></svg>
+            <span class="label">Tải bản Windows<small>NHClash-Windows.zip</small></span>
+          </a>
+          <a class="btn jade" data-dl="apk" href="#cai-dat">
+            <svg><use href="#i-android"/></svg>
+            <span class="label">Tải bản Android<small>NHClash.apk · 0 root</small></span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -596,35 +1001,47 @@
           <img src="assets/logo.png" alt="NHClash">
           <span>NHClash<small>0 thu thập dữ liệu</small></span>
         </a>
-        <p class="foot-desc">Công cụ hỗ trợ tự động hóa thao tác màn hình độc lập cho Windows (LDPlayer) và Android. Không liên kết, không được tài trợ hay chứng thực bởi Supercell Oy.</p>
+        <p class="foot-desc">Nền tảng hỗ trợ tự động hóa thao tác màn hình độc lập cho Windows (LDPlayer) và Android. Không liên kết, không được tài trợ hay chứng thực bởi Supercell Oy.</p>
       </div>
       <div class="foot-col">
-        <h4>Điều hướng</h4>
+        <h4>Sản phẩm</h4>
         <ul>
           <li><a href="#tai-ve">Tải NHClash</a></li>
           <li><a href="#tinh-nang">Tính năng nổi bật</a></li>
+          <li><a href="#giai-phap">Giải pháp sử dụng</a></li>
           <li><a href="#so-sanh">So sánh Windows &amp; Android</a></li>
-          <li><a href="#cong-cu">Ước tính Max Tường</a></li>
-          <li><a href="#cai-dat">Hướng dẫn cài đặt</a></li>
-          <li><a href="#cap-nhat">Phiên bản &amp; SHA-256</a></li>
         </ul>
       </div>
       <div class="foot-col">
-        <h4>Pháp lý &amp; Quyền riêng tư</h4>
+        <h4>Tiện ích &amp; Hỗ trợ</h4>
         <ul>
-          <li><a href="privacy.html">Chính sách Bảo mật (0 thu thập)</a></li>
-          <li><a href="terms.html">Điều khoản Sử dụng</a></li>
+          <li><a href="#cong-cu">Ước tính Max Tường</a></li>
+          <li><a href="#cai-dat">Hướng dẫn cài đặt</a></li>
+          <li><a href="#cap-nhat">Phiên bản &amp; SHA-256</a></li>
           <li><a href="#hoi-dap">Câu hỏi thường gặp</a></li>
-          <li><a href="#key">Hướng dẫn kích hoạt key</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Pháp lý &amp; Bản quyền</h4>
+        <ul>
+          <li><a href="privacy.html">Chính sách Bảo mật</a></li>
+          <li><a href="terms.html">Điều khoản Sử dụng</a></li>
+          <li><a href="#key">Hướng dẫn nhận key</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 NHClash · Trang web tĩnh 0 Cookie · 0 Analytics · 0 Theo dõi.</span>
+      <span>© 2026–2027 NHClash · Trang web tĩnh 0 Cookie · 0 Analytics · 0 Theo dõi.</span>
       <span>Clash of Clans là thương hiệu đã đăng ký của Supercell. Sử dụng công cụ bên thứ ba là quyết định tự nguyện của người dùng.</span>
     </div>
   </div>
 </footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="back-top" id="back-top" type="button" aria-label="Lên đầu trang" title="Lên đầu trang">
+  <svg width="18" height="18"><use href="#i-up"/></svg>
+</button>
 
 <script>
 /* ===== Cấu hình trang (tools/publish_web.py tự điền "repo"; thông tin liên hệ sửa trực tiếp tại đây) ===== */
@@ -642,6 +1059,17 @@ const FILES = { win: "NHClash-Windows.zip", apk: "NHClash.apk" };
 (function () {
   "use strict";
 
+  // ---- Toast helper
+  const toastEl = document.getElementById("toast");
+  let toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
+  }
+
   // ---- Mobile nav menu
   const navToggle = document.getElementById("nav-toggle");
   const navLinks = document.getElementById("nav-links");
@@ -656,16 +1084,95 @@ const FILES = { win: "NHClash-Windows.zip", apk: "NHClash.apk" };
     }));
   }
 
-  // ---- Feature category filter
+  // ---- 60fps rAF Scroll progress, header hairline, back-to-top & nav spy
+  const scrollBar = document.getElementById("scroll-bar");
+  const header = document.getElementById("site-header");
+  const backTop = document.getElementById("back-top");
+  const navAnchors = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+  const spySections = navAnchors.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  let scrollRaf = 0;
+
+  function updateScroll() {
+    scrollRaf = 0;
+    const y = window.scrollY || document.documentElement.scrollTop;
+    const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    if (scrollBar) scrollBar.style.transform = `scaleX(${Math.min(1, Math.max(0, y / max)).toFixed(4)})`;
+    if (header) header.classList.toggle("scrolled", y > 8);
+    if (backTop) backTop.classList.toggle("show", y > 520);
+
+    let activeId = "";
+    for (const sec of spySections) {
+      if (sec.offsetTop - 130 <= y) activeId = "#" + sec.id;
+    }
+    navAnchors.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === activeId));
+  }
+  function onScroll() {
+    if (!scrollRaf) scrollRaf = requestAnimationFrame(updateScroll);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  updateScroll();
+
+  if (backTop) {
+    backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  }
+
+  // ---- Soft Cursor Spotlight on Studio & Flagship Bento (respects reduced motion)
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceMotion) {
+    document.querySelectorAll("[data-spotlight]").forEach((card) => {
+      card.addEventListener("pointermove", (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", (e.clientX - r.left).toFixed(1) + "px");
+        card.style.setProperty("--my", (e.clientY - r.top).toFixed(1) + "px");
+      });
+    });
+  }
+
+  // ---- Interactive Hero Studio Preview Tabs
+  const studioEl = document.getElementById("studio-preview");
+  const studioTabs = [...document.querySelectorAll(".studio-tab")];
+  const studioPanes = [...document.querySelectorAll(".studio-pane")];
+  if (studioTabs.length && studioPanes.length) {
+    let curIdx = 0;
+    let paused = false;
+    function setStudioTab(idx) {
+      curIdx = idx % studioTabs.length;
+      const key = studioTabs[curIdx].dataset.pane;
+      studioTabs.forEach((t, i) => {
+        const on = i === curIdx;
+        t.classList.toggle("active", on);
+        t.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      studioPanes.forEach((p) => p.classList.toggle("active", p.dataset.panePanel === key));
+    }
+    studioTabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => { paused = true; setStudioTab(idx); });
+    });
+    if (studioEl) {
+      studioEl.addEventListener("mouseenter", () => { paused = true; });
+      studioEl.addEventListener("mouseleave", () => { paused = false; });
+    }
+    if (!reduceMotion) {
+      setInterval(() => { if (!paused && !document.hidden) setStudioTab(curIdx + 1); }, 5800);
+    }
+  }
+
+  // ---- Editorial Capability Index Filter
   const filterBtns = [...document.querySelectorAll(".filter-btn")];
-  const featCards = [...document.querySelectorAll(".feat-card")];
-  if (filterBtns.length && featCards.length) {
+  const capItems = [...document.querySelectorAll(".cap-item")];
+  if (filterBtns.length && capItems.length) {
     filterBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         const cat = btn.dataset.cat;
         filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
-        featCards.forEach((card) => {
-          card.hidden = cat !== "all" && card.dataset.cat !== cat;
+        capItems.forEach((item) => {
+          const hide = cat !== "all" && item.dataset.cat !== cat;
+          item.hidden = hide;
+          item.classList.remove("is-shown");
+          if (!hide) {
+            void item.offsetWidth;
+            item.classList.add("is-shown");
+          }
         });
       });
     });
@@ -704,27 +1211,27 @@ const FILES = { win: "NHClash-Windows.zip", apk: "NHClash.apk" };
   tabs.forEach((t) => t.addEventListener("click", () => selectTab(t)));
   if (/Android/i.test(navigator.userAgent)) {
     selectTab(tabs[1]);
-    const cta = document.querySelector(".cta");
+    const cta = document.querySelector(".hero .cta");
     if (cta) cta.insertBefore(document.getElementById("dl-apk"), cta.firstChild);
   }
 
   // ---- Contact Buttons
-  const contact = document.getElementById("contact");
+  const contactBtns = document.getElementById("contact-btns");
   const contactNames = { zalo: "Zalo", facebook: "Facebook", telegram: "Telegram" };
   let hasContact = false;
   Object.entries(SITE.contact).forEach(([k, url]) => {
-    if (!url) return;
+    if (!url || !contactBtns) return;
     hasContact = true;
     const a = document.createElement("a");
-    a.className = "btn small" + (k === "zalo" ? "" : " green");
+    a.className = "btn small" + (k === "zalo" ? "" : " jade");
     a.href = url;
     a.target = "_blank";
     a.rel = "noopener noreferrer";
     a.innerHTML = '<svg><use href="#i-chat"/></svg><span class="label">' + contactNames[k] + "</span>";
-    contact.appendChild(a);
+    contactBtns.appendChild(a);
   });
   if (!hasContact) {
-    document.getElementById("contact-text").textContent = "Liên hệ trực tiếp người đã giới thiệu NHClash cho bạn để nhận key kích hoạt.";
+    document.getElementById("contact-text").textContent = "Liên hệ trực tiếp người đã giới thiệu NHClash cho bạn để nhận key kích hoạt & hỗ trợ cài đặt.";
   }
 
   // ---- Formatters
@@ -768,7 +1275,7 @@ const FILES = { win: "NHClash-Windows.zip", apk: "NHClash.apk" };
       ? Math.ceil(totalHrs) + " giờ"
       : days.toLocaleString("vi-VN", { maximumFractionDigits: 1 }) + " ngày";
     document.getElementById("out-tip").textContent =
-      `Gợi ý: Với giá ${fmtShort(unit)}/đoạn, hãy bật chế độ Nhắm tài nguyên + Nâng tường “Cả hai (Vàng & Dầu)” và chừa 1 thợ xây rảnh để đạt tiến độ tối đa.`;
+      `Gợi ý: Với giá ${fmtShort(unit)}/đoạn, bật chế độ Nhắm tài nguyên + Nâng tường “Cả hai (Vàng & Dầu)” và chừa 1 thợ xây rảnh để đạt tiến độ tối đa.`;
   }
   [elLvl, elPass, elCount, elRate, elHours].forEach((el) => el.addEventListener("input", updateCalc));
   updateCalc();
@@ -785,36 +1292,63 @@ const FILES = { win: "NHClash-Windows.zip", apk: "NHClash.apk" };
       const ok = ratio >= 1.0 && ratio <= 2.65;
       const el = document.getElementById("ratio-result");
       el.innerHTML = ok
-        ? `<b>✓ Đã hỗ trợ chuẩn!</b> Màn hình ngang ước tính <span class="mono">${w}×${h}</span> (quy đổi <span class="mono">${normW}×900</span>, tỉ lệ <span class="mono">${ratio.toFixed(2)}:1</span>) nằm trọn trong vùng tối ưu 1:1..2,6:1 của NHClash.`
+        ? `<b>Đã hỗ trợ chuẩn.</b> Màn hình ngang ước tính <span class="mono">${w}×${h}</span> (quy đổi <span class="mono">${normW}×900</span>, tỉ lệ <span class="mono">${ratio.toFixed(2)}:1</span>) nằm trọn trong vùng tối ưu 1:1–2,6:1 của NHClash.`
         : `Màn hình đo được <span class="mono">${w}×${h}</span> (tỉ lệ <span class="mono">${ratio.toFixed(2)}:1</span>). Hãy mở game chế độ ngang hoặc đặt LDPlayer 1600×900 để đạt độ chuẩn cao nhất.`;
     });
   }
 
-  // ---- Searchable FAQ
+  // ---- Smooth Accordion FAQ + Search + Quick Filter Tags
   const faqInput = document.getElementById("faq-filter");
-  if (faqInput) {
-    const items = [...document.querySelectorAll("#faq-list details")];
-    faqInput.addEventListener("input", () => {
-      const q = faqInput.value.trim().toLowerCase();
-      items.forEach((d) => {
-        const hit = !q || d.textContent.toLowerCase().includes(q);
-        d.hidden = !hit;
-        if (q && hit) d.open = true;
-      });
+  const faqItems = [...document.querySelectorAll("#faq-list .faq-item")];
+  const faqTags = [...document.querySelectorAll("[data-faq-q]")];
+
+  faqItems.forEach((item) => {
+    const btn = item.querySelector(".faq-q");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      const open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  function applyFaqFilter(raw) {
+    const q = String(raw || "").trim().toLowerCase();
+    faqTags.forEach((t) => t.classList.toggle("active", q && t.dataset.faqQ === q));
+    faqItems.forEach((item) => {
+      const hit = !q || item.textContent.toLowerCase().includes(q);
+      item.hidden = !hit;
+      const btn = item.querySelector(".faq-q");
+      if (q && hit) {
+        item.classList.add("open");
+        if (btn) btn.setAttribute("aria-expanded", "true");
+      }
     });
   }
 
-  // ---- Copy SHA-256 buttons
+  if (faqInput) {
+    faqInput.addEventListener("input", () => applyFaqFilter(faqInput.value));
+  }
+  faqTags.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!faqInput) return;
+      const next = faqInput.value.trim().toLowerCase() === btn.dataset.faqQ ? "" : btn.dataset.faqQ;
+      faqInput.value = next;
+      applyFaqFilter(next);
+    });
+  });
+
+  // ---- Copy SHA-256 buttons with Toast confirmation
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const target = document.getElementById(btn.dataset.copy);
       if (!target) return;
       const txt = target.textContent.replace(/^SHA-256:\s*/i, "").trim();
-      if (navigator.clipboard && txt && !txt.includes("Đang")) {
+      if (navigator.clipboard && txt && !txt.includes("Đang") && !txt.includes("Không")) {
         navigator.clipboard.writeText(txt).then(() => {
           const prev = btn.textContent;
-          btn.textContent = "Đã chép ✓";
-          setTimeout(() => { btn.textContent = prev; }, 1600);
+          btn.textContent = "Đã chép";
+          showToast("Đã sao chép mã SHA-256 vào bộ nhớ tạm");
+          setTimeout(() => { btn.textContent = prev; }, 1800);
         }).catch(() => {});
       }
     });
@@ -838,7 +1372,7 @@ const FILES = { win: "NHClash-Windows.zip", apk: "NHClash.apk" };
     if (win.sha256) document.getElementById("rel-win-sha").textContent = "SHA-256: " + win.sha256;
     if (upd) {
       document.getElementById("rel-win-date").textContent = upd;
-      document.getElementById("ver").innerHTML = "Bản mới nhất · cập nhật <b></b>";
+      document.getElementById("ver").innerHTML = "Cập nhật <b></b>";
       document.querySelector("#ver b").textContent = upd;
       document.getElementById("hero-ver-pill").textContent =
         `Bản mới nhất${win.version ? " · PC v" + win.version : ""}${apk.version ? " · APK v" + apk.version : ""}`;
