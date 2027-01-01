@@ -3,44 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'none';">
 <title>Chính sách Bảo mật (0 thu thập thông tin) — NHClash</title>
 <meta name="description" content="Chính sách Bảo mật của NHClash: cam kết tuyệt đối không thu thập thông tin cá nhân, không cookie, không theo dõi, không lưu Supercell ID hay địa chỉ IP.">
-<meta name="theme-color" content="#070b14">
+<meta name="theme-color" content="#0b0e15">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+</svg>
+<header id="site-header">
   <div class="wrap nav">
     <a class="brand" href="index.html">
       <img src="assets/logo.png" alt="NHClash">
       <span>NHClash<small>Chính sách Bảo mật</small></span>
     </a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Mở trình đơn" aria-expanded="false">
-      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
     <nav class="nav-links" id="nav-links" aria-label="Điều hướng">
-      <a href="index.html">← Trang chủ</a>
+      <a href="index.html">Trang chủ</a>
       <a href="index.html#tinh-nang">Tính năng</a>
       <a href="index.html#cap-nhat">Phiên bản</a>
       <a href="privacy.html" class="active">Bảo mật</a>
       <a href="terms.html">Điều khoản</a>
-      <a class="btn small nav-cta" href="index.html#tai-ve">Tải NHClash</a>
     </nav>
+    <div class="nav-actions">
+      <a class="btn small nav-cta-desktop" href="index.html#tai-ve">Tải NHClash</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Mở trình đơn" aria-expanded="false">
+        <svg width="20" height="20"><use href="#i-menu"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
 <main>
   <section class="legal-hero">
     <div class="wrap">
-      <span class="pill green">Minh bạch dữ liệu &amp; 0 thu thập tự động</span>
+      <span class="pill jade">Minh bạch dữ liệu &amp; 0 thu thập tự động</span>
       <h1>Chính sách Bảo mật &amp; Bảo vệ Dữ liệu Cá nhân</h1>
       <p>Hiệu lực từ ngày 07/12/2026 · Áp dụng cho trang web chính thức, toàn bộ ứng dụng NHClash (Windows &amp; Android) và quá trình hỗ trợ cấp key, tuân thủ nguyên tắc minh bạch của <b>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</b>.</p>
     </div>
   </section>
 
   <div class="wrap legal-layout">
-    <aside class="card legal-toc">
+    <aside class="legal-toc">
       <h3>Mục lục</h3>
       <a href="#cam-ket">1. Ứng dụng &amp; Web (0 thu thập)</a>
       <a href="#giao-dich">2. Dữ liệu khi liên hệ mua key</a>
@@ -51,7 +59,7 @@
       <a href="#lien-he">7. Quyền của bạn &amp; Liên hệ</a>
     </aside>
 
-    <article class="card legal-article">
+    <article class="legal-article">
       <section id="cam-ket">
         <h2>1. Trong ứng dụng &amp; website: tuyệt đối KHÔNG tự động thu thập thông tin</h2>
         <p>Phần mềm NHClash và trang web này không vận hành máy chủ theo dõi người dùng và <b>tuyệt đối không tự động thu thập, lưu trữ, bán hay chia sẻ</b> dữ liệu cá nhân của bạn:</p>
@@ -139,13 +147,41 @@
 <footer>
   <div class="wrap">
     <div class="foot-bottom compact">
-      <span>© 2026 NHClash · Cam kết 0 thu thập thông tin · 0 Cookie · 0 Theo dõi.</span>
+      <span>© 2026–2027 NHClash · Cam kết 0 thu thập thông tin · 0 Cookie · 0 Theo dõi.</span>
       <span><a href="index.html">Trang chủ</a> · <a href="terms.html">Điều khoản Sử dụng</a> · <a href="privacy.html">Chính sách Bảo mật</a></span>
     </div>
   </div>
 </footer>
+<button class="back-top" id="back-top" type="button" aria-label="Lên đầu trang" title="Lên đầu trang">
+  <svg width="18" height="18"><use href="#i-up"/></svg>
+</button>
 <script>
-(function(){var b=document.getElementById("nav-toggle"),n=document.getElementById("nav-links");if(b&&n)b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});})();
+(function(){
+  "use strict";
+  var b=document.getElementById("nav-toggle"),n=document.getElementById("nav-links");
+  if(b&&n){
+    b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});
+    n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("open");b.setAttribute("aria-expanded","false");});});
+  }
+  var bar=document.getElementById("scroll-bar"),hdr=document.getElementById("site-header"),topBtn=document.getElementById("back-top");
+  var tocLinks=Array.prototype.slice.call(document.querySelectorAll(".legal-toc a[href^='#']"));
+  var secs=tocLinks.map(function(a){return document.querySelector(a.getAttribute("href"));}).filter(Boolean);
+  var raf=0;
+  function update(){
+    raf=0;
+    var y=window.scrollY||document.documentElement.scrollTop;
+    var mx=Math.max(1,document.documentElement.scrollHeight-window.innerHeight);
+    if(bar)bar.style.transform="scaleX("+Math.min(1,Math.max(0,y/mx)).toFixed(4)+")";
+    if(hdr)hdr.classList.toggle("scrolled",y>8);
+    if(topBtn)topBtn.classList.toggle("show",y>360);
+    var cur=secs.length?"#"+secs[0].id:"";
+    for(var i=0;i<secs.length;i++){if(secs[i].offsetTop-140<=y)cur="#"+secs[i].id;}
+    tocLinks.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")===cur);});
+  }
+  window.addEventListener("scroll",function(){if(!raf)raf=requestAnimationFrame(update);},{passive:true});
+  update();
+  if(topBtn)topBtn.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+})();
 </script>
 </body>
 </html>
