@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T13:55:13Z",
-  "tag": "v2027.01.01-205233",
+  "updated_at": "2027-01-02T12:42:46Z",
+  "tag": "v2027.01.02-193945",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -16,33 +16,33 @@
     3455905196
   ],
   "windows": {
-    "version": "0.1.127",
+    "version": "0.1.128",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.01-205233/NHClash-Windows-update.zip",
-    "sha256": "8d710400b0e6b8bd6823878e5ce53c419a02379ec399631a98fb76fb088354c7",
-    "size": 91807303,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.02-193945/NHClash-Windows-update.zip",
+    "sha256": "882ef1944b65d1c3dd5ef0a24cb1c9a0f8cee1acb94db3ec237bc9826c4475b2",
+    "size": 103869018,
     "notes": [
-      "Làng chính (Windows & Android): bổ sung tự nhận diện và mở trọn bộ thẻ bài sự kiện sau khi kết thúc trận đánh trên mọi tỉ lệ màn hình (bao gồm CloudPhone 480p/720p & VMOS), không làm ảnh hưởng đến các tính năng thả quân, thả phép hiện có.",
-      "Thư Ký Hội (Windows & Android): tăng tốc quét danh sách thành viên (mở thẳng từ tên Hội trong khung Chat), sửa trùng tên & lỗi hiển thị tên Hội đa tỉ lệ CloudPhone/VMOS; nâng cấp chụp & đọc chữ kênh Chat Liên Minh chính xác và gửi tin nhắn tiếng Việt có dấu rõ ràng, mạch lạc.",
-      "Quản lý Mục tiêu & Rush Hall 19 (Windows): bổ sung bộ 7 công cụ theo dõi mục tiêu tài khoản, Góp Vàng Kinh Đô, phối hợp Trò chơi Hội 50k, Lộ trình Cấp Hội Lv1–20, Đẩy Cúp, Bơm XP & Cày Sự Kiện Quặng kèm tối ưu tốc độ Rush Hall và Auto-OTP Supercell ID.",
-      "Trò chơi Hội & Hệ thống (Windows & Android): cải thiện nhận diện nhiệm vụ Trò chơi Hội, tinh chỉnh giao diện tối giản mượt mà và tối ưu lưu cấu hình ổn định hơn."
+      "Giao diện & Hình nền sắc nét (Windows & Android): thêm tính năng đổi hình nền (Background) sắc nét HiDPI ngay trong Cài đặt — chọn 3 mẫu nền vector sắc nét (Lưới Chiến Thuật, Vàng Kim Khối, Tinh Vân Đêm) hoặc chọn ảnh PNG/JPG/WEBP trực tiếp từ máy (không làm mờ), tùy chỉnh độ tối lớp phủ đọc chữ và tự động chuyển thẻ sang kính tối trong suốt tinh gọn.",
+      "Rush Hall 19 & Xưởng Tạo Acc (Windows & Android): tối ưu toàn diện tốc độ Rush TH1–TH6 (giảm mạnh thao tác kéo bảng, bỏ kéo thừa ở đáy danh sách, nâng Kho liên tiếp), tự kết nối Supercell ID + tự lấy OTP Gmail + tự đăng xuất sau khi xong acc; nhận diện và chặt cây thông mùa đông & đá nhỏ quanh Hội Thành khi thiếu Ngọc ở TH5, tự thu Ngân khố Hội Thành tại TH5 khi đạt đủ 5 sao, xếp dải tường song song gọn gàng và đặt mặc định cấu hình Rush nhanh nhất (tắt dùng Ngọc cho công trình ≤ 15 giây) kèm nút 1 chạm Chuẩn Rush nhanh.",
+      "Xưởng Tạo Acc (Windows): nâng cấp cột Tổng thời gian cộng dồn chính xác cho từng tài khoản (không đặt lại về 0 khi tạm dừng, chạy tiếp hay thử lại) và đồng bộ trạng thái ổn định.",
+      "Hệ thống & Trải nghiệm (Windows & Android): làm mới bộ ảnh công trình, quân, tướng, thú cưng & giao diện tối màu gọn gàng mượt mà hơn trên máy tính, CloudPhone và VMOS; ẩn toàn bộ nút chạy thử trên bản phát hành chính thức."
     ]
   },
   "android": {
-    "version": "1.0.138",
-    "version_code": 139,
+    "version": "1.0.139",
+    "version_code": 140,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.01-205233/NHClash-update.apk",
-    "sha256": "7a34d251bbba8c2903fb633204a052087c28b72237965441a9a9156b28358efa",
-    "size": 32350999,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.02-193945/NHClash-update.apk",
+    "sha256": "3210338b29ed25e45fa46ca6ddd5e8b8cefb10a6c05dc035ff5d25d7a8739c8f",
+    "size": 32432975,
     "notes": [
-      "Làng chính (Windows & Android): bổ sung tự nhận diện và mở trọn bộ thẻ bài sự kiện sau khi kết thúc trận đánh trên mọi tỉ lệ màn hình (bao gồm CloudPhone 480p/720p & VMOS), không làm ảnh hưởng đến các tính năng thả quân, thả phép hiện có.",
-      "Thư Ký Hội (Windows & Android): tăng tốc quét danh sách thành viên (mở thẳng từ tên Hội trong khung Chat), sửa trùng tên & lỗi hiển thị tên Hội đa tỉ lệ CloudPhone/VMOS; nâng cấp chụp & đọc chữ kênh Chat Liên Minh chính xác và gửi tin nhắn tiếng Việt có dấu rõ ràng, mạch lạc.",
-      "Quản lý Mục tiêu & Rush Hall 19 (Windows): bổ sung bộ 7 công cụ theo dõi mục tiêu tài khoản, Góp Vàng Kinh Đô, phối hợp Trò chơi Hội 50k, Lộ trình Cấp Hội Lv1–20, Đẩy Cúp, Bơm XP & Cày Sự Kiện Quặng kèm tối ưu tốc độ Rush Hall và Auto-OTP Supercell ID.",
-      "Trò chơi Hội & Hệ thống (Windows & Android): cải thiện nhận diện nhiệm vụ Trò chơi Hội, tinh chỉnh giao diện tối giản mượt mà và tối ưu lưu cấu hình ổn định hơn."
+      "Giao diện & Hình nền sắc nét (Windows & Android): thêm tính năng đổi hình nền (Background) sắc nét HiDPI ngay trong Cài đặt — chọn 3 mẫu nền vector sắc nét (Lưới Chiến Thuật, Vàng Kim Khối, Tinh Vân Đêm) hoặc chọn ảnh PNG/JPG/WEBP trực tiếp từ máy (không làm mờ), tùy chỉnh độ tối lớp phủ đọc chữ và tự động chuyển thẻ sang kính tối trong suốt tinh gọn.",
+      "Rush Hall 19 & Xưởng Tạo Acc (Windows & Android): tối ưu toàn diện tốc độ Rush TH1–TH6 (giảm mạnh thao tác kéo bảng, bỏ kéo thừa ở đáy danh sách, nâng Kho liên tiếp), tự kết nối Supercell ID + tự lấy OTP Gmail + tự đăng xuất sau khi xong acc; nhận diện và chặt cây thông mùa đông & đá nhỏ quanh Hội Thành khi thiếu Ngọc ở TH5, tự thu Ngân khố Hội Thành tại TH5 khi đạt đủ 5 sao, xếp dải tường song song gọn gàng và đặt mặc định cấu hình Rush nhanh nhất (tắt dùng Ngọc cho công trình ≤ 15 giây) kèm nút 1 chạm Chuẩn Rush nhanh.",
+      "Xưởng Tạo Acc (Windows): nâng cấp cột Tổng thời gian cộng dồn chính xác cho từng tài khoản (không đặt lại về 0 khi tạm dừng, chạy tiếp hay thử lại) và đồng bộ trạng thái ổn định.",
+      "Hệ thống & Trải nghiệm (Windows & Android): làm mới bộ ảnh công trình, quân, tướng, thú cưng & giao diện tối màu gọn gàng mượt mà hơn trên máy tính, CloudPhone và VMOS; ẩn toàn bộ nút chạy thử trên bản phát hành chính thức."
     ]
   },
-  "policy_issued_day": 20819,
-  "policy_sig": "b733df5891263c724e8b1e6cb42ce48829267e3c8bda3f4cfe4f562a24c2229a368504be875067d0149264453875dd819f4c9c9518c59689640aaf63c98fbb06",
-  "release_sig": "5cb784dc6d3d0a6ae5c16b626266bacc26e184c6f1c2ca338b46167e0171611d0de82436a42c76d000c61b48f0919cdf3c51d598415a39ce1b5199f0819148f6"
+  "policy_issued_day": 20820,
+  "policy_sig": "9beac54d043ba914a222a458da428761ceabc185fad6f10bf498308b06e43ecd6f412b38d7d10cef6ccb411d5662c1a03fcff6893ec967e582538c6c33e3f58a",
+  "release_sig": "38b8aa4389c859c35d4d2411976db61c8e97e1cfe47091e0f039584f277cf5cd23c68dbf99a9f39781820b9668833b7febe42a0a0b82d1b7650709465c84a3e1"
 }
