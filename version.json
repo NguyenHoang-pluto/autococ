@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T12:42:46Z",
-  "tag": "v2027.01.02-193945",
+  "updated_at": "2027-01-02T14:09:19Z",
+  "tag": "v2027.01.02-210621",
   "blocked": false,
   "block_message": "",
   "revoked_ids": [
@@ -18,31 +18,29 @@
   "windows": {
     "version": "0.1.128",
     "min_version": "0.1.117",
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.02-193945/NHClash-Windows-update.zip",
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.02-210621/NHClash-Windows-update.zip",
     "sha256": "882ef1944b65d1c3dd5ef0a24cb1c9a0f8cee1acb94db3ec237bc9826c4475b2",
     "size": 103869018,
     "notes": [
-      "Giao diện & Hình nền sắc nét (Windows & Android): thêm tính năng đổi hình nền (Background) sắc nét HiDPI ngay trong Cài đặt — chọn 3 mẫu nền vector sắc nét (Lưới Chiến Thuật, Vàng Kim Khối, Tinh Vân Đêm) hoặc chọn ảnh PNG/JPG/WEBP trực tiếp từ máy (không làm mờ), tùy chỉnh độ tối lớp phủ đọc chữ và tự động chuyển thẻ sang kính tối trong suốt tinh gọn.",
-      "Rush Hall 19 & Xưởng Tạo Acc (Windows & Android): tối ưu toàn diện tốc độ Rush TH1–TH6 (giảm mạnh thao tác kéo bảng, bỏ kéo thừa ở đáy danh sách, nâng Kho liên tiếp), tự kết nối Supercell ID + tự lấy OTP Gmail + tự đăng xuất sau khi xong acc; nhận diện và chặt cây thông mùa đông & đá nhỏ quanh Hội Thành khi thiếu Ngọc ở TH5, tự thu Ngân khố Hội Thành tại TH5 khi đạt đủ 5 sao, xếp dải tường song song gọn gàng và đặt mặc định cấu hình Rush nhanh nhất (tắt dùng Ngọc cho công trình ≤ 15 giây) kèm nút 1 chạm Chuẩn Rush nhanh.",
-      "Xưởng Tạo Acc (Windows): nâng cấp cột Tổng thời gian cộng dồn chính xác cho từng tài khoản (không đặt lại về 0 khi tạm dừng, chạy tiếp hay thử lại) và đồng bộ trạng thái ổn định.",
-      "Hệ thống & Trải nghiệm (Windows & Android): làm mới bộ ảnh công trình, quân, tướng, thú cưng & giao diện tối màu gọn gàng mượt mà hơn trên máy tính, CloudPhone và VMOS; ẩn toàn bộ nút chạy thử trên bản phát hành chính thức."
+      "Android: nâng cấp đầy đủ Rush Hall 19 (TH1 đến TH19, chọn mọi mốc TH3–TH19, chiến lược Rush & ưu tiên TH7–TH19)",
+      "Android: đóng gói đủ 245 ảnh vẽ tay sắc nét cho Công trình, Anh hùng, Quân Lab, Linh thú, Trang bị Lò Rèn & Làng đêm",
+      "Web: đồng bộ cache CSS và sửa triệt để kích thước icon hiển thị trên mọi trình duyệt"
     ]
   },
   "android": {
-    "version": "1.0.139",
-    "version_code": 140,
+    "version": "1.0.140",
+    "version_code": 141,
     "min_version_code": 129,
-    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.02-193945/NHClash-update.apk",
-    "sha256": "3210338b29ed25e45fa46ca6ddd5e8b8cefb10a6c05dc035ff5d25d7a8739c8f",
-    "size": 32432975,
+    "url": "https://github.com/NguyenHoang-pluto/autococ/releases/download/v2027.01.02-210621/NHClash-update.apk",
+    "sha256": "8cc9fdd822830bda2eaab5f6b2399c206ef9e998237ac19179eceb9e63102bcc",
+    "size": 43517659,
     "notes": [
-      "Giao diện & Hình nền sắc nét (Windows & Android): thêm tính năng đổi hình nền (Background) sắc nét HiDPI ngay trong Cài đặt — chọn 3 mẫu nền vector sắc nét (Lưới Chiến Thuật, Vàng Kim Khối, Tinh Vân Đêm) hoặc chọn ảnh PNG/JPG/WEBP trực tiếp từ máy (không làm mờ), tùy chỉnh độ tối lớp phủ đọc chữ và tự động chuyển thẻ sang kính tối trong suốt tinh gọn.",
-      "Rush Hall 19 & Xưởng Tạo Acc (Windows & Android): tối ưu toàn diện tốc độ Rush TH1–TH6 (giảm mạnh thao tác kéo bảng, bỏ kéo thừa ở đáy danh sách, nâng Kho liên tiếp), tự kết nối Supercell ID + tự lấy OTP Gmail + tự đăng xuất sau khi xong acc; nhận diện và chặt cây thông mùa đông & đá nhỏ quanh Hội Thành khi thiếu Ngọc ở TH5, tự thu Ngân khố Hội Thành tại TH5 khi đạt đủ 5 sao, xếp dải tường song song gọn gàng và đặt mặc định cấu hình Rush nhanh nhất (tắt dùng Ngọc cho công trình ≤ 15 giây) kèm nút 1 chạm Chuẩn Rush nhanh.",
-      "Xưởng Tạo Acc (Windows): nâng cấp cột Tổng thời gian cộng dồn chính xác cho từng tài khoản (không đặt lại về 0 khi tạm dừng, chạy tiếp hay thử lại) và đồng bộ trạng thái ổn định.",
-      "Hệ thống & Trải nghiệm (Windows & Android): làm mới bộ ảnh công trình, quân, tướng, thú cưng & giao diện tối màu gọn gàng mượt mà hơn trên máy tính, CloudPhone và VMOS; ẩn toàn bộ nút chạy thử trên bản phát hành chính thức."
+      "Android: nâng cấp đầy đủ Rush Hall 19 (TH1 đến TH19, chọn mọi mốc TH3–TH19, chiến lược Rush & ưu tiên TH7–TH19)",
+      "Android: đóng gói đủ 245 ảnh vẽ tay sắc nét cho Công trình, Anh hùng, Quân Lab, Linh thú, Trang bị Lò Rèn & Làng đêm",
+      "Web: đồng bộ cache CSS và sửa triệt để kích thước icon hiển thị trên mọi trình duyệt"
     ]
   },
   "policy_issued_day": 20820,
-  "policy_sig": "9beac54d043ba914a222a458da428761ceabc185fad6f10bf498308b06e43ecd6f412b38d7d10cef6ccb411d5662c1a03fcff6893ec967e582538c6c33e3f58a",
-  "release_sig": "38b8aa4389c859c35d4d2411976db61c8e97e1cfe47091e0f039584f277cf5cd23c68dbf99a9f39781820b9668833b7febe42a0a0b82d1b7650709465c84a3e1"
+  "policy_sig": "fd4726a91da2c444cdc380f1e7bf9d517bf1730fb2504f83d4a8551dba09b9ade6b56551c7e1c9a663f52e1c802c297cd307f670a994af66ec01e50f1e62edf8",
+  "release_sig": "c46ed4d4506a369124e25f8af793f79a5fa804a61bd4d3430c1041c8efac40be51b5b2bb93ad888ca5e833effba91f0ced72511e3c509b402a5ed5f370175fee"
 }
